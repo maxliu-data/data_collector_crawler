@@ -1,0 +1,60 @@
+# Data Collector Crawler - 統一依賴清單
+# 包含所有爬蟲程式所需的 Python packages
+# 
+# ========================================
+# 安裝方式
+# ========================================
+# 1. 基礎安裝（所有爬蟲的核心依賴）：
+#    python -m venv .venv
+#    source .venv/bin/activate  # Linux/macOS
+#    # 或
+#    .venv\Scripts\Activate.ps1  # Windows PowerShell
+#    pip install -r requirements.txt
+#
+# 2. 需要 Playwright 動態渲染時，額外執行：
+#    playwright install chromium
+#
+# 3. 若使用 Korea CU 的 Azure OpenAI 功能，另裝：
+#    pip install -r requirements-azure.txt
+
+# ========================================
+# 核心依賴
+# ========================================
+
+# HTTP 請求與網頁解析
+requests>=2.32,<3           # HTTP 客戶端庫
+beautifulsoup4>=4.12,<5     # HTML/XML 解析器
+urllib3>=2.2,<3             # HTTP 連接池（requests 間接依賴）
+
+# 瀏覽器自動化（動態網頁渲染）
+playwright>=1.48,<2         # 跨瀏覽器自動化（Chromium/Firefox/WebKit）
+
+# ========================================
+# 爬蟲用途映射
+# ========================================
+# 使用所有爬蟲：本 requirements.txt
+# 
+# 僅使用部分爬蟲：
+#   - Taiwan7ElevenSpider, Japan7ElevenSpider, LawsonSpider（純 HTML）
+#     → pip install requests beautifulsoup4 urllib3
+#   
+#   - HiLifeSpider, TaiwanFamilyMartSpider, KoreaCUSpider（需動態渲染）
+#     → pip install -r requirements.txt
+#     → playwright install chromium
+#   
+#   - DailyViewSpider, FoodNextSpider, JapanFamilyMartSpider（純 HTML）
+#     → pip install requests beautifulsoup4 urllib3
+#   
+#   - KoreaCUSpider with Azure OpenAI（可選視覺確認）
+#     → pip install -r requirements.txt
+#     → pip install -r requirements-azure.txt
+#     → playwright install chromium
+
+# ========================================
+# 安裝檢查
+# ========================================
+# 驗證安裝：
+#   python -c "import requests, bs4, urllib3, playwright; print('✅ 基礎依賴 OK')"
+#   playwright install chromium  # 需要動態爬蟲時執行
+#
+# 詳細資訊請參考各爬蟲目錄的 README 檔案

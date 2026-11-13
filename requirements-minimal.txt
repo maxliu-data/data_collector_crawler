@@ -1,0 +1,19 @@
+# Data Collector Crawler - 最小依賴（僅 HTML 爬蟲）
+# 用於：Taiwan7ElevenSpider, Japan7ElevenSpider, LawsonSpider,
+#      DailyViewSpider, FoodNextSpider, JapanFamilyMartSpider
+#
+# 安裝方式：
+#   pip install -r requirements-minimal.txt
+#
+# 使用：
+#   python Taiwan7ElevenSpider.py
+#   python Japan7ElevenSpider.py
+#   python LawsonSpider.py
+#   python DailyViewSpider.py
+#   python FoodNextSpider.py
+#   python JapanFamilyMartSpider.py
+
+# HTTP 請求與網頁解析
+requests>=2.32,<3           # HTTP 客戶端庫
+beautifulsoup4>=4.12,<5     # HTML/XML 解析器
+urllib3>=2.2,<3             # HTTP 連接池

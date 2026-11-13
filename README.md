@@ -152,14 +152,26 @@ source .venv/bin/activate  # Linux/macOS
 .venv\Scripts\Activate.ps1  # Windows PowerShell
 ```
 
-### 依賴安裝
+### 一鍵安裝（推薦）
 
-各爬蟲的依賴列表位於各自目錄的 `requirements_*.txt`。例如：
+根目錄提供統一的 `requirements.txt`，包含所有爬蟲所需的依賴：
 
 ```bash
-cd Taiwan7ElevenSpider_bundle
-pip install -r requirements_taiwan_7eleven.txt
+# 安裝所有依賴
+pip install -r requirements.txt
+
+# 若需動態網頁渲染，額外執行
+playwright install chromium
 ```
+
+### 分類安裝（選擇性）
+
+| 場景 | 檔案 | 說明 |
+|------|------|------|
+| 全功能 | `requirements.txt` | 所有爬蟲（包含 Playwright） |
+| 最輕量 | `requirements-minimal.txt` | 僅 HTML 爬蟲（不含 Playwright） |
+| Azure OpenAI | `requirements-azure.txt` | KoreaCUSpider 可選功能（需先裝基礎） |
+| 開發環境 | `requirements-dev.txt` | 包含測試、格式化工具 |
 
 ### Playwright 瀏覽器
 
@@ -169,6 +181,10 @@ pip install -r requirements_taiwan_7eleven.txt
 pip install playwright
 playwright install chromium
 ```
+
+### 詳細安裝指南
+
+完整的安裝步驟與選項說明請參考 [INSTALLATION.md](INSTALLATION.md)。
 
 ---
 

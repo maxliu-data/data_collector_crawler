@@ -1,0 +1,32 @@
+# Data Collector Crawler - Azure OpenAI 可選依賴
+# 僅用於 KoreaCUSpider 的 --aoai 功能
+#
+# 安裝方式：
+#   pip install -r requirements-azure.txt
+#
+# 環境變數設置（PowerShell）：
+#   $env:AZURE_OPENAI_ENDPOINT="https://YOUR-RESOURCE.openai.azure.com"
+#   $env:AZURE_OPENAI_API_KEY="YOUR-KEY"
+#   $env:AZURE_OPENAI_DEPLOYMENT="YOUR-GPT-5.4-DEPLOYMENT"
+#   $env:AZURE_OPENAI_API_VERSION="2025-04-01-preview"
+#
+# 環境變數設置（Bash）：
+#   export AZURE_OPENAI_ENDPOINT="https://YOUR-RESOURCE.openai.azure.com"
+#   export AZURE_OPENAI_API_KEY="YOUR-KEY"
+#   export AZURE_OPENAI_DEPLOYMENT="YOUR-GPT-5.4-DEPLOYMENT"
+#   export AZURE_OPENAI_API_VERSION="2025-04-01-preview"
+#
+# 執行爬蟲：
+#   python KoreaCUSpider.py --aoai --detail-wait-ms 250 \
+#     --work-dir ./korea_cu_work \
+#     --output ./korea_cu_new_products.json \
+#     --verbose
+
+# Azure OpenAI SDK
+azure-identity>=1.17,<2     # Azure 身份認證
+azure-openai>=2.0,<3        # Azure OpenAI 客戶端
+
+# 注意：
+# - API key 應該從環境變數讀取，不要寫入程式或 JSON 檔案
+# - 商品卡圖片會被傳送至 Azure 伺服器，請確認組織的資料治理政策
+# - v1.3 開始預設不使用 AOAI，只在需要時才加上 --aoai 旗標
