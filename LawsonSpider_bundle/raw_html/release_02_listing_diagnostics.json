@@ -1,0 +1,3712 @@
+[
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533852_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533852_1996.html",
+    "source_product_id": "1533852_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533852_1996.html\" href=\"/recommend/original/detail/1533852_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821054.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">からあげクン　ケイジャンでイイじゃん味</p>\n<p>1食(5個入)当たり231kcal</p>\n<p class=\"price\"><span>298</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 88,
+      "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533852_1996.html\" href=\"/recommend/original/detail/1533852_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821054.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">からあげクン　ケイジャンでイイじゃん味</p>\n<p>1食(5個入)当たり231kcal</p>\n<p class=\"price\"><span>298</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "からあげクン ケイジャンでイイじゃん味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "からあげクン ケイジャンでイイじゃん味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821054.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 88,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 88,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 1,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533829_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533829_1996.html",
+    "source_product_id": "1533829_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533829_1996.html\" href=\"/recommend/original/detail/1533829_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825010.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ソースが白イイじゃん　シーフードオムライス</p>\n<p>1包装当たり548kcal</p>\n<p class=\"price\"><span>775</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 86,
+      "text_preview": "ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533829_1996.html\" href=\"/recommend/original/detail/1533829_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825010.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ソースが白イイじゃん　シーフードオムライス</p>\n<p>1包装当たり548kcal</p>\n<p class=\"price\"><span>775</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ソースが白イイじゃん シーフードオムライス",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ソースが白イイじゃん シーフードオムライス"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825010.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 86,
+        "text_preview": "ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 86,
+        "text_preview": "ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 2,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533886_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533886_1996.html",
+    "source_product_id": "1533886_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533886_1996.html\" href=\"/recommend/original/detail/1533886_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825161.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">や・み・つ・き　コク旨ごま油の韓国のりおにぎり</p>\n<p>1包装当たり184kcal</p>\n<p class=\"price\"><span>181</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 88,
+      "text_preview": "や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533886_1996.html\" href=\"/recommend/original/detail/1533886_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825161.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">や・み・つ・き　コク旨ごま油の韓国のりおにぎり</p>\n<p>1包装当たり184kcal</p>\n<p class=\"price\"><span>181</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "や・み・つ・き コク旨ごま油の韓国のりおにぎり",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "や・み・つ・き コク旨ごま油の韓国のりおにぎり"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825161.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 88,
+        "text_preview": "や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 88,
+        "text_preview": "や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 3,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533824_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533824_1996.html",
+    "source_product_id": "1533824_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533824_1996.html\" href=\"/recommend/original/detail/1533824_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823321.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チーズピザまん　〜チーズすぎて滅！〜</p>\n<p>1個当たり246kcal</p>\n<p class=\"price\"><span>259</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533824_1996.html\" href=\"/recommend/original/detail/1533824_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823321.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チーズピザまん　〜チーズすぎて滅！〜</p>\n<p>1個当たり246kcal</p>\n<p class=\"price\"><span>259</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "チーズピザまん 〜チーズすぎて滅！〜",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "チーズピザまん 〜チーズすぎて滅！〜"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823321.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 4,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533863_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533863_1996.html",
+    "source_product_id": "1533863_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "とろ〜りチーズの白いパン 1個当たり333kcal 192 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533863_1996.html\" href=\"/recommend/original/detail/1533863_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824507.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜りチーズの白いパン</p>\n<p>1個当たり333kcal</p>\n<p class=\"price\"><span>192</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 72,
+      "text_preview": "とろ〜りチーズの白いパン 1個当たり333kcal 192 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533863_1996.html\" href=\"/recommend/original/detail/1533863_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824507.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜りチーズの白いパン</p>\n<p>1個当たり333kcal</p>\n<p class=\"price\"><span>192</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "とろ〜りチーズの白いパン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "とろ〜りチーズの白いパン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824507.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 72,
+        "text_preview": "とろ〜りチーズの白いパン 1個当たり333kcal 192 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 72,
+        "text_preview": "とろ〜りチーズの白いパン 1個当たり333kcal 192 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 5,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533865_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533865_1996.html",
+    "source_product_id": "1533865_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "バターホイップメロンパン 1個当たり435kcal 203 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533865_1996.html\" href=\"/recommend/original/detail/1533865_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824506.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バターホイップメロンパン</p>\n<p>1個当たり435kcal</p>\n<p class=\"price\"><span>203</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 72,
+      "text_preview": "バターホイップメロンパン 1個当たり435kcal 203 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533865_1996.html\" href=\"/recommend/original/detail/1533865_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824506.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バターホイップメロンパン</p>\n<p>1個当たり435kcal</p>\n<p class=\"price\"><span>203</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "バターホイップメロンパン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "バターホイップメロンパン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824506.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 72,
+        "text_preview": "バターホイップメロンパン 1個当たり435kcal 203 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 72,
+        "text_preview": "バターホイップメロンパン 1個当たり435kcal 203 円(税込) 発売日 2026.11.03 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 6,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533864_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533864_1996.html",
+    "source_product_id": "1533864_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "あんバターフランス 1個当たり253kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533864_1996.html\" href=\"/recommend/original/detail/1533864_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824508.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">あんバターフランス</p>\n<p>1個当たり253kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 73,
+      "text_preview": "あんバターフランス 1個当たり253kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533864_1996.html\" href=\"/recommend/original/detail/1533864_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824508.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">あんバターフランス</p>\n<p>1個当たり253kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "あんバターフランス",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "あんバターフランス"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824508.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 73,
+        "text_preview": "あんバターフランス 1個当たり253kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 73,
+        "text_preview": "あんバターフランス 1個当たり253kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 7,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533858_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533858_1996.html",
+    "source_product_id": "1533858_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "チーズホットドッグ 1包装当たり342kcal 354 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533858_1996.html\" href=\"/recommend/original/detail/1533858_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825000.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チーズホットドッグ</p>\n<p>1包装当たり342kcal</p>\n<p class=\"price\"><span>354</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 74,
+      "text_preview": "チーズホットドッグ 1包装当たり342kcal 354 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533858_1996.html\" href=\"/recommend/original/detail/1533858_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825000.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チーズホットドッグ</p>\n<p>1包装当たり342kcal</p>\n<p class=\"price\"><span>354</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "チーズホットドッグ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "チーズホットドッグ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825000.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 74,
+        "text_preview": "チーズホットドッグ 1包装当たり342kcal 354 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 74,
+        "text_preview": "チーズホットドッグ 1包装当たり342kcal 354 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 8,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533857_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533857_1996.html",
+    "source_product_id": "1533857_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "マッケンチーズバーガー 1包装当たり454kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533857_1996.html\" href=\"/recommend/original/detail/1533857_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825001.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">マッケンチーズバーガー</p>\n<p>1包装当たり454kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 76,
+      "text_preview": "マッケンチーズバーガー 1包装当たり454kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533857_1996.html\" href=\"/recommend/original/detail/1533857_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825001.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">マッケンチーズバーガー</p>\n<p>1包装当たり454kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "マッケンチーズバーガー",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "マッケンチーズバーガー"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825001.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 76,
+        "text_preview": "マッケンチーズバーガー 1包装当たり454kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 76,
+        "text_preview": "マッケンチーズバーガー 1包装当たり454kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 9,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533851_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533851_1996.html",
+    "source_product_id": "1533851_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "じゃがバターコロッケ 1個当たり344kcal 168 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533851_1996.html\" href=\"/recommend/original/detail/1533851_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822199.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">じゃがバターコロッケ</p>\n<p>1個当たり344kcal</p>\n<p class=\"price\"><span>168</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 48,
+      "text_preview": "じゃがバターコロッケ 1個当たり344kcal 168 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533851_1996.html\" href=\"/recommend/original/detail/1533851_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822199.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">じゃがバターコロッケ</p>\n<p>1個当たり344kcal</p>\n<p class=\"price\"><span>168</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "じゃがバターコロッケ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "じゃがバターコロッケ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822199.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 48,
+        "text_preview": "じゃがバターコロッケ 1個当たり344kcal 168 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 48,
+        "text_preview": "じゃがバターコロッケ 1個当たり344kcal 168 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 10,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533825_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533825_1996.html",
+    "source_product_id": "1533825_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "とろ〜りコーンチーズのキムチキンパ 1包装当たり311kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533825_1996.html\" href=\"/recommend/original/detail/1533825_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821812.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜りコーンチーズのキムチキンパ</p>\n<p>1包装当たり311kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "とろ〜りコーンチーズのキムチキンパ 1包装当たり311kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533825_1996.html\" href=\"/recommend/original/detail/1533825_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821812.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜りコーンチーズのキムチキンパ</p>\n<p>1包装当たり311kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "とろ〜りコーンチーズのキムチキンパ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "とろ〜りコーンチーズのキムチキンパ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821812.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "とろ〜りコーンチーズのキムチキンパ 1包装当たり311kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "とろ〜りコーンチーズのキムチキンパ 1包装当たり311kcal 397 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 11,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533885_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533885_1996.html",
+    "source_product_id": "1533885_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "大きなおにぎり 紅鮭バター醤油ごはん(明太バターソース) 1包装当たり284kcal 297 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533885_1996.html\" href=\"/recommend/original/detail/1533885_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825162.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">大きなおにぎり　紅鮭バター醤油ごはん(明太バターソース)</p>\n<p>1包装当たり284kcal</p>\n<p class=\"price\"><span>297</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 93,
+      "text_preview": "大きなおにぎり 紅鮭バター醤油ごはん(明太バターソース) 1包装当たり284kcal 297 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533885_1996.html\" href=\"/recommend/original/detail/1533885_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825162.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">大きなおにぎり　紅鮭バター醤油ごはん(明太バターソース)</p>\n<p>1包装当たり284kcal</p>\n<p class=\"price\"><span>297</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "大きなおにぎり 紅鮭バター醤油ごはん(明太バターソース)",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "大きなおにぎり 紅鮭バター醤油ごはん(明太バターソース)"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825162.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 93,
+        "text_preview": "大きなおにぎり 紅鮭バター醤油ごはん(明太バターソース) 1包装当たり284kcal 297 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 93,
+        "text_preview": "大きなおにぎり 紅鮭バター醤油ごはん(明太バターソース) 1包装当たり284kcal 297 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 12,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533882_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533882_1996.html",
+    "source_product_id": "1533882_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "どらもっち 生キャラメル 1包装当たり249kcal 268 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533882_1996.html\" href=\"/recommend/original/detail/1533882_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824991_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">どらもっち　生キャラメル</p>\n<p>1包装当たり249kcal</p>\n<p class=\"price\"><span>268</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 51,
+      "text_preview": "どらもっち 生キャラメル 1包装当たり249kcal 268 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533882_1996.html\" href=\"/recommend/original/detail/1533882_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824991_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">どらもっち　生キャラメル</p>\n<p>1包装当たり249kcal</p>\n<p class=\"price\"><span>268</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "どらもっち 生キャラメル",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "どらもっち 生キャラメル"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824991_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 51,
+        "text_preview": "どらもっち 生キャラメル 1包装当たり249kcal 268 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 51,
+        "text_preview": "どらもっち 生キャラメル 1包装当たり249kcal 268 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 13,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533877_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533877_1996.html",
+    "source_product_id": "1533877_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "バター香るもちもち食感バター餅 はちみつバター 1個当たり145kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533877_1996.html\" href=\"/recommend/original/detail/1533877_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823212.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バター香るもちもち食感バター餅　はちみつバター</p>\n<p>1個当たり145kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 87,
+      "text_preview": "バター香るもちもち食感バター餅 はちみつバター 1個当たり145kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533877_1996.html\" href=\"/recommend/original/detail/1533877_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823212.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バター香るもちもち食感バター餅　はちみつバター</p>\n<p>1個当たり145kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "バター香るもちもち食感バター餅 はちみつバター",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "バター香るもちもち食感バター餅 はちみつバター"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823212.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 87,
+        "text_preview": "バター香るもちもち食感バター餅 はちみつバター 1個当たり145kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 87,
+        "text_preview": "バター香るもちもち食感バター餅 はちみつバター 1個当たり145kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 15,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533879_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533879_1996.html",
+    "source_product_id": "1533879_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ドバイチョコ風サンド 1包装当たり184kcal 322 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533879_1996.html\" href=\"/recommend/original/detail/1533879_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l814242.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ドバイチョコ風サンド</p>\n<p>1包装当たり184kcal</p>\n<p class=\"price\"><span>322</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 49,
+      "text_preview": "ドバイチョコ風サンド 1包装当たり184kcal 322 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533879_1996.html\" href=\"/recommend/original/detail/1533879_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l814242.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ドバイチョコ風サンド</p>\n<p>1包装当たり184kcal</p>\n<p class=\"price\"><span>322</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ドバイチョコ風サンド",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ドバイチョコ風サンド"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l814242.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 49,
+        "text_preview": "ドバイチョコ風サンド 1包装当たり184kcal 322 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 49,
+        "text_preview": "ドバイチョコ風サンド 1包装当たり184kcal 322 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 16,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533878_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533878_1996.html",
+    "source_product_id": "1533878_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "くちどけショコラクレープ 1包装当たり268kcal 265 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533878_1996.html\" href=\"/recommend/original/detail/1533878_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823211.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">くちどけショコラクレープ</p>\n<p>1包装当たり268kcal</p>\n<p class=\"price\"><span>265</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 77,
+      "text_preview": "くちどけショコラクレープ 1包装当たり268kcal 265 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533878_1996.html\" href=\"/recommend/original/detail/1533878_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823211.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">くちどけショコラクレープ</p>\n<p>1包装当たり268kcal</p>\n<p class=\"price\"><span>265</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "くちどけショコラクレープ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "くちどけショコラクレープ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823211.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 77,
+        "text_preview": "くちどけショコラクレープ 1包装当たり268kcal 265 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 77,
+        "text_preview": "くちどけショコラクレープ 1包装当たり268kcal 265 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 17,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533876_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533876_1996.html",
+    "source_product_id": "1533876_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "生チョコケーキ 2個入 1個当たり223kcal 462 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533876_1996.html\" href=\"/recommend/original/detail/1533876_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823210.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">生チョコケーキ　2個入</p>\n<p>1個当たり223kcal</p>\n<p class=\"price\"><span>462</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 75,
+      "text_preview": "生チョコケーキ 2個入 1個当たり223kcal 462 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533876_1996.html\" href=\"/recommend/original/detail/1533876_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823210.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">生チョコケーキ　2個入</p>\n<p>1個当たり223kcal</p>\n<p class=\"price\"><span>462</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "生チョコケーキ 2個入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "生チョコケーキ 2個入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823210.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 75,
+        "text_preview": "生チョコケーキ 2個入 1個当たり223kcal 462 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 75,
+        "text_preview": "生チョコケーキ 2個入 1個当たり223kcal 462 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 18,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533862_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533862_1996.html",
+    "source_product_id": "1533862_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "メロンデニッシュ 4本入 1本当たり189kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533862_1996.html\" href=\"/recommend/original/detail/1533862_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824877.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">メロンデニッシュ　4本入</p>\n<p>1本当たり189kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 76,
+      "text_preview": "メロンデニッシュ 4本入 1本当たり189kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533862_1996.html\" href=\"/recommend/original/detail/1533862_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824877.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">メロンデニッシュ　4本入</p>\n<p>1本当たり189kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "メロンデニッシュ 4本入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "メロンデニッシュ 4本入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824877.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 76,
+        "text_preview": "メロンデニッシュ 4本入 1本当たり189kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 76,
+        "text_preview": "メロンデニッシュ 4本入 1本当たり189kcal 214 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 19,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533861_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533861_1996.html",
+    "source_product_id": "1533861_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "NL ブランのハイカカオチョコ＆クランベリーパン 2個入 1個当たり79kcal 181 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533861_1996.html\" href=\"/recommend/original/detail/1533861_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824558.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　ブランのハイカカオチョコ＆クランベリーパン　2個入</p>\n<p>1個当たり79kcal</p>\n<p class=\"price\"><span>181</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 91,
+      "text_preview": "NL ブランのハイカカオチョコ＆クランベリーパン 2個入 1個当たり79kcal 181 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533861_1996.html\" href=\"/recommend/original/detail/1533861_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824558.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　ブランのハイカカオチョコ＆クランベリーパン　2個入</p>\n<p>1個当たり79kcal</p>\n<p class=\"price\"><span>181</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "NL ブランのハイカカオチョコ＆クランベリーパン 2個入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "NL ブランのハイカカオチョコ＆クランベリーパン 2個入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824558.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 91,
+        "text_preview": "NL ブランのハイカカオチョコ＆クランベリーパン 2個入 1個当たり79kcal 181 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 91,
+        "text_preview": "NL ブランのハイカカオチョコ＆クランベリーパン 2個入 1個当たり79kcal 181 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 20,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533860_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533860_1996.html",
+    "source_product_id": "1533860_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "NL ブランのハム＆チーズパン 2個入 1個当たり74kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533860_1996.html\" href=\"/recommend/original/detail/1533860_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824568.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　ブランのハム＆チーズパン　2個入</p>\n<p>1個当たり74kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "NL ブランのハム＆チーズパン 2個入 1個当たり74kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533860_1996.html\" href=\"/recommend/original/detail/1533860_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824568.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　ブランのハム＆チーズパン　2個入</p>\n<p>1個当たり74kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "NL ブランのハム＆チーズパン 2個入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "NL ブランのハム＆チーズパン 2個入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824568.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "NL ブランのハム＆チーズパン 2個入 1個当たり74kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "NL ブランのハム＆チーズパン 2個入 1個当たり74kcal 171 円(税込) 発売日 2026.11.03 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 21,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533859_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533859_1996.html",
+    "source_product_id": "1533859_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "NL たんぱく質が摂れるブラン入り食パン 4枚入 1枚当たり104kcal 194 円(税込) 発売日 2026.11.03 ※北海道・沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533859_1996.html\" href=\"/recommend/original/detail/1533859_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825655.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　たんぱく質が摂れるブラン入り食パン　4枚入</p>\n<p>1枚当たり104kcal</p>\n<p class=\"price\"><span>194</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※北海道・沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 92,
+      "text_preview": "NL たんぱく質が摂れるブラン入り食パン 4枚入 1枚当たり104kcal 194 円(税込) 発売日 2026.11.03 ※北海道・沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533859_1996.html\" href=\"/recommend/original/detail/1533859_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825655.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　たんぱく質が摂れるブラン入り食パン　4枚入</p>\n<p>1枚当たり104kcal</p>\n<p class=\"price\"><span>194</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※北海道・沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "NL たんぱく質が摂れるブラン入り食パン 4枚入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "NL たんぱく質が摂れるブラン入り食パン 4枚入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825655.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 92,
+        "text_preview": "NL たんぱく質が摂れるブラン入り食パン 4枚入 1枚当たり104kcal 194 円(税込) 発売日 2026.11.03 ※北海道・沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 92,
+        "text_preview": "NL たんぱく質が摂れるブラン入り食パン 4枚入 1枚当たり104kcal 194 円(税込) 発売日 2026.11.03 ※北海道・沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 22,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533835_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533835_1996.html",
+    "source_product_id": "1533835_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "卵黄のコクとベーコンの旨み 生パスタ 濃厚カルボナーラ 1包装当たり640kcal 646 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533835_1996.html\" href=\"/recommend/original/detail/1533835_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823442.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">卵黄のコクとベーコンの旨み　生パスタ　濃厚カルボナーラ</p>\n<p>1包装当たり640kcal</p>\n<p class=\"price\"><span>646</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 66,
+      "text_preview": "卵黄のコクとベーコンの旨み 生パスタ 濃厚カルボナーラ 1包装当たり640kcal 646 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533835_1996.html\" href=\"/recommend/original/detail/1533835_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823442.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">卵黄のコクとベーコンの旨み　生パスタ　濃厚カルボナーラ</p>\n<p>1包装当たり640kcal</p>\n<p class=\"price\"><span>646</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "卵黄のコクとベーコンの旨み 生パスタ 濃厚カルボナーラ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "卵黄のコクとベーコンの旨み 生パスタ 濃厚カルボナーラ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823442.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 66,
+        "text_preview": "卵黄のコクとベーコンの旨み 生パスタ 濃厚カルボナーラ 1包装当たり640kcal 646 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 66,
+        "text_preview": "卵黄のコクとベーコンの旨み 生パスタ 濃厚カルボナーラ 1包装当たり640kcal 646 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 23,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533834_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533834_1996.html",
+    "source_product_id": "1533834_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり41kcal 367 円(税込) 発売日 2026.11.03 ※中部地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533834_1996.html\" href=\"/recommend/original/detail/1533834_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822804.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">混ぜて食べる　海鮮ばくだん　まぐろ</p>\n<p>1包装当たり41kcal</p>\n<p class=\"price\"><span>367</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※中部地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 81,
+      "text_preview": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり41kcal 367 円(税込) 発売日 2026.11.03 ※中部地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533834_1996.html\" href=\"/recommend/original/detail/1533834_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822804.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">混ぜて食べる　海鮮ばくだん　まぐろ</p>\n<p>1包装当たり41kcal</p>\n<p class=\"price\"><span>367</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※中部地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "混ぜて食べる 海鮮ばくだん まぐろ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "混ぜて食べる 海鮮ばくだん まぐろ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822804.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 81,
+        "text_preview": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり41kcal 367 円(税込) 発売日 2026.11.03 ※中部地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 81,
+        "text_preview": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり41kcal 367 円(税込) 発売日 2026.11.03 ※中部地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 24,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533833_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533833_1996.html",
+    "source_product_id": "1533833_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり34kcal 346 円(税込) 発売日 2026.11.03 ※中部地域のローソンのみのお取り扱いとなります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533833_1996.html\" href=\"/recommend/original/detail/1533833_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822803.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">混ぜて食べる　海鮮ばくだん　まぐろ</p>\n<p>1包装当たり34kcal</p>\n<p class=\"price\"><span>346</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※中部地域のローソンのみのお取り扱いとなります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 80,
+      "text_preview": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり34kcal 346 円(税込) 発売日 2026.11.03 ※中部地域のローソンのみのお取り扱いとなります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533833_1996.html\" href=\"/recommend/original/detail/1533833_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822803.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">混ぜて食べる　海鮮ばくだん　まぐろ</p>\n<p>1包装当たり34kcal</p>\n<p class=\"price\"><span>346</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※中部地域のローソンのみのお取り扱いとなります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "混ぜて食べる 海鮮ばくだん まぐろ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "混ぜて食べる 海鮮ばくだん まぐろ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822803.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 80,
+        "text_preview": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり34kcal 346 円(税込) 発売日 2026.11.03 ※中部地域のローソンのみのお取り扱いとなります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 80,
+        "text_preview": "混ぜて食べる 海鮮ばくだん まぐろ 1包装当たり34kcal 346 円(税込) 発売日 2026.11.03 ※中部地域のローソンのみのお取り扱いとなります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 25,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533831_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533831_1996.html",
+    "source_product_id": "1533831_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "おかズドン！にんにく香味だれ鶏唐揚弁当 1包装当たり799kcal 667 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533831_1996.html\" href=\"/recommend/original/detail/1533831_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825017.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">おかズドン！にんにく香味だれ鶏唐揚弁当</p>\n<p>1包装当たり799kcal</p>\n<p class=\"price\"><span>667</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 84,
+      "text_preview": "おかズドン！にんにく香味だれ鶏唐揚弁当 1包装当たり799kcal 667 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533831_1996.html\" href=\"/recommend/original/detail/1533831_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825017.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">おかズドン！にんにく香味だれ鶏唐揚弁当</p>\n<p>1包装当たり799kcal</p>\n<p class=\"price\"><span>667</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "おかズドン！にんにく香味だれ鶏唐揚弁当",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "おかズドン！にんにく香味だれ鶏唐揚弁当"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825017.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 84,
+        "text_preview": "おかズドン！にんにく香味だれ鶏唐揚弁当 1包装当たり799kcal 667 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 84,
+        "text_preview": "おかズドン！にんにく香味だれ鶏唐揚弁当 1包装当たり799kcal 667 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 26,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533875_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533875_1996.html",
+    "source_product_id": "1533875_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ピーチティー 1本(240ml)当たり92kcal 134 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533875_1996.html\" href=\"/recommend/original/detail/1533875_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822318.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ピーチティー</p>\n<p>1本(240ml)当たり92kcal</p>\n<p class=\"price\"><span>134</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 50,
+      "text_preview": "ピーチティー 1本(240ml)当たり92kcal 134 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533875_1996.html\" href=\"/recommend/original/detail/1533875_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822318.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ピーチティー</p>\n<p>1本(240ml)当たり92kcal</p>\n<p class=\"price\"><span>134</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ピーチティー",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ピーチティー"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822318.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 50,
+        "text_preview": "ピーチティー 1本(240ml)当たり92kcal 134 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 50,
+        "text_preview": "ピーチティー 1本(240ml)当たり92kcal 134 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 27,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533874_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533874_1996.html",
+    "source_product_id": "1533874_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ピーチティー グランデ 1本(360ml)当たり139kcal 179 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533874_1996.html\" href=\"/recommend/original/detail/1533874_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822322.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ピーチティー　グランデ</p>\n<p>1本(360ml)当たり139kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 56,
+      "text_preview": "ピーチティー グランデ 1本(360ml)当たり139kcal 179 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533874_1996.html\" href=\"/recommend/original/detail/1533874_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822322.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ピーチティー　グランデ</p>\n<p>1本(360ml)当たり139kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ピーチティー グランデ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ピーチティー グランデ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822322.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 56,
+        "text_preview": "ピーチティー グランデ 1本(360ml)当たり139kcal 179 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 56,
+        "text_preview": "ピーチティー グランデ 1本(360ml)当たり139kcal 179 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 28,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533873_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533873_1996.html",
+    "source_product_id": "1533873_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "アップルティー グランデ 1本(360ml)当たり124kcal 179 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533873_1996.html\" href=\"/recommend/original/detail/1533873_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822319.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">アップルティー　グランデ</p>\n<p>1本(360ml)当たり124kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 57,
+      "text_preview": "アップルティー グランデ 1本(360ml)当たり124kcal 179 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533873_1996.html\" href=\"/recommend/original/detail/1533873_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822319.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">アップルティー　グランデ</p>\n<p>1本(360ml)当たり124kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "アップルティー グランデ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "アップルティー グランデ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822319.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 57,
+        "text_preview": "アップルティー グランデ 1本(360ml)当たり124kcal 179 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 57,
+        "text_preview": "アップルティー グランデ 1本(360ml)当たり124kcal 179 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 29,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533872_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533872_1996.html",
+    "source_product_id": "1533872_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "マスカットティー グランデ 1本(360ml)当たり123kcal 179 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533872_1996.html\" href=\"/recommend/original/detail/1533872_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822321.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">マスカットティー　グランデ</p>\n<p>1本(360ml)当たり123kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 58,
+      "text_preview": "マスカットティー グランデ 1本(360ml)当たり123kcal 179 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533872_1996.html\" href=\"/recommend/original/detail/1533872_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822321.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">マスカットティー　グランデ</p>\n<p>1本(360ml)当たり123kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "マスカットティー グランデ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "マスカットティー グランデ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822321.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 58,
+        "text_preview": "マスカットティー グランデ 1本(360ml)当たり123kcal 179 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 58,
+        "text_preview": "マスカットティー グランデ 1本(360ml)当たり123kcal 179 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 30,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533871_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533871_1996.html",
+    "source_product_id": "1533871_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "よくばり海鮮かき揚げ弁当 1包装当たり1,253kcal 797 円(税込) 発売日 2026.11.03 ※熱量は参照値となります。 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533871_1996.html\" href=\"/recommend/original/detail/1533871_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261103chubo0001.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">よくばり海鮮かき揚げ弁当</p>\n<p>1包装当たり1,253kcal</p>\n<p class=\"price\"><span>797</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 93,
+      "text_preview": "よくばり海鮮かき揚げ弁当 1包装当たり1,253kcal 797 円(税込) 発売日 2026.11.03 ※熱量は参照値となります。 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533871_1996.html\" href=\"/recommend/original/detail/1533871_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261103chubo0001.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">よくばり海鮮かき揚げ弁当</p>\n<p>1包装当たり1,253kcal</p>\n<p class=\"price\"><span>797</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "よくばり海鮮かき揚げ弁当",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "よくばり海鮮かき揚げ弁当"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l20261103chubo0001.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 93,
+        "text_preview": "よくばり海鮮かき揚げ弁当 1包装当たり1,253kcal 797 円(税込) 発売日 2026.11.03 ※熱量は参照値となります。 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 93,
+        "text_preview": "よくばり海鮮かき揚げ弁当 1包装当たり1,253kcal 797 円(税込) 発売日 2026.11.03 ※熱量は参照値となります。 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 31,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533827_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533827_1996.html",
+    "source_product_id": "1533827_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "炭火香る！豚バラ焼 1包装(60g)当たり211kcal 289 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533827_1996.html\" href=\"/recommend/original/detail/1533827_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823870.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">炭火香る！豚バラ焼</p>\n<p>1包装(60g)当たり211kcal</p>\n<p class=\"price\"><span>289</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 53,
+      "text_preview": "炭火香る！豚バラ焼 1包装(60g)当たり211kcal 289 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533827_1996.html\" href=\"/recommend/original/detail/1533827_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823870.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">炭火香る！豚バラ焼</p>\n<p>1包装(60g)当たり211kcal</p>\n<p class=\"price\"><span>289</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "炭火香る！豚バラ焼",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "炭火香る！豚バラ焼"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823870.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 53,
+        "text_preview": "炭火香る！豚バラ焼 1包装(60g)当たり211kcal 289 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 53,
+        "text_preview": "炭火香る！豚バラ焼 1包装(60g)当たり211kcal 289 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 32,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533826_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533826_1996.html",
+    "source_product_id": "1533826_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "手巻寿司 まぐろたたき 1包装当たり170kcal 279 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533826_1996.html\" href=\"/recommend/original/detail/1533826_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818671.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">手巻寿司　まぐろたたき</p>\n<p>1包装当たり170kcal</p>\n<p class=\"price\"><span>279</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 50,
+      "text_preview": "手巻寿司 まぐろたたき 1包装当たり170kcal 279 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533826_1996.html\" href=\"/recommend/original/detail/1533826_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818671.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">手巻寿司　まぐろたたき</p>\n<p>1包装当たり170kcal</p>\n<p class=\"price\"><span>279</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "手巻寿司 まぐろたたき",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "手巻寿司 まぐろたたき"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l818671.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 50,
+        "text_preview": "手巻寿司 まぐろたたき 1包装当たり170kcal 279 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 50,
+        "text_preview": "手巻寿司 まぐろたたき 1包装当たり170kcal 279 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 33,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533884_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533884_1996.html",
+    "source_product_id": "1533884_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "海鮮チゲラーメン 1食(64g)当たり296kcal 179 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533884_1996.html\" href=\"/recommend/original/detail/1533884_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821656.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">海鮮チゲラーメン</p>\n<p>1食(64g)当たり296kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 77,
+      "text_preview": "海鮮チゲラーメン 1食(64g)当たり296kcal 179 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533884_1996.html\" href=\"/recommend/original/detail/1533884_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821656.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">海鮮チゲラーメン</p>\n<p>1食(64g)当たり296kcal</p>\n<p class=\"price\"><span>179</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "海鮮チゲラーメン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "海鮮チゲラーメン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821656.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 77,
+        "text_preview": "海鮮チゲラーメン 1食(64g)当たり296kcal 179 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 77,
+        "text_preview": "海鮮チゲラーメン 1食(64g)当たり296kcal 179 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 34,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533883_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533883_1996.html",
+    "source_product_id": "1533883_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん 1食(92g)当たり427kcal 288 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533883_1996.html\" href=\"/recommend/original/detail/1533883_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822433.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">サンヨー食品　サッポロ一番　Ramen翡翠監修　地鶏だし塩らーめん</p>\n<p>1食(92g)当たり427kcal</p>\n<p class=\"price\"><span>288</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 76,
+      "text_preview": "サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん 1食(92g)当たり427kcal 288 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533883_1996.html\" href=\"/recommend/original/detail/1533883_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822433.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">サンヨー食品　サッポロ一番　Ramen翡翠監修　地鶏だし塩らーめん</p>\n<p>1食(92g)当たり427kcal</p>\n<p class=\"price\"><span>288</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822433.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 76,
+        "text_preview": "サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん 1食(92g)当たり427kcal 288 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 76,
+        "text_preview": "サンヨー食品 サッポロ一番 Ramen翡翠監修 地鶏だし塩らーめん 1食(92g)当たり427kcal 288 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 35,
+    "candidate_count": 36
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533836_5162.html",
+    "page_label": "11/3発売",
+    "page_release_date_hint": "2026-11-03",
+    "href_raw": "/recommend/original/detail/1533870_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533870_1996.html",
+    "source_product_id": "1533870_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "徳島産業 京風きな粉の秋わらび 1包装当たり156kcal 238 円(税込) 発売日 2026.11.03",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533870_1996.html\" href=\"/recommend/original/detail/1533870_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821325.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">徳島産業　京風きな粉の秋わらび</p>\n<p>1包装当たり156kcal</p>\n<p class=\"price\"><span>238</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 54,
+      "text_preview": "徳島産業 京風きな粉の秋わらび 1包装当たり156kcal 238 円(税込) 発売日 2026.11.03",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533870_1996.html\" href=\"/recommend/original/detail/1533870_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821325.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">徳島産業　京風きな粉の秋わらび</p>\n<p>1包装当たり156kcal</p>\n<p class=\"price\"><span>238</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.03</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "徳島産業 京風きな粉の秋わらび",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "徳島産業 京風きな粉の秋わらび"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821325.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 54,
+        "text_preview": "徳島産業 京風きな粉の秋わらび 1包装当たり156kcal 238 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 54,
+        "text_preview": "徳島産業 京風きな粉の秋わらび 1包装当たり156kcal 238 円(税込) 発売日 2026.11.03",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2667,
+        "text_preview": "からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 チーズピザまん 〜チーズすぎて滅！〜 1個当たり246kcal 259",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2727,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2967,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184kcal 181 円(税込) 発売日 2026.11.03 ※",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2998,
+        "text_preview": "Home 商品・おトク情報 新商品 11月3日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 からあげクン ケイジャンでイイじゃん味 1食(5個入)当たり231kcal 298 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 ソースが白イイじゃん シーフードオムライス 1包装当たり548kcal 775 円(税込) 発売日 2026.11.03 ※ナチュラルローソンではお取り扱いしておりません。 や・み・つ・き コク旨ごま油の韓国のりおにぎり 1包装当たり184",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 6158,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": "281円(税込)",
+        "product_link_count": 36
+      }
+    ],
+    "candidate_index": 36,
+    "candidate_count": 36
+  }
+]

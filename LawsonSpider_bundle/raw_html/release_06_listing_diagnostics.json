@@ -1,0 +1,2652 @@
+[
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533289_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533289_1996.html",
+    "source_product_id": "1533289_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533289_1996.html\" href=\"/recommend/original/detail/1533289_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823596.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　青いホイップのフルーツサンド</p>\n<p>1包装当たり255kcal</p>\n<p class=\"price\"><span>430</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 89,
+      "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533289_1996.html\" href=\"/recommend/original/detail/1533289_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823596.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　青いホイップのフルーツサンド</p>\n<p>1包装当たり255kcal</p>\n<p class=\"price\"><span>430</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "きまぐれクック監修 青いホイップのフルーツサンド",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "きまぐれクック監修 青いホイップのフルーツサンド"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823596.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 89,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 89,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 1,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533272_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533272_1996.html",
+    "source_product_id": "1533272_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533272_1996.html\" href=\"/recommend/original/detail/1533272_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823556.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　小海老ごはんの海老マヨネーズ</p>\n<p>1包装当たり273kcal</p>\n<p class=\"price\"><span>322</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 89,
+      "text_preview": "きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533272_1996.html\" href=\"/recommend/original/detail/1533272_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823556.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　小海老ごはんの海老マヨネーズ</p>\n<p>1包装当たり273kcal</p>\n<p class=\"price\"><span>322</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "きまぐれクック監修 小海老ごはんの海老マヨネーズ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "きまぐれクック監修 小海老ごはんの海老マヨネーズ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823556.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 89,
+        "text_preview": "きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 89,
+        "text_preview": "きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 2,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533300_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533300_1996.html",
+    "source_product_id": "1533300_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533300_1996.html\" href=\"/recommend/original/detail/1533300_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822860_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">Uchi Café×ゴディバ　どらもっち　ショコラ＆ショコラ</p>\n<p>1包装当たり271kcal</p>\n<p class=\"price\"><span>400</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 69,
+      "text_preview": "Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533300_1996.html\" href=\"/recommend/original/detail/1533300_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822860_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">Uchi Café×ゴディバ　どらもっち　ショコラ＆ショコラ</p>\n<p>1包装当たり271kcal</p>\n<p class=\"price\"><span>400</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822860_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 69,
+        "text_preview": "Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 69,
+        "text_preview": "Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 3,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533298_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533298_1996.html",
+    "source_product_id": "1533298_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533298_1996.html\" href=\"/recommend/original/detail/1533298_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820906_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">Uchi Café×ゴディバ　ショコラテリーヌクレープ</p>\n<p>1包装当たり267kcal</p>\n<p class=\"price\"><span>497</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 92,
+      "text_preview": "Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533298_1996.html\" href=\"/recommend/original/detail/1533298_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820906_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">Uchi Café×ゴディバ　ショコラテリーヌクレープ</p>\n<p>1包装当たり267kcal</p>\n<p class=\"price\"><span>497</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "Uchi Café×ゴディバ ショコラテリーヌクレープ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "Uchi Café×ゴディバ ショコラテリーヌクレープ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l820906_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 92,
+        "text_preview": "Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 92,
+        "text_preview": "Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 4,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533299_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533299_1996.html",
+    "source_product_id": "1533299_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "Uchi Café×ゴディバ ショコラパフェ 1包装当たり401kcal 589 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533299_1996.html\" href=\"/recommend/original/detail/1533299_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820242_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">Uchi Café×ゴディバ　ショコラパフェ</p>\n<p>1包装当たり401kcal</p>\n<p class=\"price\"><span>589</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 87,
+      "text_preview": "Uchi Café×ゴディバ ショコラパフェ 1包装当たり401kcal 589 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533299_1996.html\" href=\"/recommend/original/detail/1533299_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820242_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">Uchi Café×ゴディバ　ショコラパフェ</p>\n<p>1包装当たり401kcal</p>\n<p class=\"price\"><span>589</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "Uchi Café×ゴディバ ショコラパフェ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "Uchi Café×ゴディバ ショコラパフェ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l820242_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 87,
+        "text_preview": "Uchi Café×ゴディバ ショコラパフェ 1包装当たり401kcal 589 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 87,
+        "text_preview": "Uchi Café×ゴディバ ショコラパフェ 1包装当たり401kcal 589 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 5,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533296_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533296_1996.html",
+    "source_product_id": "1533296_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "もちどー きなこ 1個当たり380kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533296_1996.html\" href=\"/recommend/original/detail/1533296_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822954.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もちどー　きなこ</p>\n<p>1個当たり380kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 68,
+      "text_preview": "もちどー きなこ 1個当たり380kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533296_1996.html\" href=\"/recommend/original/detail/1533296_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822954.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もちどー　きなこ</p>\n<p>1個当たり380kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "もちどー きなこ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "もちどー きなこ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822954.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 68,
+        "text_preview": "もちどー きなこ 1個当たり380kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 68,
+        "text_preview": "もちどー きなこ 1個当たり380kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 6,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533295_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533295_1996.html",
+    "source_product_id": "1533295_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "もちどー シュガー 1個当たり384kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533295_1996.html\" href=\"/recommend/original/detail/1533295_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822955.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もちどー　シュガー</p>\n<p>1個当たり384kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 69,
+      "text_preview": "もちどー シュガー 1個当たり384kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533295_1996.html\" href=\"/recommend/original/detail/1533295_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822955.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もちどー　シュガー</p>\n<p>1個当たり384kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "もちどー シュガー",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "もちどー シュガー"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822955.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 69,
+        "text_preview": "もちどー シュガー 1個当たり384kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 69,
+        "text_preview": "もちどー シュガー 1個当たり384kcal 171 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 7,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533294_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533294_1996.html",
+    "source_product_id": "1533294_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "濃厚チーズのハムデニッシュ 1個当たり290kcal 192 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533294_1996.html\" href=\"/recommend/original/detail/1533294_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824214.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">濃厚チーズのハムデニッシュ</p>\n<p>1個当たり290kcal</p>\n<p class=\"price\"><span>192</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 73,
+      "text_preview": "濃厚チーズのハムデニッシュ 1個当たり290kcal 192 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533294_1996.html\" href=\"/recommend/original/detail/1533294_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824214.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">濃厚チーズのハムデニッシュ</p>\n<p>1個当たり290kcal</p>\n<p class=\"price\"><span>192</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "濃厚チーズのハムデニッシュ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "濃厚チーズのハムデニッシュ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824214.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 73,
+        "text_preview": "濃厚チーズのハムデニッシュ 1個当たり290kcal 192 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 73,
+        "text_preview": "濃厚チーズのハムデニッシュ 1個当たり290kcal 192 円(税込) 発売日 2026.10.20 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 8,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533293_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533293_1996.html",
+    "source_product_id": "1533293_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "つぶつぶコーンマヨネーズパン 1個当たり355kcal 203 円(税込) 発売日 2026.10.20 ※東北・沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533293_1996.html\" href=\"/recommend/original/detail/1533293_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824213.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">つぶつぶコーンマヨネーズパン</p>\n<p>1個当たり355kcal</p>\n<p class=\"price\"><span>203</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※東北・沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 81,
+      "text_preview": "つぶつぶコーンマヨネーズパン 1個当たり355kcal 203 円(税込) 発売日 2026.10.20 ※東北・沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533293_1996.html\" href=\"/recommend/original/detail/1533293_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824213.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">つぶつぶコーンマヨネーズパン</p>\n<p>1個当たり355kcal</p>\n<p class=\"price\"><span>203</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※東北・沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "つぶつぶコーンマヨネーズパン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "つぶつぶコーンマヨネーズパン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824213.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 81,
+        "text_preview": "つぶつぶコーンマヨネーズパン 1個当たり355kcal 203 円(税込) 発売日 2026.10.20 ※東北・沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 81,
+        "text_preview": "つぶつぶコーンマヨネーズパン 1個当たり355kcal 203 円(税込) 発売日 2026.10.20 ※東北・沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 9,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533292_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533292_1996.html",
+    "source_product_id": "1533292_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "パンケーキ 黒蜜＆黒糖ホイップ 4個入 1個当たり143kcal 235 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533292_1996.html\" href=\"/recommend/original/detail/1533292_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824007.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">パンケーキ　黒蜜＆黒糖ホイップ　4個入</p>\n<p>1個当たり143kcal</p>\n<p class=\"price\"><span>235</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 83,
+      "text_preview": "パンケーキ 黒蜜＆黒糖ホイップ 4個入 1個当たり143kcal 235 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533292_1996.html\" href=\"/recommend/original/detail/1533292_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824007.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">パンケーキ　黒蜜＆黒糖ホイップ　4個入</p>\n<p>1個当たり143kcal</p>\n<p class=\"price\"><span>235</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "パンケーキ 黒蜜＆黒糖ホイップ 4個入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "パンケーキ 黒蜜＆黒糖ホイップ 4個入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824007.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 83,
+        "text_preview": "パンケーキ 黒蜜＆黒糖ホイップ 4個入 1個当たり143kcal 235 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 83,
+        "text_preview": "パンケーキ 黒蜜＆黒糖ホイップ 4個入 1個当たり143kcal 235 円(税込) 発売日 2026.10.20 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 10,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533284_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533284_1996.html",
+    "source_product_id": "1533284_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "サクッと！からあげクン じゃがりこ明太チーズもんじゃ味 1食(5個入)当たり257kcal 298 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533284_1996.html\" href=\"/recommend/original/detail/1533284_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820899.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">サクッと！からあげクン　じゃがりこ明太チーズもんじゃ味</p>\n<p>1食(5個入)当たり257kcal</p>\n<p class=\"price\"><span>298</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 96,
+      "text_preview": "サクッと！からあげクン じゃがりこ明太チーズもんじゃ味 1食(5個入)当たり257kcal 298 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533284_1996.html\" href=\"/recommend/original/detail/1533284_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820899.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">サクッと！からあげクン　じゃがりこ明太チーズもんじゃ味</p>\n<p>1食(5個入)当たり257kcal</p>\n<p class=\"price\"><span>298</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "サクッと！からあげクン じゃがりこ明太チーズもんじゃ味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "サクッと！からあげクン じゃがりこ明太チーズもんじゃ味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l820899.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 96,
+        "text_preview": "サクッと！からあげクン じゃがりこ明太チーズもんじゃ味 1食(5個入)当たり257kcal 298 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 96,
+        "text_preview": "サクッと！からあげクン じゃがりこ明太チーズもんじゃ味 1食(5個入)当たり257kcal 298 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 11,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533291_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533291_1996.html",
+    "source_product_id": "1533291_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "トルティーヤ チーズ2倍！ハム＆チーズ 1包装当たり412kcal 408 円(税込) 発売日 2026.10.20",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533291_1996.html\" href=\"/recommend/original/detail/1533291_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824249.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">トルティーヤ　チーズ2倍！ハム＆チーズ</p>\n<p>1包装当たり412kcal</p>\n<p class=\"price\"><span>408</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 58,
+      "text_preview": "トルティーヤ チーズ2倍！ハム＆チーズ 1包装当たり412kcal 408 円(税込) 発売日 2026.10.20",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533291_1996.html\" href=\"/recommend/original/detail/1533291_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824249.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">トルティーヤ　チーズ2倍！ハム＆チーズ</p>\n<p>1包装当たり412kcal</p>\n<p class=\"price\"><span>408</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "トルティーヤ チーズ2倍！ハム＆チーズ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "トルティーヤ チーズ2倍！ハム＆チーズ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824249.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 58,
+        "text_preview": "トルティーヤ チーズ2倍！ハム＆チーズ 1包装当たり412kcal 408 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 58,
+        "text_preview": "トルティーヤ チーズ2倍！ハム＆チーズ 1包装当たり412kcal 408 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 12,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533290_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533290_1996.html",
+    "source_product_id": "1533290_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ピザロール あらびきウインナー2本 1包装当たり277kcal 333 円(税込) 発売日 2026.10.20",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533290_1996.html\" href=\"/recommend/original/detail/1533290_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822022.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ピザロール　あらびきウインナー2本</p>\n<p>1包装当たり277kcal</p>\n<p class=\"price\"><span>333</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 56,
+      "text_preview": "ピザロール あらびきウインナー2本 1包装当たり277kcal 333 円(税込) 発売日 2026.10.20",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533290_1996.html\" href=\"/recommend/original/detail/1533290_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822022.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ピザロール　あらびきウインナー2本</p>\n<p>1包装当たり277kcal</p>\n<p class=\"price\"><span>333</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ピザロール あらびきウインナー2本",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ピザロール あらびきウインナー2本"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822022.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 56,
+        "text_preview": "ピザロール あらびきウインナー2本 1包装当たり277kcal 333 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 56,
+        "text_preview": "ピザロール あらびきウインナー2本 1包装当たり277kcal 333 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 13,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533287_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533287_1996.html",
+    "source_product_id": "1533287_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "麺たっぷり！大盛 塩バジリコチーズ 1包装当たり579kcal 697 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 ※一部地域で販売終了となっております。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533287_1996.html\" href=\"/recommend/original/detail/1533287_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821727.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">麺たっぷり！大盛　塩バジリコチーズ</p>\n<p>1包装当たり579kcal</p>\n<p class=\"price\"><span>697</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li><li>※一部地域で販売終了となっております。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 102,
+      "text_preview": "麺たっぷり！大盛 塩バジリコチーズ 1包装当たり579kcal 697 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 ※一部地域で販売終了となっております。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533287_1996.html\" href=\"/recommend/original/detail/1533287_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821727.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">麺たっぷり！大盛　塩バジリコチーズ</p>\n<p>1包装当たり579kcal</p>\n<p class=\"price\"><span>697</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li><li>※一部地域で販売終了となっております。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "麺たっぷり！大盛 塩バジリコチーズ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "麺たっぷり！大盛 塩バジリコチーズ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821727.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 102,
+        "text_preview": "麺たっぷり！大盛 塩バジリコチーズ 1包装当たり579kcal 697 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 ※一部地域で販売終了となっております。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 102,
+        "text_preview": "麺たっぷり！大盛 塩バジリコチーズ 1包装当たり579kcal 697 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 ※一部地域で販売終了となっております。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 14,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533286_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533286_1996.html",
+    "source_product_id": "1533286_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "もっちり麺の油そば 濃厚醤油だれ 1包装当たり534kcal 559 円(税込) 発売日 2026.10.20 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533286_1996.html\" href=\"/recommend/original/detail/1533286_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821726.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もっちり麺の油そば　濃厚醤油だれ</p>\n<p>1包装当たり534kcal</p>\n<p class=\"price\"><span>559</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 91,
+      "text_preview": "もっちり麺の油そば 濃厚醤油だれ 1包装当たり534kcal 559 円(税込) 発売日 2026.10.20 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533286_1996.html\" href=\"/recommend/original/detail/1533286_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821726.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もっちり麺の油そば　濃厚醤油だれ</p>\n<p>1包装当たり534kcal</p>\n<p class=\"price\"><span>559</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "もっちり麺の油そば 濃厚醤油だれ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "もっちり麺の油そば 濃厚醤油だれ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821726.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 91,
+        "text_preview": "もっちり麺の油そば 濃厚醤油だれ 1包装当たり534kcal 559 円(税込) 発売日 2026.10.20 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 91,
+        "text_preview": "もっちり麺の油そば 濃厚醤油だれ 1包装当たり534kcal 559 円(税込) 発売日 2026.10.20 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 15,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533285_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533285_1996.html",
+    "source_product_id": "1533285_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "1食分の野菜あんかけラーメン 1包装当たり418kcal 599 円(税込) 発売日 2026.10.20 ※関東(新潟除く)・静岡・九州・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 ※近畿地域は12/15(火)発売となります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533285_1996.html\" href=\"/recommend/original/detail/1533285_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821238.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">1食分の野菜あんかけラーメン</p>\n<p>1包装当たり418kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※関東(新潟除く)・静岡・九州・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li><li>※近畿地域は12/15(火)発売となります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 127,
+      "text_preview": "1食分の野菜あんかけラーメン 1包装当たり418kcal 599 円(税込) 発売日 2026.10.20 ※関東(新潟除く)・静岡・九州・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 ※近畿地域は12/15(火)発売となります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533285_1996.html\" href=\"/recommend/original/detail/1533285_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821238.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">1食分の野菜あんかけラーメン</p>\n<p>1包装当たり418kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※関東(新潟除く)・静岡・九州・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li><li>※近畿地域は12/15(火)発売となります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "1食分の野菜あんかけラーメン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "1食分の野菜あんかけラーメン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821238.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 127,
+        "text_preview": "1食分の野菜あんかけラーメン 1包装当たり418kcal 599 円(税込) 発売日 2026.10.20 ※関東(新潟除く)・静岡・九州・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 ※近畿地域は12/15(火)発売となります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 127,
+        "text_preview": "1食分の野菜あんかけラーメン 1包装当たり418kcal 599 円(税込) 発売日 2026.10.20 ※関東(新潟除く)・静岡・九州・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 ※近畿地域は12/15(火)発売となります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 16,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533279_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533279_1996.html",
+    "source_product_id": "1533279_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "オーベルジーヌ監修 チキン焼カレー 1包装当たり428kcal 599 円(税込) 発売日 2026.10.20",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533279_1996.html\" href=\"/recommend/original/detail/1533279_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l790411.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">オーベルジーヌ監修　チキン焼カレー</p>\n<p>1包装当たり428kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 56,
+      "text_preview": "オーベルジーヌ監修 チキン焼カレー 1包装当たり428kcal 599 円(税込) 発売日 2026.10.20",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533279_1996.html\" href=\"/recommend/original/detail/1533279_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l790411.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">オーベルジーヌ監修　チキン焼カレー</p>\n<p>1包装当たり428kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "オーベルジーヌ監修 チキン焼カレー",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "オーベルジーヌ監修 チキン焼カレー"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l790411.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 56,
+        "text_preview": "オーベルジーヌ監修 チキン焼カレー 1包装当たり428kcal 599 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 56,
+        "text_preview": "オーベルジーヌ監修 チキン焼カレー 1包装当たり428kcal 599 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 17,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533276_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533276_1996.html",
+    "source_product_id": "1533276_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "グーコロ男爵バーガー(チーズソース) 1包装当たり588kcal 397 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533276_1996.html\" href=\"/recommend/original/detail/1533276_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261020chubo0002.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">グーコロ男爵バーガー(チーズソース)</p>\n<p>1包装当たり588kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 107,
+      "text_preview": "グーコロ男爵バーガー(チーズソース) 1包装当たり588kcal 397 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533276_1996.html\" href=\"/recommend/original/detail/1533276_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261020chubo0002.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">グーコロ男爵バーガー(チーズソース)</p>\n<p>1包装当たり588kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "グーコロ男爵バーガー(チーズソース)",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "グーコロ男爵バーガー(チーズソース)"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l20261020chubo0002.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 107,
+        "text_preview": "グーコロ男爵バーガー(チーズソース) 1包装当たり588kcal 397 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 107,
+        "text_preview": "グーコロ男爵バーガー(チーズソース) 1包装当たり588kcal 397 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 18,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533275_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533275_1996.html",
+    "source_product_id": "1533275_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "グーコロ男爵＆ハンバーグ弁当(チーズソース) 1包装当たり931kcal 745 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533275_1996.html\" href=\"/recommend/original/detail/1533275_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261020chubo0001.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">グーコロ男爵＆ハンバーグ弁当(チーズソース)</p>\n<p>1包装当たり931kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 111,
+      "text_preview": "グーコロ男爵＆ハンバーグ弁当(チーズソース) 1包装当たり931kcal 745 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533275_1996.html\" href=\"/recommend/original/detail/1533275_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261020chubo0001.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">グーコロ男爵＆ハンバーグ弁当(チーズソース)</p>\n<p>1包装当たり931kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "グーコロ男爵＆ハンバーグ弁当(チーズソース)",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "グーコロ男爵＆ハンバーグ弁当(チーズソース)"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l20261020chubo0001.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 111,
+        "text_preview": "グーコロ男爵＆ハンバーグ弁当(チーズソース) 1包装当たり931kcal 745 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 111,
+        "text_preview": "グーコロ男爵＆ハンバーグ弁当(チーズソース) 1包装当たり931kcal 745 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 19,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533274_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533274_1996.html",
+    "source_product_id": "1533274_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "チーズソースのソーセージ盛り 1包装当たり540kcal 497 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533274_1996.html\" href=\"/recommend/original/detail/1533274_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261020chubo0003.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チーズソースのソーセージ盛り</p>\n<p>1包装当たり540kcal</p>\n<p class=\"price\"><span>497</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 93,
+      "text_preview": "チーズソースのソーセージ盛り 1包装当たり540kcal 497 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533274_1996.html\" href=\"/recommend/original/detail/1533274_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261020chubo0003.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チーズソースのソーセージ盛り</p>\n<p>1包装当たり540kcal</p>\n<p class=\"price\"><span>497</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "チーズソースのソーセージ盛り",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "チーズソースのソーセージ盛り"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l20261020chubo0003.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 93,
+        "text_preview": "チーズソースのソーセージ盛り 1包装当たり540kcal 497 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 93,
+        "text_preview": "チーズソースのソーセージ盛り 1包装当たり540kcal 497 円(税込) 発売日 2026.10.20 ※熱量は参照値となります。 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 20,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533271_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533271_1996.html",
+    "source_product_id": "1533271_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "エアリアル トムヤムクン味 1包装(55g)当たり315kcal 178 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533271_1996.html\" href=\"/recommend/original/detail/1533271_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818809_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">エアリアル　トムヤムクン味</p>\n<p>1包装(55g)当たり315kcal</p>\n<p class=\"price\"><span>178</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 87,
+      "text_preview": "エアリアル トムヤムクン味 1包装(55g)当たり315kcal 178 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533271_1996.html\" href=\"/recommend/original/detail/1533271_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818809_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">エアリアル　トムヤムクン味</p>\n<p>1包装(55g)当たり315kcal</p>\n<p class=\"price\"><span>178</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "エアリアル トムヤムクン味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "エアリアル トムヤムクン味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l818809_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 87,
+        "text_preview": "エアリアル トムヤムクン味 1包装(55g)当たり315kcal 178 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 87,
+        "text_preview": "エアリアル トムヤムクン味 1包装(55g)当たり315kcal 178 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 21,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533270_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533270_1996.html",
+    "source_product_id": "1533270_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "エビタルタルスティック 1包装(55g)当たり63kcal 225 円(税込) 発売日 2026.10.20",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533270_1996.html\" href=\"/recommend/original/detail/1533270_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822570.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">エビタルタルスティック</p>\n<p>1包装(55g)当たり63kcal</p>\n<p class=\"price\"><span>225</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 54,
+      "text_preview": "エビタルタルスティック 1包装(55g)当たり63kcal 225 円(税込) 発売日 2026.10.20",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533270_1996.html\" href=\"/recommend/original/detail/1533270_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822570.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">エビタルタルスティック</p>\n<p>1包装(55g)当たり63kcal</p>\n<p class=\"price\"><span>225</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "エビタルタルスティック",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "エビタルタルスティック"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822570.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 54,
+        "text_preview": "エビタルタルスティック 1包装(55g)当たり63kcal 225 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 54,
+        "text_preview": "エビタルタルスティック 1包装(55g)当たり63kcal 225 円(税込) 発売日 2026.10.20",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 22,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533269_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533269_1996.html",
+    "source_product_id": "1533269_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "麺大盛り 魚介香る油そば 1食(155g)当たり699kcal 198 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533269_1996.html\" href=\"/recommend/original/detail/1533269_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l819313.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">麺大盛り　魚介香る油そば</p>\n<p>1食(155g)当たり699kcal</p>\n<p class=\"price\"><span>198</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "麺大盛り 魚介香る油そば 1食(155g)当たり699kcal 198 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533269_1996.html\" href=\"/recommend/original/detail/1533269_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l819313.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">麺大盛り　魚介香る油そば</p>\n<p>1食(155g)当たり699kcal</p>\n<p class=\"price\"><span>198</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "麺大盛り 魚介香る油そば",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "麺大盛り 魚介香る油そば"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l819313.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "麺大盛り 魚介香る油そば 1食(155g)当たり699kcal 198 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "麺大盛り 魚介香る油そば 1食(155g)当たり699kcal 198 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 23,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533268_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533268_1996.html",
+    "source_product_id": "1533268_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "プロテインバー キャラメル味 1包装(40g)当たり191kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533268_1996.html\" href=\"/recommend/original/detail/1533268_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823931.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">プロテインバー　キャラメル味</p>\n<p>1包装(40g)当たり191kcal</p>\n<p class=\"price\"><span>150</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 84,
+      "text_preview": "プロテインバー キャラメル味 1包装(40g)当たり191kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533268_1996.html\" href=\"/recommend/original/detail/1533268_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823931.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">プロテインバー　キャラメル味</p>\n<p>1包装(40g)当たり191kcal</p>\n<p class=\"price\"><span>150</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "プロテインバー キャラメル味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "プロテインバー キャラメル味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823931.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 84,
+        "text_preview": "プロテインバー キャラメル味 1包装(40g)当たり191kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 84,
+        "text_preview": "プロテインバー キャラメル味 1包装(40g)当たり191kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 24,
+    "candidate_count": 25
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533304_5162.html",
+    "page_label": "10/20発売",
+    "page_release_date_hint": "2026-10-20",
+    "href_raw": "/recommend/original/detail/1533267_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533267_1996.html",
+    "source_product_id": "1533267_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "プロテインバー チョコレート味 1包装(40g)当たり190kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533267_1996.html\" href=\"/recommend/original/detail/1533267_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823929.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">プロテインバー　チョコレート味</p>\n<p>1包装(40g)当たり190kcal</p>\n<p class=\"price\"><span>150</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 85,
+      "text_preview": "プロテインバー チョコレート味 1包装(40g)当たり190kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533267_1996.html\" href=\"/recommend/original/detail/1533267_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823929.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">プロテインバー　チョコレート味</p>\n<p>1包装(40g)当たり190kcal</p>\n<p class=\"price\"><span>150</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.20</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "プロテインバー チョコレート味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "プロテインバー チョコレート味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823929.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 85,
+        "text_preview": "プロテインバー チョコレート味 1包装(40g)当たり190kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 85,
+        "text_preview": "プロテインバー チョコレート味 1包装(40g)当たり190kcal 150 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2113,
+        "text_preview": "きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2026.10.20 Uchi Café×ゴディバ ショコラテリーヌクレープ 1包装当たり267kcal 497 円(税込",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2173,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2413,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショコラ 1包装当たり271kcal 400 円(税込) 発売日 2",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2445,
+        "text_preview": "Home 商品・おトク情報 新商品 10月20日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 青いホイップのフルーツサンド 1包装当たり255kcal 430 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 小海老ごはんの海老マヨネーズ 1包装当たり273kcal 322 円(税込) 発売日 2026.10.20 ※ナチュラルローソンではお取り扱いしておりません。 Uchi Café×ゴディバ どらもっち ショコラ＆ショ",
+        "price_match": null,
+        "product_link_count": 25
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5605,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 25
+      }
+    ],
+    "candidate_index": 25,
+    "candidate_count": 25
+  }
+]

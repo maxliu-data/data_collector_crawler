@@ -1,0 +1,2690 @@
+{
+  "summary": {
+    "dom_image_count": 52,
+    "canvas_success_count": 50,
+    "canvas_error_count": 2,
+    "screenshot_success_count": 0,
+    "undecoded_count": 0,
+    "background_image_count": 189,
+    "cache_index_count": 191
+  },
+  "images": [
+    {
+      "index": 0,
+      "url": "https://www.7-11.com.tw/images/logo.png",
+      "src": "/images/logo.png",
+      "dataSrc": "",
+      "alt": "7-ELEVEN",
+      "complete": true,
+      "naturalWidth": 209,
+      "naturalHeight": 36,
+      "renderedWidth": 124,
+      "renderedHeight": 21,
+      "display": "inline",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "none",
+      "visible": true,
+      "parentClass": "u-logo",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/images/logo.png",
+        "path:/images/logo.png",
+        "path-lower:/images/logo.png"
+      ]
+    },
+    {
+      "index": 1,
+      "url": "https://www.7-11.com.tw/freshfoods/19_star/images/star_356.png",
+      "src": "19_star/images/star_356.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/19_star/images/star_356.png",
+        "path:/freshfoods/19_star/images/star_356.png",
+        "path-lower:/freshfoods/19_star/images/star_356.png"
+      ]
+    },
+    {
+      "index": 2,
+      "url": "https://www.7-11.com.tw/freshfoods/19_star/images/star_357.png",
+      "src": "19_star/images/star_357.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/19_star/images/star_357.png",
+        "path:/freshfoods/19_star/images/star_357.png",
+        "path-lower:/freshfoods/19_star/images/star_357.png"
+      ]
+    },
+    {
+      "index": 3,
+      "url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_632.png",
+      "src": "1_Ricerolls/images/ricerolls_632.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_632.png",
+        "path:/freshfoods/1_Ricerolls/images/ricerolls_632.png",
+        "path-lower:/freshfoods/1_ricerolls/images/ricerolls_632.png"
+      ]
+    },
+    {
+      "index": 4,
+      "url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_633.png",
+      "src": "1_Ricerolls/images/ricerolls_633.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_633.png",
+        "path:/freshfoods/1_Ricerolls/images/ricerolls_633.png",
+        "path-lower:/freshfoods/1_ricerolls/images/ricerolls_633.png"
+      ]
+    },
+    {
+      "index": 5,
+      "url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_634.png",
+      "src": "1_Ricerolls/images/ricerolls_634.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_634.png",
+        "path:/freshfoods/1_Ricerolls/images/ricerolls_634.png",
+        "path-lower:/freshfoods/1_ricerolls/images/ricerolls_634.png"
+      ]
+    },
+    {
+      "index": 6,
+      "url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_635.png",
+      "src": "1_Ricerolls/images/ricerolls_635.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_635.png",
+        "path:/freshfoods/1_Ricerolls/images/ricerolls_635.png",
+        "path-lower:/freshfoods/1_ricerolls/images/ricerolls_635.png"
+      ]
+    },
+    {
+      "index": 7,
+      "url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_636.png",
+      "src": "1_Ricerolls/images/ricerolls_636.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_636.png",
+        "path:/freshfoods/1_Ricerolls/images/ricerolls_636.png",
+        "path-lower:/freshfoods/1_ricerolls/images/ricerolls_636.png"
+      ]
+    },
+    {
+      "index": 8,
+      "url": "https://www.7-11.com.tw/freshfoods/16_sandwich/images/sandwich_168.png",
+      "src": "16_sandwich/images/sandwich_168.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/16_sandwich/images/sandwich_168.png",
+        "path:/freshfoods/16_sandwich/images/sandwich_168.png",
+        "path-lower:/freshfoods/16_sandwich/images/sandwich_168.png"
+      ]
+    },
+    {
+      "index": 9,
+      "url": "https://www.7-11.com.tw/freshfoods/16_sandwich/images/sandwich_169.png",
+      "src": "16_sandwich/images/sandwich_169.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/16_sandwich/images/sandwich_169.png",
+        "path:/freshfoods/16_sandwich/images/sandwich_169.png",
+        "path-lower:/freshfoods/16_sandwich/images/sandwich_169.png"
+      ]
+    },
+    {
+      "index": 10,
+      "url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1364.png",
+      "src": "2_Light/images/light_1364.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1364.png",
+        "path:/freshfoods/2_Light/images/light_1364.png",
+        "path-lower:/freshfoods/2_light/images/light_1364.png"
+      ]
+    },
+    {
+      "index": 11,
+      "url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1365.png",
+      "src": "2_Light/images/light_1365.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1365.png",
+        "path:/freshfoods/2_Light/images/light_1365.png",
+        "path-lower:/freshfoods/2_light/images/light_1365.png"
+      ]
+    },
+    {
+      "index": 12,
+      "url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1366.png",
+      "src": "2_Light/images/light_1366.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1366.png",
+        "path:/freshfoods/2_Light/images/light_1366.png",
+        "path-lower:/freshfoods/2_light/images/light_1366.png"
+      ]
+    },
+    {
+      "index": 13,
+      "url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1367.png",
+      "src": "2_Light/images/light_1367.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1367.png",
+        "path:/freshfoods/2_Light/images/light_1367.png",
+        "path-lower:/freshfoods/2_light/images/light_1367.png"
+      ]
+    },
+    {
+      "index": 14,
+      "url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1368.png",
+      "src": "2_Light/images/light_1368.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1368.png",
+        "path:/freshfoods/2_Light/images/light_1368.png",
+        "path-lower:/freshfoods/2_light/images/light_1368.png"
+      ]
+    },
+    {
+      "index": 15,
+      "url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_459.png",
+      "src": "4_Snacks/images/Snacks_459.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_459.png",
+        "path:/freshfoods/4_Snacks/images/Snacks_459.png",
+        "path-lower:/freshfoods/4_snacks/images/snacks_459.png"
+      ]
+    },
+    {
+      "index": 16,
+      "url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_460.png",
+      "src": "4_Snacks/images/Snacks_460.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_460.png",
+        "path:/freshfoods/4_Snacks/images/Snacks_460.png",
+        "path-lower:/freshfoods/4_snacks/images/snacks_460.png"
+      ]
+    },
+    {
+      "index": 17,
+      "url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_461.png",
+      "src": "4_Snacks/images/Snacks_461.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_461.png",
+        "path:/freshfoods/4_Snacks/images/Snacks_461.png",
+        "path-lower:/freshfoods/4_snacks/images/snacks_461.png"
+      ]
+    },
+    {
+      "index": 18,
+      "url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_462.png",
+      "src": "4_Snacks/images/Snacks_462.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_462.png",
+        "path:/freshfoods/4_Snacks/images/Snacks_462.png",
+        "path-lower:/freshfoods/4_snacks/images/snacks_462.png"
+      ]
+    },
+    {
+      "index": 19,
+      "url": "https://www.7-11.com.tw/freshfoods/5_ForeignDishes/images/ForeignDishes_498.png",
+      "src": "5_ForeignDishes/images/ForeignDishes_498.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/5_ForeignDishes/images/ForeignDishes_498.png",
+        "path:/freshfoods/5_ForeignDishes/images/ForeignDishes_498.png",
+        "path-lower:/freshfoods/5_foreigndishes/images/foreigndishes_498.png"
+      ]
+    },
+    {
+      "index": 20,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_274.png",
+      "src": "6_Noodles/images/Noodles_274.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_274.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_274.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_274.png"
+      ]
+    },
+    {
+      "index": 21,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_275.png",
+      "src": "6_Noodles/images/Noodles_275.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_275.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_275.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_275.png"
+      ]
+    },
+    {
+      "index": 22,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_276.png",
+      "src": "6_Noodles/images/Noodles_276.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_276.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_276.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_276.png"
+      ]
+    },
+    {
+      "index": 23,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_277.png",
+      "src": "6_Noodles/images/Noodles_277.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_277.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_277.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_277.png"
+      ]
+    },
+    {
+      "index": 24,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_278.png",
+      "src": "6_Noodles/images/Noodles_278.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_278.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_278.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_278.png"
+      ]
+    },
+    {
+      "index": 25,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_279.png",
+      "src": "6_Noodles/images/Noodles_279.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_279.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_279.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_279.png"
+      ]
+    },
+    {
+      "index": 26,
+      "url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_280.png",
+      "src": "6_Noodles/images/Noodles_280.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_280.png",
+        "path:/freshfoods/6_Noodles/images/Noodles_280.png",
+        "path-lower:/freshfoods/6_noodles/images/noodles_280.png"
+      ]
+    },
+    {
+      "index": 27,
+      "url": "https://www.7-11.com.tw/freshfoods/7_Oden/images/Oden_173.png",
+      "src": "7_Oden/images/Oden_173.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/7_Oden/images/Oden_173.png",
+        "path:/freshfoods/7_Oden/images/Oden_173.png",
+        "path-lower:/freshfoods/7_oden/images/oden_173.png"
+      ]
+    },
+    {
+      "index": 28,
+      "url": "https://www.7-11.com.tw/freshfoods/8_Bigbite/images/Bigbite_48.png",
+      "src": "8_Bigbite/images/Bigbite_48.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/8_Bigbite/images/Bigbite_48.png",
+        "path:/freshfoods/8_Bigbite/images/Bigbite_48.png",
+        "path-lower:/freshfoods/8_bigbite/images/bigbite_48.png"
+      ]
+    },
+    {
+      "index": 29,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1317.png",
+      "src": "11_bread/images/bread_1317.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1317.png",
+        "path:/freshfoods/11_bread/images/bread_1317.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1317.png"
+      ]
+    },
+    {
+      "index": 30,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1318.png",
+      "src": "11_bread/images/bread_1318.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1318.png",
+        "path:/freshfoods/11_bread/images/bread_1318.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1318.png"
+      ]
+    },
+    {
+      "index": 31,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1319.png",
+      "src": "11_bread/images/bread_1319.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1319.png",
+        "path:/freshfoods/11_bread/images/bread_1319.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1319.png"
+      ]
+    },
+    {
+      "index": 32,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1320.png",
+      "src": "11_bread/images/bread_1320.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1320.png",
+        "path:/freshfoods/11_bread/images/bread_1320.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1320.png"
+      ]
+    },
+    {
+      "index": 33,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1321.png",
+      "src": "11_bread/images/bread_1321.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1321.png",
+        "path:/freshfoods/11_bread/images/bread_1321.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1321.png"
+      ]
+    },
+    {
+      "index": 34,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1322.png",
+      "src": "11_bread/images/bread_1322.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1322.png",
+        "path:/freshfoods/11_bread/images/bread_1322.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1322.png"
+      ]
+    },
+    {
+      "index": 35,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1323.png",
+      "src": "11_bread/images/bread_1323.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1323.png",
+        "path:/freshfoods/11_bread/images/bread_1323.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1323.png"
+      ]
+    },
+    {
+      "index": 36,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1324.png",
+      "src": "11_bread/images/bread_1324.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1324.png",
+        "path:/freshfoods/11_bread/images/bread_1324.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1324.png"
+      ]
+    },
+    {
+      "index": 37,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1325.png",
+      "src": "11_bread/images/bread_1325.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1325.png",
+        "path:/freshfoods/11_bread/images/bread_1325.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1325.png"
+      ]
+    },
+    {
+      "index": 38,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1326.png",
+      "src": "11_bread/images/bread_1326.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1326.png",
+        "path:/freshfoods/11_bread/images/bread_1326.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1326.png"
+      ]
+    },
+    {
+      "index": 39,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1327.png",
+      "src": "11_bread/images/bread_1327.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1327.png",
+        "path:/freshfoods/11_bread/images/bread_1327.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1327.png"
+      ]
+    },
+    {
+      "index": 40,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1328.png",
+      "src": "11_bread/images/bread_1328.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1328.png",
+        "path:/freshfoods/11_bread/images/bread_1328.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1328.png"
+      ]
+    },
+    {
+      "index": 41,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1329.png",
+      "src": "11_bread/images/bread_1329.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1329.png",
+        "path:/freshfoods/11_bread/images/bread_1329.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1329.png"
+      ]
+    },
+    {
+      "index": 42,
+      "url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1330.png",
+      "src": "11_bread/images/bread_1330.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1330.png",
+        "path:/freshfoods/11_bread/images/bread_1330.png",
+        "path-lower:/freshfoods/11_bread/images/bread_1330.png"
+      ]
+    },
+    {
+      "index": 43,
+      "url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_158.png",
+      "src": "17_ohlala/images/ohlala_158.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_158.png",
+        "path:/freshfoods/17_ohlala/images/ohlala_158.png",
+        "path-lower:/freshfoods/17_ohlala/images/ohlala_158.png"
+      ]
+    },
+    {
+      "index": 44,
+      "url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_159.png",
+      "src": "17_ohlala/images/ohlala_159.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_159.png",
+        "path:/freshfoods/17_ohlala/images/ohlala_159.png",
+        "path-lower:/freshfoods/17_ohlala/images/ohlala_159.png"
+      ]
+    },
+    {
+      "index": 45,
+      "url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_160.png",
+      "src": "17_ohlala/images/ohlala_160.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_160.png",
+        "path:/freshfoods/17_ohlala/images/ohlala_160.png",
+        "path-lower:/freshfoods/17_ohlala/images/ohlala_160.png"
+      ]
+    },
+    {
+      "index": 46,
+      "url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_161.png",
+      "src": "17_ohlala/images/ohlala_161.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_161.png",
+        "path:/freshfoods/17_ohlala/images/ohlala_161.png",
+        "path-lower:/freshfoods/17_ohlala/images/ohlala_161.png"
+      ]
+    },
+    {
+      "index": 47,
+      "url": "https://www.7-11.com.tw/freshfoods/18_veg/images/veg_180.png",
+      "src": "18_veg/images/veg_180.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/18_veg/images/veg_180.png",
+        "path:/freshfoods/18_veg/images/veg_180.png",
+        "path-lower:/freshfoods/18_veg/images/veg_180.png"
+      ]
+    },
+    {
+      "index": 48,
+      "url": "https://www.7-11.com.tw/freshfoods/18_veg/images/veg_181.png",
+      "src": "18_veg/images/veg_181.png",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 287,
+      "naturalHeight": 215,
+      "renderedWidth": 263,
+      "renderedHeight": 197,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/freshfoods/18_veg/images/veg_181.png",
+        "path:/freshfoods/18_veg/images/veg_181.png",
+        "path-lower:/freshfoods/18_veg/images/veg_181.png"
+      ]
+    },
+    {
+      "index": 49,
+      "url": "https://www.7-11.com.tw/images/web.gif",
+      "src": "/images/web.gif",
+      "dataSrc": "",
+      "alt": "",
+      "complete": true,
+      "naturalWidth": 153,
+      "naturalHeight": 59,
+      "renderedWidth": 93,
+      "renderedHeight": 36,
+      "display": "inline",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "none",
+      "visible": true,
+      "parentClass": "",
+      "canvasStatus": "success",
+      "canvasError": null,
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://www.7-11.com.tw/images/web.gif",
+        "path:/images/web.gif",
+        "path-lower:/images/web.gif"
+      ]
+    },
+    {
+      "index": 50,
+      "url": "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Wed%2C%2004%20Nov%202026%2006%3A52%3A56%20GMT&n=-8&b=7-ELEVEN&.yp=406490&f=https%3A%2F%2Fwww.7-11.com.tw%2Ffreshfoods%2Fhot.aspx&enc=UTF-8&yv=1.17.1&tagmgr=gtm",
+      "src": "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Wed%2C%2004%20Nov%202026%2006%3A52%3A56%20GMT&n=-8&b=7-ELEVEN&.yp=406490&f=https%3A%2F%2Fwww.7-11.com.tw%2Ffreshfoods%2Fhot.aspx&enc=UTF-8&yv=1.17.1&tagmgr=gtm",
+      "dataSrc": "",
+      "alt": "dot image pixel",
+      "complete": true,
+      "naturalWidth": 1,
+      "naturalHeight": 1,
+      "renderedWidth": 0,
+      "renderedHeight": 0,
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "none",
+      "visible": false,
+      "parentClass": "",
+      "canvasStatus": "error",
+      "canvasError": "Failed to execute 'toDataURL' on 'HTMLCanvasElement': Tainted canvases may not be exported.",
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Wed%2C%2004%20Nov%202026%2006%3A52%3A56%20GMT&n=-8&b=7-ELEVEN&.yp=406490&f=https%3A%2F%2Fwww.7-11.com.tw%2Ffreshfoods%2Fhot.aspx&enc=UTF-8&yv=1.17.1&tagmgr=gtm",
+        "path:/sp.pl",
+        "path-lower:/sp.pl"
+      ]
+    },
+    {
+      "index": 51,
+      "url": "https://sp.analytics.yahoo.com/sp.pl?a=10000&b=7-ELEVEN&.yp=406490&f=https%3A%2F%2Fwww.7-11.com.tw%2Ffreshfoods%2Fhot.aspx&enc=UTF-8&yv=1.17.1&et=custom&ea=freshfood&tagmgr=gtm",
+      "src": "https://sp.analytics.yahoo.com/sp.pl?a=10000&b=7-ELEVEN&.yp=406490&f=https%3A%2F%2Fwww.7-11.com.tw%2Ffreshfoods%2Fhot.aspx&enc=UTF-8&yv=1.17.1&et=custom&ea=freshfood&tagmgr=gtm",
+      "dataSrc": "",
+      "alt": "dot image pixel",
+      "complete": true,
+      "naturalWidth": 1,
+      "naturalHeight": 1,
+      "renderedWidth": 0,
+      "renderedHeight": 0,
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "transform": "none",
+      "visible": false,
+      "parentClass": "",
+      "canvasStatus": "error",
+      "canvasError": "Failed to execute 'toDataURL' on 'HTMLCanvasElement': Tainted canvases may not be exported.",
+      "cacheStatus": "stored",
+      "cacheKeys": [
+        "https://sp.analytics.yahoo.com/sp.pl?a=10000&b=7-ELEVEN&.yp=406490&f=https%3A%2F%2Fwww.7-11.com.tw%2Ffreshfoods%2Fhot.aspx&enc=UTF-8&yv=1.17.1&et=custom&ea=freshfood&tagmgr=gtm",
+        "path:/sp.pl",
+        "path-lower:/sp.pl"
+      ]
+    }
+  ],
+  "background_images": [
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 18
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 18
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 18
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 18
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 18
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 209,
+      "renderedHeight": 21
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "SPAN",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/arrow.gif\")",
+      "renderedWidth": 0,
+      "renderedHeight": 0
+    },
+    {
+      "tagName": "A",
+      "className": "u-fb",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 24,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "u-ig",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 24,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "u-tik",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 24,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "u-ichaneel",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/logo_ichannel.png\")",
+      "renderedWidth": 130,
+      "renderedHeight": 20
+    },
+    {
+      "tagName": "A",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 28,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 28,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 28,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 28,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "A",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/icon.png\")",
+      "renderedWidth": 28,
+      "renderedHeight": 24
+    },
+    {
+      "tagName": "DIV",
+      "className": "swiper-slide slide swiper-slide-duplicate swiper-slide-next swiper-slide-duplicate-prev",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/fresh_kv0.jpg\")",
+      "renderedWidth": 1231,
+      "renderedHeight": 328
+    },
+    {
+      "tagName": "DIV",
+      "className": "swiper-slide slide swiper-slide-duplicate-active swiper-slide-prev swiper-slide-duplicate-next",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/fresh_kv0.jpg\")",
+      "renderedWidth": 1231,
+      "renderedHeight": 328
+    },
+    {
+      "tagName": "DIV",
+      "className": "swiper-slide slide swiper-slide-duplicate swiper-slide-active swiper-slide-duplicate-prev",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/fresh_kv0.jpg\")",
+      "renderedWidth": 1231,
+      "renderedHeight": 328
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    },
+    {
+      "tagName": "DIV",
+      "className": "new",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/freshfoods/images/new.png\")",
+      "renderedWidth": 77,
+      "renderedHeight": 37
+    },
+    {
+      "tagName": "FIGURE",
+      "className": "",
+      "backgroundImage": "url(\"https://www.7-11.com.tw/images/hot_bg.jpg\")",
+      "renderedWidth": 263,
+      "renderedHeight": 197
+    }
+  ]
+}

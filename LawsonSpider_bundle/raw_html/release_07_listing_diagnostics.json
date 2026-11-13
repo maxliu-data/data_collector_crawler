@@ -1,0 +1,426 @@
+[
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533305_5162.html",
+    "page_label": "10/19発売",
+    "page_release_date_hint": "2026-10-19",
+    "href_raw": "/recommend/original/detail/1533288_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533288_1996.html",
+    "source_product_id": "1533288_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533288_1996.html\" href=\"/recommend/original/detail/1533288_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821236.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　生パスタ　濃厚カニクリーム</p>\n<p>1包装当たり516kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 88,
+      "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533288_1996.html\" href=\"/recommend/original/detail/1533288_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821236.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　生パスタ　濃厚カニクリーム</p>\n<p>1包装当たり516kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "きまぐれクック監修 生パスタ 濃厚カニクリーム",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "きまぐれクック監修 生パスタ 濃厚カニクリーム"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821236.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 88,
+        "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 88,
+        "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 356,
+        "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり47",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 416,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 656,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 688,
+        "text_preview": "Home 商品・おトク情報 新商品 10月19日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 3848,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 4
+      }
+    ],
+    "candidate_index": 1,
+    "candidate_count": 4
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533305_5162.html",
+    "page_label": "10/19発売",
+    "page_release_date_hint": "2026-10-19",
+    "href_raw": "/recommend/original/detail/1533280_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533280_1996.html",
+    "source_product_id": "1533280_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533280_1996.html\" href=\"/recommend/original/detail/1533280_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821324.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　魚介の旨味が決め手！　ブイヤベーススープ</p>\n<p>1包装当たり78kcal</p>\n<p class=\"price\"><span>419</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 94,
+      "text_preview": "きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533280_1996.html\" href=\"/recommend/original/detail/1533280_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821324.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　魚介の旨味が決め手！　ブイヤベーススープ</p>\n<p>1包装当たり78kcal</p>\n<p class=\"price\"><span>419</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821324.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 94,
+        "text_preview": "きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 94,
+        "text_preview": "きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 356,
+        "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり47",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 416,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 656,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 688,
+        "text_preview": "Home 商品・おトク情報 新商品 10月19日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 3848,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 4
+      }
+    ],
+    "candidate_index": 2,
+    "candidate_count": 4
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533305_5162.html",
+    "page_label": "10/19発売",
+    "page_release_date_hint": "2026-10-19",
+    "href_raw": "/recommend/original/detail/1533277_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533277_1996.html",
+    "source_product_id": "1533277_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533277_1996.html\" href=\"/recommend/original/detail/1533277_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823823_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　エビフライ卵とじ丼</p>\n<p>1包装当たり663kcal</p>\n<p class=\"price\"><span>797</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 84,
+      "text_preview": "きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533277_1996.html\" href=\"/recommend/original/detail/1533277_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823823_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　エビフライ卵とじ丼</p>\n<p>1包装当たり663kcal</p>\n<p class=\"price\"><span>797</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "きまぐれクック監修 エビフライ卵とじ丼",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "きまぐれクック監修 エビフライ卵とじ丼"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823823_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 84,
+        "text_preview": "きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 84,
+        "text_preview": "きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 356,
+        "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり47",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 416,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 656,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 688,
+        "text_preview": "Home 商品・おトク情報 新商品 10月19日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 3848,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 4
+      }
+    ],
+    "candidate_index": 3,
+    "candidate_count": 4
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533305_5162.html",
+    "page_label": "10/19発売",
+    "page_release_date_hint": "2026-10-19",
+    "href_raw": "/recommend/original/detail/1533278_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533278_1996.html",
+    "source_product_id": "1533278_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり478kcal 754 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533278_1996.html\" href=\"/recommend/original/detail/1533278_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823825.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　蟹味噌香る！あんかけ炒飯</p>\n<p>1包装当たり478kcal</p>\n<p class=\"price\"><span>754</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 87,
+      "text_preview": "きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり478kcal 754 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533278_1996.html\" href=\"/recommend/original/detail/1533278_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823825.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">きまぐれクック監修　蟹味噌香る！あんかけ炒飯</p>\n<p>1包装当たり478kcal</p>\n<p class=\"price\"><span>754</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.19</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "きまぐれクック監修 蟹味噌香る！あんかけ炒飯",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "きまぐれクック監修 蟹味噌香る！あんかけ炒飯"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823825.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 87,
+        "text_preview": "きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり478kcal 754 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 87,
+        "text_preview": "きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり478kcal 754 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 356,
+        "text_preview": "きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 蟹味噌香る！あんかけ炒飯 1包装当たり47",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 416,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 656,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当たり663kcal 797 円(税込) 発売日 2026.10.",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 688,
+        "text_preview": "Home 商品・おトク情報 新商品 10月19日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 きまぐれクック監修 生パスタ 濃厚カニクリーム 1包装当たり516kcal 745 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 魚介の旨味が決め手！ ブイヤベーススープ 1包装当たり78kcal 419 円(税込) 発売日 2026.10.19 ※ナチュラルローソンではお取り扱いしておりません。 きまぐれクック監修 エビフライ卵とじ丼 1包装当",
+        "price_match": null,
+        "product_link_count": 4
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 3848,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 4
+      }
+    ],
+    "candidate_index": 4,
+    "candidate_count": 4
+  }
+]

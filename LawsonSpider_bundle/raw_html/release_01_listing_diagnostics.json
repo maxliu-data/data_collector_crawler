@@ -1,0 +1,3500 @@
+[
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534098_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534098_1996.html",
+    "source_product_id": "1534098_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534098_1996.html\" href=\"/recommend/original/detail/1534098_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823969_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ふわふわドームケーキ　生キャラメル</p>\n<p>1包装当たり236kcal</p>\n<p class=\"price\"><span>194</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534098_1996.html\" href=\"/recommend/original/detail/1534098_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823969_1.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ふわふわドームケーキ　生キャラメル</p>\n<p>1包装当たり236kcal</p>\n<p class=\"price\"><span>194</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ふわふわドームケーキ 生キャラメル",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ふわふわドームケーキ 生キャラメル"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823969_1.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 1,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534096_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534096_1996.html",
+    "source_product_id": "1534096_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534096_1996.html\" href=\"/recommend/original/detail/1534096_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825063.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">キャラメルパフェ</p>\n<p>1包装当たり296kcal</p>\n<p class=\"price\"><span>340</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 83,
+      "text_preview": "キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534096_1996.html\" href=\"/recommend/original/detail/1534096_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825063.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">キャラメルパフェ</p>\n<p>1包装当たり296kcal</p>\n<p class=\"price\"><span>340</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "キャラメルパフェ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "キャラメルパフェ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825063.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 83,
+        "text_preview": "キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 83,
+        "text_preview": "キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 2,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534097_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534097_1996.html",
+    "source_product_id": "1534097_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534097_1996.html\" href=\"/recommend/original/detail/1534097_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825453.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">どらもっち　あんこ＆ホイップ</p>\n<p>1包装当たり249kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 53,
+      "text_preview": "どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534097_1996.html\" href=\"/recommend/original/detail/1534097_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825453.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">どらもっち　あんこ＆ホイップ</p>\n<p>1包装当たり249kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "どらもっち あんこ＆ホイップ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "どらもっち あんこ＆ホイップ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825453.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 53,
+        "text_preview": "どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 53,
+        "text_preview": "どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 3,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534099_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534099_1996.html",
+    "source_product_id": "1534099_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534099_1996.html\" href=\"/recommend/original/detail/1534099_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l812435.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ご褒美スティックケーキ　とろける生マシュマロ</p>\n<p>1包装当たり221kcal</p>\n<p class=\"price\"><span>362</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 97,
+      "text_preview": "ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534099_1996.html\" href=\"/recommend/original/detail/1534099_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l812435.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ご褒美スティックケーキ　とろける生マシュマロ</p>\n<p>1包装当たり221kcal</p>\n<p class=\"price\"><span>362</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ご褒美スティックケーキ とろける生マシュマロ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ご褒美スティックケーキ とろける生マシュマロ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l812435.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 97,
+        "text_preview": "ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 97,
+        "text_preview": "ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 4,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534105_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534105_1996.html",
+    "source_product_id": "1534105_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "おぼれる！明太子フランス 1個当たり291kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534105_1996.html\" href=\"/recommend/original/detail/1534105_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824564.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">おぼれる！明太子フランス</p>\n<p>1個当たり291kcal</p>\n<p class=\"price\"><span>300</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 76,
+      "text_preview": "おぼれる！明太子フランス 1個当たり291kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534105_1996.html\" href=\"/recommend/original/detail/1534105_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824564.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">おぼれる！明太子フランス</p>\n<p>1個当たり291kcal</p>\n<p class=\"price\"><span>300</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "おぼれる！明太子フランス",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "おぼれる！明太子フランス"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824564.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 76,
+        "text_preview": "おぼれる！明太子フランス 1個当たり291kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 76,
+        "text_preview": "おぼれる！明太子フランス 1個当たり291kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 5,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534106_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534106_1996.html",
+    "source_product_id": "1534106_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "玉ねぎがおいしい！オニオンブレッド 1個当たり536kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534106_1996.html\" href=\"/recommend/original/detail/1534106_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824565.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">玉ねぎがおいしい！オニオンブレッド</p>\n<p>1個当たり536kcal</p>\n<p class=\"price\"><span>300</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 81,
+      "text_preview": "玉ねぎがおいしい！オニオンブレッド 1個当たり536kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534106_1996.html\" href=\"/recommend/original/detail/1534106_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824565.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">玉ねぎがおいしい！オニオンブレッド</p>\n<p>1個当たり536kcal</p>\n<p class=\"price\"><span>300</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "玉ねぎがおいしい！オニオンブレッド",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "玉ねぎがおいしい！オニオンブレッド"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824565.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 81,
+        "text_preview": "玉ねぎがおいしい！オニオンブレッド 1個当たり536kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 81,
+        "text_preview": "玉ねぎがおいしい！オニオンブレッド 1個当たり536kcal 300 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 6,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534108_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534108_1996.html",
+    "source_product_id": "1534108_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "スイートポテトアップルパイ 1個当たり415kcal 192 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534108_1996.html\" href=\"/recommend/original/detail/1534108_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824563.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">スイートポテトアップルパイ</p>\n<p>1個当たり415kcal</p>\n<p class=\"price\"><span>192</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 77,
+      "text_preview": "スイートポテトアップルパイ 1個当たり415kcal 192 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534108_1996.html\" href=\"/recommend/original/detail/1534108_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824563.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">スイートポテトアップルパイ</p>\n<p>1個当たり415kcal</p>\n<p class=\"price\"><span>192</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "スイートポテトアップルパイ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "スイートポテトアップルパイ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824563.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 77,
+        "text_preview": "スイートポテトアップルパイ 1個当たり415kcal 192 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 77,
+        "text_preview": "スイートポテトアップルパイ 1個当たり415kcal 192 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 7,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1390202_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1390202_1996.html",
+    "source_product_id": "1390202_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "クレープケーキ チョコ 1包装当たり341kcal 171 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1390202_1996.html\" href=\"/recommend/original/detail/1390202_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824559.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">クレープケーキ　チョコ</p>\n<p>1包装当たり341kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 76,
+      "text_preview": "クレープケーキ チョコ 1包装当たり341kcal 171 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1390202_1996.html\" href=\"/recommend/original/detail/1390202_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824559.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">クレープケーキ　チョコ</p>\n<p>1包装当たり341kcal</p>\n<p class=\"price\"><span>171</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "クレープケーキ チョコ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "クレープケーキ チョコ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824559.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 76,
+        "text_preview": "クレープケーキ チョコ 1包装当たり341kcal 171 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 76,
+        "text_preview": "クレープケーキ チョコ 1包装当たり341kcal 171 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 8,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534107_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534107_1996.html",
+    "source_product_id": "1534107_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "チョコクロワッサン 1個当たり360kcal 181 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様と価格が異なります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534107_1996.html\" href=\"/recommend/original/detail/1534107_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l826402.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チョコクロワッサン</p>\n<p>1個当たり360kcal</p>\n<p class=\"price\"><span>181</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 69,
+      "text_preview": "チョコクロワッサン 1個当たり360kcal 181 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様と価格が異なります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534107_1996.html\" href=\"/recommend/original/detail/1534107_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l826402.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チョコクロワッサン</p>\n<p>1個当たり360kcal</p>\n<p class=\"price\"><span>181</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様と価格が異なります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "チョコクロワッサン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "チョコクロワッサン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l826402.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 69,
+        "text_preview": "チョコクロワッサン 1個当たり360kcal 181 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 69,
+        "text_preview": "チョコクロワッサン 1個当たり360kcal 181 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様と価格が異なります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 9,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534103_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534103_1996.html",
+    "source_product_id": "1534103_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "NL ブランパン 2個入 1個当たり70kcal 160 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様が異なります。 ※沖縄地域は11/17(火)発売となります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534103_1996.html\" href=\"/recommend/original/detail/1534103_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l826960.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　ブランパン　2個入</p>\n<p>1個当たり70kcal</p>\n<p class=\"price\"><span>160</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様が異なります。</li><li>※沖縄地域は11/17(火)発売となります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 91,
+      "text_preview": "NL ブランパン 2個入 1個当たり70kcal 160 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様が異なります。 ※沖縄地域は11/17(火)発売となります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534103_1996.html\" href=\"/recommend/original/detail/1534103_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l826960.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　ブランパン　2個入</p>\n<p>1個当たり70kcal</p>\n<p class=\"price\"><span>160</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域では商品仕様が異なります。</li><li>※沖縄地域は11/17(火)発売となります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "NL ブランパン 2個入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "NL ブランパン 2個入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l826960.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 91,
+        "text_preview": "NL ブランパン 2個入 1個当たり70kcal 160 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様が異なります。 ※沖縄地域は11/17(火)発売となります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 91,
+        "text_preview": "NL ブランパン 2個入 1個当たり70kcal 160 円(税込) 発売日 2026.11.10 ※沖縄地域では商品仕様が異なります。 ※沖縄地域は11/17(火)発売となります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 10,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534104_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534104_1996.html",
+    "source_product_id": "1534104_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "NL バランスサポートブレッド チョコ＆バナナ 2個入 1包装当たり241kcal 214 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534104_1996.html\" href=\"/recommend/original/detail/1534104_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824567.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　バランスサポートブレッド　チョコ＆バナナ　2個入</p>\n<p>1包装当たり241kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 92,
+      "text_preview": "NL バランスサポートブレッド チョコ＆バナナ 2個入 1包装当たり241kcal 214 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534104_1996.html\" href=\"/recommend/original/detail/1534104_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824567.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">NL　バランスサポートブレッド　チョコ＆バナナ　2個入</p>\n<p>1包装当たり241kcal</p>\n<p class=\"price\"><span>214</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "NL バランスサポートブレッド チョコ＆バナナ 2個入",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "NL バランスサポートブレッド チョコ＆バナナ 2個入"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824567.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 92,
+        "text_preview": "NL バランスサポートブレッド チョコ＆バナナ 2個入 1包装当たり241kcal 214 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 92,
+        "text_preview": "NL バランスサポートブレッド チョコ＆バナナ 2個入 1包装当たり241kcal 214 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 11,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534119_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534119_1996.html",
+    "source_product_id": "1534119_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ハムたまごサンド 1包装当たり290kcal 383 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534119_1996.html\" href=\"/recommend/original/detail/1534119_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825002.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ハムたまごサンド</p>\n<p>1包装当たり290kcal</p>\n<p class=\"price\"><span>383</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 73,
+      "text_preview": "ハムたまごサンド 1包装当たり290kcal 383 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534119_1996.html\" href=\"/recommend/original/detail/1534119_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825002.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ハムたまごサンド</p>\n<p>1包装当たり290kcal</p>\n<p class=\"price\"><span>383</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ハムたまごサンド",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ハムたまごサンド"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825002.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 73,
+        "text_preview": "ハムたまごサンド 1包装当たり290kcal 383 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 73,
+        "text_preview": "ハムたまごサンド 1包装当たり290kcal 383 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 12,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534095_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534095_1996.html",
+    "source_product_id": "1534095_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "スプーンで食べる きのこのピリ辛アラビアータ 1包装当たり254kcal 451 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534095_1996.html\" href=\"/recommend/original/detail/1534095_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823434.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">スプーンで食べる　きのこのピリ辛アラビアータ</p>\n<p>1包装当たり254kcal</p>\n<p class=\"price\"><span>451</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 87,
+      "text_preview": "スプーンで食べる きのこのピリ辛アラビアータ 1包装当たり254kcal 451 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534095_1996.html\" href=\"/recommend/original/detail/1534095_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823434.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">スプーンで食べる　きのこのピリ辛アラビアータ</p>\n<p>1包装当たり254kcal</p>\n<p class=\"price\"><span>451</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "スプーンで食べる きのこのピリ辛アラビアータ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "スプーンで食べる きのこのピリ辛アラビアータ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823434.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 87,
+        "text_preview": "スプーンで食べる きのこのピリ辛アラビアータ 1包装当たり254kcal 451 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 87,
+        "text_preview": "スプーンで食べる きのこのピリ辛アラビアータ 1包装当たり254kcal 451 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 13,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534118_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534118_1996.html",
+    "source_product_id": "1534118_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "麻辣湯風の湯葉巻き 1個当たり150kcal 210 円(税込) 発売日 2026.11.10 ※関東・九州地域のローソンのみのお取り扱いとなります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534118_1996.html\" href=\"/recommend/original/detail/1534118_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l817447.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">麻辣湯風の湯葉巻き</p>\n<p>1個当たり150kcal</p>\n<p class=\"price\"><span>210</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※関東・九州地域のローソンのみのお取り扱いとなります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 75,
+      "text_preview": "麻辣湯風の湯葉巻き 1個当たり150kcal 210 円(税込) 発売日 2026.11.10 ※関東・九州地域のローソンのみのお取り扱いとなります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534118_1996.html\" href=\"/recommend/original/detail/1534118_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l817447.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">麻辣湯風の湯葉巻き</p>\n<p>1個当たり150kcal</p>\n<p class=\"price\"><span>210</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※関東・九州地域のローソンのみのお取り扱いとなります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "麻辣湯風の湯葉巻き",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "麻辣湯風の湯葉巻き"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l817447.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 75,
+        "text_preview": "麻辣湯風の湯葉巻き 1個当たり150kcal 210 円(税込) 発売日 2026.11.10 ※関東・九州地域のローソンのみのお取り扱いとなります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 75,
+        "text_preview": "麻辣湯風の湯葉巻き 1個当たり150kcal 210 円(税込) 発売日 2026.11.10 ※関東・九州地域のローソンのみのお取り扱いとなります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 14,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534117_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534117_1996.html",
+    "source_product_id": "1534117_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "チャプチェの湯葉巻き 1個当たり165kcal 210 円(税込) 発売日 2026.11.10 ※中部・近畿・中四国地域のローソンのみのお取り扱いとなります。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534117_1996.html\" href=\"/recommend/original/detail/1534117_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l817275.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チャプチェの湯葉巻き</p>\n<p>1個当たり165kcal</p>\n<p class=\"price\"><span>210</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※中部・近畿・中四国地域のローソンのみのお取り扱いとなります。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 80,
+      "text_preview": "チャプチェの湯葉巻き 1個当たり165kcal 210 円(税込) 発売日 2026.11.10 ※中部・近畿・中四国地域のローソンのみのお取り扱いとなります。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534117_1996.html\" href=\"/recommend/original/detail/1534117_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l817275.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チャプチェの湯葉巻き</p>\n<p>1個当たり165kcal</p>\n<p class=\"price\"><span>210</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※中部・近畿・中四国地域のローソンのみのお取り扱いとなります。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "チャプチェの湯葉巻き",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "チャプチェの湯葉巻き"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l817275.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 80,
+        "text_preview": "チャプチェの湯葉巻き 1個当たり165kcal 210 円(税込) 発売日 2026.11.10 ※中部・近畿・中四国地域のローソンのみのお取り扱いとなります。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 80,
+        "text_preview": "チャプチェの湯葉巻き 1個当たり165kcal 210 円(税込) 発売日 2026.11.10 ※中部・近畿・中四国地域のローソンのみのお取り扱いとなります。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 15,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534094_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534094_1996.html",
+    "source_product_id": "1534094_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "もちもち水餃子の中華スープ 1包装当たり135kcal 397 円(税込) 発売日 2026.11.10 ※近畿・沖縄地域のローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534094_1996.html\" href=\"/recommend/original/detail/1534094_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824753.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もちもち水餃子の中華スープ</p>\n<p>1包装当たり135kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※近畿・沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 81,
+      "text_preview": "もちもち水餃子の中華スープ 1包装当たり135kcal 397 円(税込) 発売日 2026.11.10 ※近畿・沖縄地域のローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534094_1996.html\" href=\"/recommend/original/detail/1534094_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824753.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">もちもち水餃子の中華スープ</p>\n<p>1包装当たり135kcal</p>\n<p class=\"price\"><span>397</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※近畿・沖縄地域のローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "もちもち水餃子の中華スープ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "もちもち水餃子の中華スープ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824753.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 81,
+        "text_preview": "もちもち水餃子の中華スープ 1包装当たり135kcal 397 円(税込) 発売日 2026.11.10 ※近畿・沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 81,
+        "text_preview": "もちもち水餃子の中華スープ 1包装当たり135kcal 397 円(税込) 発売日 2026.11.10 ※近畿・沖縄地域のローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 16,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534102_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534102_1996.html",
+    "source_product_id": "1534102_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "海老と根菜かき揚げの天丼 1包装当たり476kcal 559 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534102_1996.html\" href=\"/recommend/original/detail/1534102_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825019.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">海老と根菜かき揚げの天丼</p>\n<p>1包装当たり476kcal</p>\n<p class=\"price\"><span>559</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 51,
+      "text_preview": "海老と根菜かき揚げの天丼 1包装当たり476kcal 559 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534102_1996.html\" href=\"/recommend/original/detail/1534102_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825019.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">海老と根菜かき揚げの天丼</p>\n<p>1包装当たり476kcal</p>\n<p class=\"price\"><span>559</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "海老と根菜かき揚げの天丼",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "海老と根菜かき揚げの天丼"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825019.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 51,
+        "text_preview": "海老と根菜かき揚げの天丼 1包装当たり476kcal 559 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 51,
+        "text_preview": "海老と根菜かき揚げの天丼 1包装当たり476kcal 559 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 17,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534101_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534101_1996.html",
+    "source_product_id": "1534101_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ガーリックトマトチキンサンド 1包装当たり555kcal 505 円(税込) 発売日 2026.11.10 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534101_1996.html\" href=\"/recommend/original/detail/1534101_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261110chubo0002.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ガーリックトマトチキンサンド</p>\n<p>1包装当たり555kcal</p>\n<p class=\"price\"><span>505</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 103,
+      "text_preview": "ガーリックトマトチキンサンド 1包装当たり555kcal 505 円(税込) 発売日 2026.11.10 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534101_1996.html\" href=\"/recommend/original/detail/1534101_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l20261110chubo0002.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ガーリックトマトチキンサンド</p>\n<p>1包装当たり555kcal</p>\n<p class=\"price\"><span>505</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※熱量は参照値となります。</li><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ガーリックトマトチキンサンド",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ガーリックトマトチキンサンド"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l20261110chubo0002.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 103,
+        "text_preview": "ガーリックトマトチキンサンド 1包装当たり555kcal 505 円(税込) 発売日 2026.11.10 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 103,
+        "text_preview": "ガーリックトマトチキンサンド 1包装当たり555kcal 505 円(税込) 発売日 2026.11.10 ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 18,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534089_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534089_1996.html",
+    "source_product_id": "1534089_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "彩り5種のフルーツ＆ナッツ 1袋(48g)当たり203kcal 228 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534089_1996.html\" href=\"/recommend/original/detail/1534089_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821278.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">彩り5種のフルーツ＆ナッツ</p>\n<p>1袋(48g)当たり203kcal</p>\n<p class=\"price\"><span>228</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 56,
+      "text_preview": "彩り5種のフルーツ＆ナッツ 1袋(48g)当たり203kcal 228 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534089_1996.html\" href=\"/recommend/original/detail/1534089_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821278.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">彩り5種のフルーツ＆ナッツ</p>\n<p>1袋(48g)当たり203kcal</p>\n<p class=\"price\"><span>228</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "彩り5種のフルーツ＆ナッツ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "彩り5種のフルーツ＆ナッツ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821278.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 56,
+        "text_preview": "彩り5種のフルーツ＆ナッツ 1袋(48g)当たり203kcal 228 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 56,
+        "text_preview": "彩り5種のフルーツ＆ナッツ 1袋(48g)当たり203kcal 228 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 19,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534088_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534088_1996.html",
+    "source_product_id": "1534088_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "BIG ザクッとポテト こだわりの塩味 100g当たり545kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534088_1996.html\" href=\"/recommend/original/detail/1534088_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821276.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">BIG　ザクッとポテト　こだわりの塩味</p>\n<p>100g当たり545kcal</p>\n<p class=\"price\"><span>318</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 89,
+      "text_preview": "BIG ザクッとポテト こだわりの塩味 100g当たり545kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534088_1996.html\" href=\"/recommend/original/detail/1534088_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821276.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">BIG　ザクッとポテト　こだわりの塩味</p>\n<p>100g当たり545kcal</p>\n<p class=\"price\"><span>318</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "BIG ザクッとポテト こだわりの塩味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "BIG ザクッとポテト こだわりの塩味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821276.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 89,
+        "text_preview": "BIG ザクッとポテト こだわりの塩味 100g当たり545kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 89,
+        "text_preview": "BIG ザクッとポテト こだわりの塩味 100g当たり545kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 20,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534087_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534087_1996.html",
+    "source_product_id": "1534087_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "BIG ザクッとポテト 旨味コンソメ味 100g当たり558kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534087_1996.html\" href=\"/recommend/original/detail/1534087_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821277.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">BIG　ザクッとポテト　旨味コンソメ味</p>\n<p>100g当たり558kcal</p>\n<p class=\"price\"><span>318</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 89,
+      "text_preview": "BIG ザクッとポテト 旨味コンソメ味 100g当たり558kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534087_1996.html\" href=\"/recommend/original/detail/1534087_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821277.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">BIG　ザクッとポテト　旨味コンソメ味</p>\n<p>100g当たり558kcal</p>\n<p class=\"price\"><span>318</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "BIG ザクッとポテト 旨味コンソメ味",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "BIG ザクッとポテト 旨味コンソメ味"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821277.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 89,
+        "text_preview": "BIG ザクッとポテト 旨味コンソメ味 100g当たり558kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 89,
+        "text_preview": "BIG ザクッとポテト 旨味コンソメ味 100g当たり558kcal 318 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 21,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534086_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534086_1996.html",
+    "source_product_id": "1534086_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "チョコマシュマロ 1包装(30g)当たり144kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534086_1996.html\" href=\"/recommend/original/detail/1534086_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818877.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チョコマシュマロ</p>\n<p>1包装(30g)当たり144kcal</p>\n<p class=\"price\"><span>178</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "チョコマシュマロ 1包装(30g)当たり144kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534086_1996.html\" href=\"/recommend/original/detail/1534086_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818877.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">チョコマシュマロ</p>\n<p>1包装(30g)当たり144kcal</p>\n<p class=\"price\"><span>178</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "チョコマシュマロ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "チョコマシュマロ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l818877.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "チョコマシュマロ 1包装(30g)当たり144kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "チョコマシュマロ 1包装(30g)当たり144kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 22,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534085_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534085_1996.html",
+    "source_product_id": "1534085_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ザクッとココアクリスピーボール 1包装(50g)当たり277kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534085_1996.html\" href=\"/recommend/original/detail/1534085_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818878.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ザクッとココアクリスピーボール</p>\n<p>1包装(50g)当たり277kcal</p>\n<p class=\"price\"><span>178</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 89,
+      "text_preview": "ザクッとココアクリスピーボール 1包装(50g)当たり277kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534085_1996.html\" href=\"/recommend/original/detail/1534085_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818878.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ザクッとココアクリスピーボール</p>\n<p>1包装(50g)当たり277kcal</p>\n<p class=\"price\"><span>178</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ザクッとココアクリスピーボール",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ザクッとココアクリスピーボール"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l818878.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 89,
+        "text_preview": "ザクッとココアクリスピーボール 1包装(50g)当たり277kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 89,
+        "text_preview": "ザクッとココアクリスピーボール 1包装(50g)当たり277kcal 178 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 23,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534084_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534084_1996.html",
+    "source_product_id": "1534084_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ワッフルコーン ココアクリーム 1包装(5個)当たり259kcal 198 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534084_1996.html\" href=\"/recommend/original/detail/1534084_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818879.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ワッフルコーン　ココアクリーム</p>\n<p>1包装(5個)当たり259kcal</p>\n<p class=\"price\"><span>198</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 88,
+      "text_preview": "ワッフルコーン ココアクリーム 1包装(5個)当たり259kcal 198 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534084_1996.html\" href=\"/recommend/original/detail/1534084_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l818879.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ワッフルコーン　ココアクリーム</p>\n<p>1包装(5個)当たり259kcal</p>\n<p class=\"price\"><span>198</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ワッフルコーン ココアクリーム",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ワッフルコーン ココアクリーム"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l818879.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 88,
+        "text_preview": "ワッフルコーン ココアクリーム 1包装(5個)当たり259kcal 198 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 88,
+        "text_preview": "ワッフルコーン ココアクリーム 1包装(5個)当たり259kcal 198 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 24,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534083_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534083_1996.html",
+    "source_product_id": "1534083_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "甘酸っぱい手割り梅 1包装(37g)当たり10kcal 218 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534083_1996.html\" href=\"/recommend/original/detail/1534083_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821294.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">甘酸っぱい手割り梅</p>\n<p>1包装(37g)当たり10kcal</p>\n<p class=\"price\"><span>218</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 82,
+      "text_preview": "甘酸っぱい手割り梅 1包装(37g)当たり10kcal 218 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534083_1996.html\" href=\"/recommend/original/detail/1534083_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l821294.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">甘酸っぱい手割り梅</p>\n<p>1包装(37g)当たり10kcal</p>\n<p class=\"price\"><span>218</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いのない場合もございます。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "甘酸っぱい手割り梅",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "甘酸っぱい手割り梅"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l821294.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 82,
+        "text_preview": "甘酸っぱい手割り梅 1包装(37g)当たり10kcal 218 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 82,
+        "text_preview": "甘酸っぱい手割り梅 1包装(37g)当たり10kcal 218 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いのない場合もございます。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 25,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534116_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534116_1996.html",
+    "source_product_id": "1534116_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ロメスパバルボア監修 ナポリタン 1食(350g)当たり544kcal 451 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534116_1996.html\" href=\"/recommend/original/detail/1534116_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822888.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ロメスパバルボア監修　ナポリタン</p>\n<p>1食(350g)当たり544kcal</p>\n<p class=\"price\"><span>451</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 60,
+      "text_preview": "ロメスパバルボア監修 ナポリタン 1食(350g)当たり544kcal 451 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534116_1996.html\" href=\"/recommend/original/detail/1534116_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822888.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ロメスパバルボア監修　ナポリタン</p>\n<p>1食(350g)当たり544kcal</p>\n<p class=\"price\"><span>451</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ロメスパバルボア監修 ナポリタン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ロメスパバルボア監修 ナポリタン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822888.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 60,
+        "text_preview": "ロメスパバルボア監修 ナポリタン 1食(350g)当たり544kcal 451 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 60,
+        "text_preview": "ロメスパバルボア監修 ナポリタン 1食(350g)当たり544kcal 451 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 26,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534115_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534115_1996.html",
+    "source_product_id": "1534115_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ロメスパバルボア監修 明太子スパゲティ 1食(350g)当たり575kcal 451 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534115_1996.html\" href=\"/recommend/original/detail/1534115_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822893.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ロメスパバルボア監修　明太子スパゲティ</p>\n<p>1食(350g)当たり575kcal</p>\n<p class=\"price\"><span>451</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 63,
+      "text_preview": "ロメスパバルボア監修 明太子スパゲティ 1食(350g)当たり575kcal 451 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534115_1996.html\" href=\"/recommend/original/detail/1534115_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822893.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ロメスパバルボア監修　明太子スパゲティ</p>\n<p>1食(350g)当たり575kcal</p>\n<p class=\"price\"><span>451</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ロメスパバルボア監修 明太子スパゲティ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ロメスパバルボア監修 明太子スパゲティ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822893.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 63,
+        "text_preview": "ロメスパバルボア監修 明太子スパゲティ 1食(350g)当たり575kcal 451 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 63,
+        "text_preview": "ロメスパバルボア監修 明太子スパゲティ 1食(350g)当たり575kcal 451 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 27,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534082_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534082_1996.html",
+    "source_product_id": "1534082_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "カバラン トリプルシェリーカスク 200ml 3,728 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534082_1996.html\" href=\"/recommend/original/detail/1534082_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820281.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">カバラン　トリプルシェリーカスク　200ml</p>\n<p class=\"price\"><span>3,728</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 49,
+      "text_preview": "カバラン トリプルシェリーカスク 200ml 3,728 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534082_1996.html\" href=\"/recommend/original/detail/1534082_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l820281.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">カバラン　トリプルシェリーカスク　200ml</p>\n<p class=\"price\"><span>3,728</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "カバラン トリプルシェリーカスク 200ml",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "カバラン トリプルシェリーカスク 200ml"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l820281.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 49,
+        "text_preview": "カバラン トリプルシェリーカスク 200ml 3,728 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 49,
+        "text_preview": "カバラン トリプルシェリーカスク 200ml 3,728 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 28,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534081_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534081_1996.html",
+    "source_product_id": "1534081_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "カバラン トリプルシェリーカスク シングルモルト ハイボール 320ml 540 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534081_1996.html\" href=\"/recommend/original/detail/1534081_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l819835.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">カバラン　トリプルシェリーカスク　シングルモルト　ハイボール　320ml</p>\n<p class=\"price\"><span>540</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 61,
+      "text_preview": "カバラン トリプルシェリーカスク シングルモルト ハイボール 320ml 540 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534081_1996.html\" href=\"/recommend/original/detail/1534081_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l819835.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">カバラン　トリプルシェリーカスク　シングルモルト　ハイボール　320ml</p>\n<p class=\"price\"><span>540</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "カバラン トリプルシェリーカスク シングルモルト ハイボール 320ml",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "カバラン トリプルシェリーカスク シングルモルト ハイボール 320ml"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l819835.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 61,
+        "text_preview": "カバラン トリプルシェリーカスク シングルモルト ハイボール 320ml 540 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 61,
+        "text_preview": "カバラン トリプルシェリーカスク シングルモルト ハイボール 320ml 540 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 29,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534114_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534114_1996.html",
+    "source_product_id": "1534114_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "アルテミス からあげクンマスク ふつう 424 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534114_1996.html\" href=\"/recommend/original/detail/1534114_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825846.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">アルテミス　からあげクンマスク　ふつう</p>\n<p class=\"price\"><span>424</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 70,
+      "text_preview": "アルテミス からあげクンマスク ふつう 424 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534114_1996.html\" href=\"/recommend/original/detail/1534114_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825846.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">アルテミス　からあげクンマスク　ふつう</p>\n<p class=\"price\"><span>424</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "アルテミス からあげクンマスク ふつう",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "アルテミス からあげクンマスク ふつう"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825846.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 70,
+        "text_preview": "アルテミス からあげクンマスク ふつう 424 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 70,
+        "text_preview": "アルテミス からあげクンマスク ふつう 424 円(税込) 発売日 2026.11.10 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 30,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534080_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534080_1996.html",
+    "source_product_id": "1534080_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "宇治抹茶ラテ 170kcal 298 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534080_1996.html\" href=\"/recommend/original/detail/1534080_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l826006.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">宇治抹茶ラテ</p>\n<p>170kcal</p>\n<p class=\"price\"><span>298</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 39,
+      "text_preview": "宇治抹茶ラテ 170kcal 298 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534080_1996.html\" href=\"/recommend/original/detail/1534080_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l826006.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">宇治抹茶ラテ</p>\n<p>170kcal</p>\n<p class=\"price\"><span>298</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "宇治抹茶ラテ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "宇治抹茶ラテ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l826006.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 39,
+        "text_preview": "宇治抹茶ラテ 170kcal 298 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 39,
+        "text_preview": "宇治抹茶ラテ 170kcal 298 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 31,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534079_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534079_1996.html",
+    "source_product_id": "1534079_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "濃い宇治抹茶ラテ 218kcal 400 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534079_1996.html\" href=\"/recommend/original/detail/1534079_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l_coffee048.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">濃い宇治抹茶ラテ</p>\n<p>218kcal</p>\n<p class=\"price\"><span>400</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 41,
+      "text_preview": "濃い宇治抹茶ラテ 218kcal 400 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534079_1996.html\" href=\"/recommend/original/detail/1534079_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l_coffee048.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">濃い宇治抹茶ラテ</p>\n<p>218kcal</p>\n<p class=\"price\"><span>400</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "濃い宇治抹茶ラテ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "濃い宇治抹茶ラテ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l_coffee048.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 41,
+        "text_preview": "濃い宇治抹茶ラテ 218kcal 400 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 41,
+        "text_preview": "濃い宇治抹茶ラテ 218kcal 400 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 32,
+    "candidate_count": 33
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1534090_5162.html",
+    "page_label": "current",
+    "page_release_date_hint": "2026-11-10",
+    "href_raw": "/recommend/original/detail/1534113_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1534113_1996.html",
+    "source_product_id": "1534113_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "森半監修 抹茶ショコラあずきまん 1個当たり189kcal 198 円(税込) 発売日 2026.11.10",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534113_1996.html\" href=\"/recommend/original/detail/1534113_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824253.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">森半監修　抹茶ショコラあずきまん</p>\n<p>1個当たり189kcal</p>\n<p class=\"price\"><span>198</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 54,
+      "text_preview": "森半監修 抹茶ショコラあずきまん 1個当たり189kcal 198 円(税込) 発売日 2026.11.10",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1534113_1996.html\" href=\"/recommend/original/detail/1534113_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824253.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">森半監修　抹茶ショコラあずきまん</p>\n<p>1個当たり189kcal</p>\n<p class=\"price\"><span>198</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.10</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "森半監修 抹茶ショコラあずきまん",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "森半監修 抹茶ショコラあずきまん"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824253.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 54,
+        "text_preview": "森半監修 抹茶ショコラあずきまん 1個当たり189kcal 198 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 54,
+        "text_preview": "森半監修 抹茶ショコラあずきまん 1個当たり189kcal 198 円(税込) 発売日 2026.11.10",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 2471,
+        "text_preview": "ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシュマロ 1包装当たり221kcal 362 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルロ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 2531,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 2771,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売日 2026.11.10 ご褒美スティックケーキ とろける生マシ",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 2803,
+        "text_preview": "Home 商品・おトク情報 新商品 11月10日（火） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ふわふわドームケーキ 生キャラメル 1包装当たり236kcal 194 円(税込) 発売日 2026.11.10 ※沖縄地域のローソンではお取り扱いしておりません。 キャラメルパフェ 1包装当たり296kcal 340 円(税込) 発売日 2026.11.10 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 どらもっち あんこ＆ホイップ 1包装当たり249kcal 214 円(税込) 発売",
+        "price_match": null,
+        "product_link_count": 33
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 5963,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 33
+      }
+    ],
+    "candidate_index": 33,
+    "candidate_count": 33
+  }
+]

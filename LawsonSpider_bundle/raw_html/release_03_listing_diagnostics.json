@@ -1,0 +1,850 @@
+[
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533880_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533880_1996.html",
+    "source_product_id": "1533880_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533880_1996.html\" href=\"/recommend/original/detail/1533880_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l743293.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バスチー‐バスク風チーズケーキ‐</p>\n<p>1包装当たり227kcal</p>\n<p class=\"price\"><span>324</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 55,
+      "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533880_1996.html\" href=\"/recommend/original/detail/1533880_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l743293.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バスチー‐バスク風チーズケーキ‐</p>\n<p>1包装当たり227kcal</p>\n<p class=\"price\"><span>324</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "バスチー‐バスク風チーズケーキ‐",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "バスチー‐バスク風チーズケーキ‐"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l743293.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 55,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 55,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 1,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533856_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533856_1996.html",
+    "source_product_id": "1533856_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533856_1996.html\" href=\"/recommend/original/detail/1533856_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824998.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">トルティーヤ　あんバター</p>\n<p>1包装当たり272kcal</p>\n<p class=\"price\"><span>333</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 51,
+      "text_preview": "トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533856_1996.html\" href=\"/recommend/original/detail/1533856_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l824998.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">トルティーヤ　あんバター</p>\n<p>1包装当たり272kcal</p>\n<p class=\"price\"><span>333</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "トルティーヤ あんバター",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "トルティーヤ あんバター"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l824998.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 51,
+        "text_preview": "トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 51,
+        "text_preview": "トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 2,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533855_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533855_1996.html",
+    "source_product_id": "1533855_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533855_1996.html\" href=\"/recommend/original/detail/1533855_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822759.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜りチーズ満腹濃厚豚ラーメン</p>\n<p>1包装当たり787kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 91,
+      "text_preview": "とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533855_1996.html\" href=\"/recommend/original/detail/1533855_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822759.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜りチーズ満腹濃厚豚ラーメン</p>\n<p>1包装当たり787kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "とろ〜りチーズ満腹濃厚豚ラーメン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "とろ〜りチーズ満腹濃厚豚ラーメン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822759.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 91,
+        "text_preview": "とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 91,
+        "text_preview": "とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 3,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533854_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533854_1996.html",
+    "source_product_id": "1533854_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533854_1996.html\" href=\"/recommend/original/detail/1533854_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823433.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バター醤油香る　コク旨焼うどん</p>\n<p>1包装当たり642kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 90,
+      "text_preview": "バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533854_1996.html\" href=\"/recommend/original/detail/1533854_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823433.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">バター醤油香る　コク旨焼うどん</p>\n<p>1包装当たり642kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "バター醤油香る コク旨焼うどん",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "バター醤油香る コク旨焼うどん"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823433.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 90,
+        "text_preview": "バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 90,
+        "text_preview": "バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 4,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533832_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533832_1996.html",
+    "source_product_id": "1533832_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "じゅわっとバターのペッパードリア 1包装当たり403kcal 599 円(税込) 発売日 2026.11.02",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533832_1996.html\" href=\"/recommend/original/detail/1533832_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822632.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">じゅわっとバターのペッパードリア</p>\n<p>1包装当たり403kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 55,
+      "text_preview": "じゅわっとバターのペッパードリア 1包装当たり403kcal 599 円(税込) 発売日 2026.11.02",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533832_1996.html\" href=\"/recommend/original/detail/1533832_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822632.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">じゅわっとバターのペッパードリア</p>\n<p>1包装当たり403kcal</p>\n<p class=\"price\"><span>599</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "じゅわっとバターのペッパードリア",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "じゅわっとバターのペッパードリア"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822632.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 55,
+        "text_preview": "じゅわっとバターのペッパードリア 1包装当たり403kcal 599 円(税込) 発売日 2026.11.02",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 55,
+        "text_preview": "じゅわっとバターのペッパードリア 1包装当たり403kcal 599 円(税込) 発売日 2026.11.02",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 5,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533830_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533830_1996.html",
+    "source_product_id": "1533830_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "とろ〜り4種のチーズ牛丼 1包装当たり674kcal 697 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533830_1996.html\" href=\"/recommend/original/detail/1533830_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825009.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜り4種のチーズ牛丼</p>\n<p>1包装当たり674kcal</p>\n<p class=\"price\"><span>697</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 77,
+      "text_preview": "とろ〜り4種のチーズ牛丼 1包装当たり674kcal 697 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533830_1996.html\" href=\"/recommend/original/detail/1533830_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l825009.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">とろ〜り4種のチーズ牛丼</p>\n<p>1包装当たり674kcal</p>\n<p class=\"price\"><span>697</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "とろ〜り4種のチーズ牛丼",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "とろ〜り4種のチーズ牛丼"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l825009.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 77,
+        "text_preview": "とろ〜り4種のチーズ牛丼 1包装当たり674kcal 697 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 77,
+        "text_preview": "とろ〜り4種のチーズ牛丼 1包装当たり674kcal 697 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 6,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533828_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533828_1996.html",
+    "source_product_id": "1533828_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "じゃがバターコーン 1包装当たり130kcal 333 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533828_1996.html\" href=\"/recommend/original/detail/1533828_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823394.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">じゃがバターコーン</p>\n<p>1包装当たり130kcal</p>\n<p class=\"price\"><span>333</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 74,
+      "text_preview": "じゃがバターコーン 1包装当たり130kcal 333 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533828_1996.html\" href=\"/recommend/original/detail/1533828_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l823394.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">じゃがバターコーン</p>\n<p>1包装当たり130kcal</p>\n<p class=\"price\"><span>333</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "じゃがバターコーン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "じゃがバターコーン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l823394.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 74,
+        "text_preview": "じゃがバターコーン 1包装当たり130kcal 333 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 74,
+        "text_preview": "じゃがバターコーン 1包装当たり130kcal 333 円(税込) 発売日 2026.11.02 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 7,
+    "candidate_count": 8
+  },
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533838_5162.html",
+    "page_label": "11/2発売",
+    "page_release_date_hint": "2026-11-02",
+    "href_raw": "/recommend/original/detail/1533853_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533853_1996.html",
+    "source_product_id": "1533853_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "満腹濃厚豚ラーメン 1包装当たり696kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533853_1996.html\" href=\"/recommend/original/detail/1533853_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822864.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">満腹濃厚豚ラーメン</p>\n<p>1包装当たり696kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 84,
+      "text_preview": "満腹濃厚豚ラーメン 1包装当たり696kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533853_1996.html\" href=\"/recommend/original/detail/1533853_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l822864.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">満腹濃厚豚ラーメン</p>\n<p>1包装当たり696kcal</p>\n<p class=\"price\"><span>745</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.11.02</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "満腹濃厚豚ラーメン",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "満腹濃厚豚ラーメン"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l822864.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 84,
+        "text_preview": "満腹濃厚豚ラーメン 1包装当たり696kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 84,
+        "text_preview": "満腹濃厚豚ラーメン 1包装当たり696kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 584,
+        "text_preview": "バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 じゅわっとバターの",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 644,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 884,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コク旨焼うどん 1包装当たり642kcal 599 円(税込) ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 915,
+        "text_preview": "Home 商品・おトク情報 新商品 11月2日（月） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 バスチー‐バスク風チーズケーキ‐ 1包装当たり227kcal 324 円(税込) 発売日 2026.11.02 トルティーヤ あんバター 1包装当たり272kcal 333 円(税込) 発売日 2026.11.02 とろ〜りチーズ満腹濃厚豚ラーメン 1包装当たり787kcal 745 円(税込) 発売日 2026.11.02 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。 バター醤油香る コ",
+        "price_match": null,
+        "product_link_count": 8
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 4075,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 8
+      }
+    ],
+    "candidate_index": 8,
+    "candidate_count": 8
+  }
+]

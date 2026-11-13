@@ -1,0 +1,3871 @@
+{
+  "schema_version": "1.0",
+  "record_type": "convenience_store_product_collection",
+  "source": {
+    "source_id": "tw_7eleven",
+    "retailer": "7-ELEVEN Taiwan",
+    "country_code": "TW",
+    "language": "zh-TW",
+    "source_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+  },
+  "crawl_scope": {
+    "type": "new_product_page",
+    "category": "fresh_food_new_products",
+    "start_date": null,
+    "end_date": null,
+    "page_count": 1
+  },
+  "run": {
+    "run_id": "tw_7eleven_20261104T150022+0800",
+    "started_at": "2026-11-04T15:00:22+08:00",
+    "completed_at": "2026-11-04T15:01:01+08:00",
+    "status": "success"
+  },
+  "count": 48,
+  "success_count": 48,
+  "failed_count": 0,
+  "products": [
+    {
+      "product_key": "tw_7eleven:star_356",
+      "source_product_id": "star_356",
+      "product_name": "晶英-韓式泡菜豬肉豆腐丼",
+      "product_name_zh_tw": "晶英-韓式泡菜豬肉豆腐丼",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/19_star/images/star_356.png",
+        "image_alt": "晶英-韓式泡菜豬肉豆腐丼",
+        "image_local_path": "images/taiwan_7eleven/star_356_b0ce362877.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:ebb0fc703dcd5f08c011ed312548dd36764d455250dfdba4a423029d5de9726e",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:star_357",
+      "source_product_id": "star_357",
+      "product_name": "晶英府城肉燥米糕飯糰",
+      "product_name_zh_tw": "晶英府城肉燥米糕飯糰",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "59元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/19_star/images/star_357.png",
+        "image_alt": "晶英府城肉燥米糕飯糰",
+        "image_local_path": "images/taiwan_7eleven/star_357_bbc833eb6d.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:10add21ded022cacbf2a3679d7cf0ee865ef092435bfba8ecfbaccb35c8f1d3f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ricerolls_632",
+      "source_product_id": "ricerolls_632",
+      "product_name": "韓式鮪魚拳頭飯糰(圓)",
+      "product_name_zh_tw": "韓式鮪魚拳頭飯糰(圓)",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "39元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_632.png",
+        "image_alt": "韓式鮪魚拳頭飯糰(圓)",
+        "image_local_path": "images/taiwan_7eleven/ricerolls_632_ed5a3173ec.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:5a389263f46073d815cb9584903d0ae05e9a07852950424ae413ea3b21cffb6f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ricerolls_633",
+      "source_product_id": "ricerolls_633",
+      "product_name": "嫩雞毛豆炊飯飯糰(圓)",
+      "product_name_zh_tw": "嫩雞毛豆炊飯飯糰(圓)",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "39元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_633.png",
+        "image_alt": "嫩雞毛豆炊飯飯糰(圓)",
+        "image_local_path": "images/taiwan_7eleven/ricerolls_633_b58a80b33c.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:f747b7c5a54a395046d78599965dce1c904caf9e829a059127f5bf579e2383af",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ricerolls_634",
+      "source_product_id": "ricerolls_634",
+      "product_name": "炙燒明太子鮭魚飯糰(圓)",
+      "product_name_zh_tw": "炙燒明太子鮭魚飯糰(圓)",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 42.0,
+        "min_amount": 42.0,
+        "max_amount": 42.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "42元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_634.png",
+        "image_alt": "炙燒明太子鮭魚飯糰(圓)",
+        "image_local_path": "images/taiwan_7eleven/ricerolls_634_b47455f0ca.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:8183b517cb8a1167ffbace49b3cdbfc2e64db8bdd413ac9a07e9c446888d36d2",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ricerolls_635",
+      "source_product_id": "ricerolls_635",
+      "product_name": "爆蛋燒肉新極大飯糰",
+      "product_name_zh_tw": "爆蛋燒肉新極大飯糰",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "55元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_635.png",
+        "image_alt": "爆蛋燒肉新極大飯糰",
+        "image_local_path": "images/taiwan_7eleven/ricerolls_635_f49cbdc442.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:1ca54969832755e7466074339b618c5281f20da5d549ef23bf2f38107fd7744b",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ricerolls_636",
+      "source_product_id": "ricerolls_636",
+      "product_name": "海鮮大醬新極大飯糰",
+      "product_name_zh_tw": "海鮮大醬新極大飯糰",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [
+          "區域販售"
+        ],
+        "availability_text": "區域販售"
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/1_Ricerolls/images/ricerolls_636.png",
+        "image_alt": "海鮮大醬新極大飯糰",
+        "image_local_path": "images/taiwan_7eleven/ricerolls_636_8de05f536b.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:b6ab2caec6c3fb8577a22b89ff36577ac4ece49e2e34f5e6ea2aabf9dfff9aad",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "官網僅標示區域販售，未提供可結構化的地區名單",
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:sandwich_168",
+      "source_product_id": "sandwich_168",
+      "product_name": "藍莓三明治",
+      "product_name_zh_tw": "藍莓三明治",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "79元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/16_sandwich/images/sandwich_168.png",
+        "image_alt": "藍莓三明治",
+        "image_local_path": "images/taiwan_7eleven/sandwich_168_3d3b4290b5.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:d617a741fad81efa3681e4c3d681f399a17343aa19960c2d3f852fdb85bb2dcd",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:sandwich_169",
+      "source_product_id": "sandwich_169",
+      "product_name": "起司四合奏三明治",
+      "product_name_zh_tw": "起司四合奏三明治",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/16_sandwich/images/sandwich_169.png",
+        "image_alt": "起司四合奏三明治",
+        "image_local_path": "images/taiwan_7eleven/sandwich_169_40fe19eb1e.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:f22abd77b53c88ddcc802082b051069169eeb5ac4f283c8d9a2a206512ff4305",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:light_1364",
+      "source_product_id": "light_1364",
+      "product_name": "美國雙色葡萄杯",
+      "product_name_zh_tw": "美國雙色葡萄杯",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1364.png",
+        "image_alt": "美國雙色葡萄杯",
+        "image_local_path": "images/taiwan_7eleven/light_1364_c00eb1d090.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:8f3c4bf35124976501918a6e2a698e9843cccf2eaecd956cd900231b2a2f22cc",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:light_1365",
+      "source_product_id": "light_1365",
+      "product_name": "日本削皮蘋果袋",
+      "product_name_zh_tw": "日本削皮蘋果袋",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1365.png",
+        "image_alt": "日本削皮蘋果袋",
+        "image_local_path": "images/taiwan_7eleven/light_1365_a57a52b0b6.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:d637007dbeb45501167a48dbdb33815473de65d9c7816a596de38f41489d9bb7",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:light_1366",
+      "source_product_id": "light_1366",
+      "product_name": "剝皮小蜜柑盒",
+      "product_name_zh_tw": "剝皮小蜜柑盒",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1366.png",
+        "image_alt": "剝皮小蜜柑盒",
+        "image_local_path": "images/taiwan_7eleven/light_1366_78165dcb25.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:8fc3ab47bab8f1b4e49dc1936ca3da95edfdcf978a5d4443eaf014a5915cd184",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:light_1367",
+      "source_product_id": "light_1367",
+      "product_name": "日本蜜桃蘋果切片",
+      "product_name_zh_tw": "日本蜜桃蘋果切片",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 65.0,
+        "min_amount": 65.0,
+        "max_amount": 65.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "65元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1367.png",
+        "image_alt": "日本蜜桃蘋果切片",
+        "image_local_path": "images/taiwan_7eleven/light_1367_2f9f2cf010.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:19ebe0cfbfddaa9b3f5bbaf65f977a9b9480717720c6eb7f66cb837e13294945",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:light_1368",
+      "source_product_id": "light_1368",
+      "product_name": "蜜香木瓜切片",
+      "product_name_zh_tw": "蜜香木瓜切片",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "55元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1368.png",
+        "image_alt": "蜜香木瓜切片",
+        "image_local_path": "images/taiwan_7eleven/light_1368_c5c9c42033.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:ba09357728aa067c79c1a33be2f786cb74edbc929ffe72dc374745dab0b3bc01",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Snacks_459",
+      "source_product_id": "Snacks_459",
+      "product_name": "麥豚厚切培根串",
+      "product_name_zh_tw": "麥豚厚切培根串",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_459.png",
+        "image_alt": "麥豚厚切培根串",
+        "image_local_path": "images/taiwan_7eleven/Snacks_459_df85ab17a6.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:708d5f7995d2327a5b3fe63a25f7b6573c1e4d5bfd1c55b3825f97b49e375982",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Snacks_460",
+      "source_product_id": "Snacks_460",
+      "product_name": "中一排骨-經典香蒜排骨",
+      "product_name_zh_tw": "中一排骨-經典香蒜排骨",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 209.4,
+        "calories_basis": null,
+        "raw_text": "熱量209.4kcal"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_460.png",
+        "image_alt": "中一排骨-經典香蒜排骨",
+        "image_local_path": "images/taiwan_7eleven/Snacks_460_3cc2988445.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:639424115a1fdf089166007de9d9f6eff681a35bd90388908cc3d39cd0ec9c80",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Snacks_461",
+      "source_product_id": "Snacks_461",
+      "product_name": "老曾羊肉藥膳羊肉湯",
+      "product_name_zh_tw": "老曾羊肉藥膳羊肉湯",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "79元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_461.png",
+        "image_alt": "老曾羊肉藥膳羊肉湯",
+        "image_local_path": "images/taiwan_7eleven/Snacks_461_5075c286de.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:6669d17e5476c98e9be057b26af47327b9bae4a48b8b97f3b135747c799fe26d",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Snacks_462",
+      "source_product_id": "Snacks_462",
+      "product_name": "元進莊薑母鴨",
+      "product_name_zh_tw": "元進莊薑母鴨",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 65.0,
+        "min_amount": 65.0,
+        "max_amount": 65.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "65元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/4_Snacks/images/Snacks_462.png",
+        "image_alt": "元進莊薑母鴨",
+        "image_local_path": "images/taiwan_7eleven/Snacks_462_c38f9f855e.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:c87a5123eade8cf7d0c8ca7577f9094000bf71c608dd9fd2df68421b745fee28",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ForeignDishes_498",
+      "source_product_id": "ForeignDishes_498",
+      "product_name": "牛角-蔥鹽炙燒豬肉便當",
+      "product_name_zh_tw": "牛角-蔥鹽炙燒豬肉便當",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/5_ForeignDishes/images/ForeignDishes_498.png",
+        "image_alt": "牛角-蔥鹽炙燒豬肉便當",
+        "image_local_path": "images/taiwan_7eleven/ForeignDishes_498_1d2a9febd8.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:9a221f0d4f344ac9a013dafc74db0b3a911df0d800b2fd77a041397212cfba71",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_274",
+      "source_product_id": "Noodles_274",
+      "product_name": "極饗-椒心芝愛拌麵",
+      "product_name_zh_tw": "極饗-椒心芝愛拌麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "79元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_274.png",
+        "image_alt": "極饗-椒心芝愛拌麵",
+        "image_local_path": "images/taiwan_7eleven/Noodles_274_a078c86b46.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:ecab33322b1dc1329798434a1a663515fc2b7e3b17c235e2ff7be45150489e8b",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_275",
+      "source_product_id": "Noodles_275",
+      "product_name": "極饗-麻油雞麵線",
+      "product_name_zh_tw": "極饗-麻油雞麵線",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 119.0,
+        "min_amount": 119.0,
+        "max_amount": 119.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "119元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_275.png",
+        "image_alt": "極饗-麻油雞麵線",
+        "image_local_path": "images/taiwan_7eleven/Noodles_275_4520d172f0.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:6c115576e85be0b7cf9f9a7044456daf0776c46801793c43e7fc8598c917e9c4",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_276",
+      "source_product_id": "Noodles_276",
+      "product_name": "極饗-椒麻蔥油雞絲冷麵",
+      "product_name_zh_tw": "極饗-椒麻蔥油雞絲冷麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_276.png",
+        "image_alt": "極饗-椒麻蔥油雞絲冷麵",
+        "image_local_path": "images/taiwan_7eleven/Noodles_276_896f5114f6.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:a218a69449622740b9d948d059f020a3f8932e5d47fdd8a013c523598cee6157",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_277",
+      "source_product_id": "Noodles_277",
+      "product_name": "極饗-榨菜乾拌麵",
+      "product_name_zh_tw": "極饗-榨菜乾拌麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_277.png",
+        "image_alt": "極饗-榨菜乾拌麵",
+        "image_local_path": "images/taiwan_7eleven/Noodles_277_e48e85cd9d.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:8add74230ff1b7e1e78c5f5b1772fe81c1d7a003b8544082fcdfbe714ec6885c",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_278",
+      "source_product_id": "Noodles_278",
+      "product_name": "極饗-維力炸醬巧克力拌麵",
+      "product_name_zh_tw": "極饗-維力炸醬巧克力拌麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "79元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_278.png",
+        "image_alt": "極饗-維力炸醬巧克力拌麵",
+        "image_local_path": "images/taiwan_7eleven/Noodles_278_510286b150.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:9e081fbd1cc5a78ded5b2ca6d2a8f48fb98950f3b6893420d09a4c6b0d21263d",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_279",
+      "source_product_id": "Noodles_279",
+      "product_name": "Homeal 奶香起司烤雞筆管麵",
+      "product_name_zh_tw": "Homeal 奶香起司烤雞筆管麵",
+      "description": "【冷凍】使用起司之王帕馬森起司",
+      "description_zh_tw": "【冷凍】使用起司之王帕馬森起司",
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 569.0,
+        "calories_basis": null,
+        "raw_text": "熱量569kcal"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_279.png",
+        "image_alt": "Homeal 奶香起司烤雞筆管麵",
+        "image_local_path": "images/taiwan_7eleven/Noodles_279_b256498b61.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:8599cb5c8b647665dd9f7370d9bc6fb4c456cb41c4a59d25973f5c3295b8d88d",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "dom_text",
+        "release_date_method": null,
+        "warnings": [],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Noodles_280",
+      "source_product_id": "Noodles_280",
+      "product_name": "Homeal 紅燒牛肉湯餃",
+      "product_name_zh_tw": "Homeal 紅燒牛肉湯餃",
+      "description": "手工捏花水餃x醇厚牛肉湯",
+      "description_zh_tw": "手工捏花水餃x醇厚牛肉湯",
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "109元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 344.0,
+        "calories_basis": null,
+        "raw_text": "熱量344kcal"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/6_Noodles/images/Noodles_280.png",
+        "image_alt": "Homeal 紅燒牛肉湯餃",
+        "image_local_path": "images/taiwan_7eleven/Noodles_280_4d2516cc7a.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:37c264504684d458293907dc4e5f07ac5d0b05ef1f0740eaf9a6f3ca8049695c",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "dom_text",
+        "release_date_method": null,
+        "warnings": [],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Oden_173",
+      "source_product_id": "Oden_173",
+      "product_name": "綠竹筍",
+      "product_name_zh_tw": "綠竹筍",
+      "description": "當季鮮筍製成，脆甜多汁、清爽低卡，夏日輕食首選",
+      "description_zh_tw": "當季鮮筍製成，脆甜多汁、清爽低卡，夏日輕食首選",
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 30.0,
+        "min_amount": 30.0,
+        "max_amount": 30.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": "個",
+        "raw_text": "30元/個"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 8.0,
+        "calories_basis": "個",
+        "raw_text": "熱量8kcal/個"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/7_Oden/images/Oden_173.png",
+        "image_alt": "綠竹筍",
+        "image_local_path": "images/taiwan_7eleven/Oden_173_464f936ce4.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:89d95e68d0073ad7bf83417cde4c93b1285e8c90e43696f718b164c128315e2a",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "dom_text",
+        "release_date_method": null,
+        "warnings": [],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:Bigbite_48",
+      "source_product_id": "Bigbite_48",
+      "product_name": "椒麻辣味熱狗",
+      "product_name_zh_tw": "椒麻辣味熱狗",
+      "description": "以「麻、辣、香、鮮」四味交織為特色，辣而不單調，熱狗口感Q彈帶有獨特麻香風味。",
+      "description_zh_tw": "以「麻、辣、香、鮮」四味交織為特色，辣而不單調，熱狗口感Q彈帶有獨特麻香風味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 38.0,
+        "min_amount": 38.0,
+        "max_amount": 38.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "38元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 217.0,
+        "calories_basis": null,
+        "raw_text": "熱量217kcal"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/8_Bigbite/images/Bigbite_48.png",
+        "image_alt": "椒麻辣味熱狗",
+        "image_local_path": "images/taiwan_7eleven/Bigbite_48_8467763a04.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:727ddcfc3a2c1eaf8fd428afdb7bb942e9a0db9caaef8c8ad2bb66d084227159",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "dom_text",
+        "release_date_method": null,
+        "warnings": [],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1317",
+      "source_product_id": "bread_1317",
+      "product_name": "德國鹼水麵包",
+      "product_name_zh_tw": "德國鹼水麵包",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 42.0,
+        "min_amount": 42.0,
+        "max_amount": 42.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "42元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [
+          "區域販售"
+        ],
+        "availability_text": "區域販售"
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1317.png",
+        "image_alt": "德國鹼水麵包",
+        "image_local_path": "images/taiwan_7eleven/bread_1317_f5564c6e5b.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:c41969a2701f32dc3017dcc748f22317194eef1fdc1ff9ab0682fe9e3ab069e0",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "官網僅標示區域販售，未提供可結構化的地區名單",
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1318",
+      "source_product_id": "bread_1318",
+      "product_name": "吳寶春-巧克力布朗尼軟法",
+      "product_name_zh_tw": "吳寶春-巧克力布朗尼軟法",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "59元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1318.png",
+        "image_alt": "吳寶春-巧克力布朗尼軟法",
+        "image_local_path": "images/taiwan_7eleven/bread_1318_36d89af673.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:3c3ac94474aa3a5e34a00beb09e5ec8dc9b5eedddb32eaad88fe0adf4a425f3c",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1319",
+      "source_product_id": "bread_1319",
+      "product_name": "鄉村雜糧三起司",
+      "product_name_zh_tw": "鄉村雜糧三起司",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 42.0,
+        "min_amount": 42.0,
+        "max_amount": 42.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "42元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [
+          "區域販售"
+        ],
+        "availability_text": "區域販售"
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1319.png",
+        "image_alt": "鄉村雜糧三起司",
+        "image_local_path": "images/taiwan_7eleven/bread_1319_048ed34a81.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:04118d1ae9b8bf5041e7fe160255b7b686e0799b40fed2dcd7800ae431ff8971",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "官網僅標示區域販售，未提供可結構化的地區名單",
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1320",
+      "source_product_id": "bread_1320",
+      "product_name": "生白巧草莓Q鬆餅",
+      "product_name_zh_tw": "生白巧草莓Q鬆餅",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 45.0,
+        "min_amount": 45.0,
+        "max_amount": 45.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "45元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1320.png",
+        "image_alt": "生白巧草莓Q鬆餅",
+        "image_local_path": "images/taiwan_7eleven/bread_1320_5d8a8b9632.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:710a55d3f77f6c4b4e9c875e741be8bf07274669704bd264c4c7d26b99454cb5",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1321",
+      "source_product_id": "bread_1321",
+      "product_name": "Loveez-爆漿卡士達脆糖菠蘿",
+      "product_name_zh_tw": "Loveez-爆漿卡士達脆糖菠蘿",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 45.0,
+        "min_amount": 45.0,
+        "max_amount": 45.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "45元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1321.png",
+        "image_alt": "Loveez-爆漿卡士達脆糖菠蘿",
+        "image_local_path": "images/taiwan_7eleven/bread_1321_834976c34a.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:ca52d2ee76c8b5a33cc73bf999266a4194c04b6509fd374031f1ed859ed2ba2a",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1322",
+      "source_product_id": "bread_1322",
+      "product_name": "Loveez-鈴鐺小蛋糕",
+      "product_name_zh_tw": "Loveez-鈴鐺小蛋糕",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 30.0,
+        "min_amount": 30.0,
+        "max_amount": 30.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "30元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1322.png",
+        "image_alt": "Loveez-鈴鐺小蛋糕",
+        "image_local_path": "images/taiwan_7eleven/bread_1322_8d256e176b.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:e44559e84289b2f5fa1c20c74a4ec0f4e78f673225583a2c7f9373c5e2c1b263",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1323",
+      "source_product_id": "bread_1323",
+      "product_name": "Loveez-台式馬卡龍",
+      "product_name_zh_tw": "Loveez-台式馬卡龍",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1323.png",
+        "image_alt": "Loveez-台式馬卡龍",
+        "image_local_path": "images/taiwan_7eleven/bread_1323_1445e8c5c3.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:2f989da0b1ca7a4e38644f07bc98da5fe6eed98ebb71bd779bf7aa1ae12ecd83",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1324",
+      "source_product_id": "bread_1324",
+      "product_name": "Loveez-日式麻糬泡芙",
+      "product_name_zh_tw": "Loveez-日式麻糬泡芙",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1324.png",
+        "image_alt": "Loveez-日式麻糬泡芙",
+        "image_local_path": "images/taiwan_7eleven/bread_1324_518329bcf2.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:3e569224cfd3b87480eccd569da2f4c774a8e05dddf2281b13ae235b763e5d5f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1325",
+      "source_product_id": "bread_1325",
+      "product_name": "Loveez-舒芙蕾布丁",
+      "product_name_zh_tw": "Loveez-舒芙蕾布丁",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1325.png",
+        "image_alt": "Loveez-舒芙蕾布丁",
+        "image_local_path": "images/taiwan_7eleven/bread_1325_8380f48cfd.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:7ff04d25122fb94642fe38b2dfcf9d36ac4b7014e1a6aa1b89cb43ba73812d66",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1326",
+      "source_product_id": "bread_1326",
+      "product_name": "Loveez-草莓蛋糕蒙布朗",
+      "product_name_zh_tw": "Loveez-草莓蛋糕蒙布朗",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1326.png",
+        "image_alt": "Loveez-草莓蛋糕蒙布朗",
+        "image_local_path": "images/taiwan_7eleven/bread_1326_6b5338d38b.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:bed3078f48b5694f63d8b0bb497a8b7813ada5bf91f00399a144d52e5a6d12fc",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1327",
+      "source_product_id": "bread_1327",
+      "product_name": "瑞穗鮮乳土司PREMIUM",
+      "product_name_zh_tw": "瑞穗鮮乳土司PREMIUM",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 42.0,
+        "min_amount": 42.0,
+        "max_amount": 42.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "42元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [
+          "區域販售"
+        ],
+        "availability_text": "區域販售"
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1327.png",
+        "image_alt": "瑞穗鮮乳土司PREMIUM",
+        "image_local_path": "images/taiwan_7eleven/bread_1327_6aed9b79a0.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:6fa5b7b4c983ab32de4dbf1ed311d299f3ee0c59ee257300831381b109d794b7",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "官網僅標示區域販售，未提供可結構化的地區名單",
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1328",
+      "source_product_id": "bread_1328",
+      "product_name": "LaDears巧克力生乳捲",
+      "product_name_zh_tw": "LaDears巧克力生乳捲",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1328.png",
+        "image_alt": "LaDears巧克力生乳捲",
+        "image_local_path": "images/taiwan_7eleven/bread_1328_79ddcb43f5.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:90802404b01dbdc549ee16ac7cee561ea8eb0910553d9f586f26d7fd78e9b55c",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1329",
+      "source_product_id": "bread_1329",
+      "product_name": "好時巧克力塔",
+      "product_name_zh_tw": "好時巧克力塔",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "59元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1329.png",
+        "image_alt": "好時巧克力塔",
+        "image_local_path": "images/taiwan_7eleven/bread_1329_f619888720.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:bcf3baf27f9a5ed09639cfd7f9d5fd088720cdc73f0cf460572e16486fe4c8a7",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:bread_1330",
+      "source_product_id": "bread_1330",
+      "product_name": "優菓甜坊芋頭西米露",
+      "product_name_zh_tw": "優菓甜坊芋頭西米露",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 65.0,
+        "min_amount": 65.0,
+        "max_amount": 65.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "65元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/11_bread/images/bread_1330.png",
+        "image_alt": "優菓甜坊芋頭西米露",
+        "image_local_path": "images/taiwan_7eleven/bread_1330_bfbb43596e.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:ae46b33e3e2cb187db2b467fd8008706a05933309b71e84a6296f0b09db9a53e",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ohlala_158",
+      "source_product_id": "ohlala_158",
+      "product_name": "辣牛肉白醬義大利麵",
+      "product_name_zh_tw": "辣牛肉白醬義大利麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "109元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_158.png",
+        "image_alt": "辣牛肉白醬義大利麵",
+        "image_local_path": "images/taiwan_7eleven/ohlala_158_6c691513c1.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:f384dfab97ca141b1659e97c857ffbd5278992d738736b54f6f27fb8717831dd",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ohlala_159",
+      "source_product_id": "ohlala_159",
+      "product_name": "SAY CHEESE培根筆管麵",
+      "product_name_zh_tw": "SAY CHEESE培根筆管麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 89.0,
+        "min_amount": 89.0,
+        "max_amount": 89.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "89元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_159.png",
+        "image_alt": "SAY CHEESE培根筆管麵",
+        "image_local_path": "images/taiwan_7eleven/ohlala_159_fdc29e4dcc.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:8441e842fe9768aa33971fd88997aad129813b0ee38f0784ee3eb679d3d76da0",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ohlala_160",
+      "source_product_id": "ohlala_160",
+      "product_name": "義式蕃茄肉醬義大利麵",
+      "product_name_zh_tw": "義式蕃茄肉醬義大利麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "79元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_160.png",
+        "image_alt": "義式蕃茄肉醬義大利麵",
+        "image_local_path": "images/taiwan_7eleven/ohlala_160_f89ae05407.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:a51351a6afea66b48a54b987ef4c1bf3b0d5003165bdc508f526b12dd560e23a",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:ohlala_161",
+      "source_product_id": "ohlala_161",
+      "product_name": "炙烤魚排粉紅醬義大利麵",
+      "product_name_zh_tw": "炙烤魚排粉紅醬義大利麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "109元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_161.png",
+        "image_alt": "炙烤魚排粉紅醬義大利麵",
+        "image_local_path": "images/taiwan_7eleven/ohlala_161_227f206c77.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:a3d7c8a9f9c7978a4109df9a00dec12a1d5d8dd8d0372f4dc13c0d0de498ebe8",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:veg_180",
+      "source_product_id": "veg_180",
+      "product_name": "八寶冬粉",
+      "product_name_zh_tw": "八寶冬粉",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 65.0,
+        "min_amount": 65.0,
+        "max_amount": 65.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "65元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 155.0,
+        "calories_basis": null,
+        "raw_text": "熱量155kcal"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/18_veg/images/veg_180.png",
+        "image_alt": "八寶冬粉",
+        "image_local_path": "images/taiwan_7eleven/veg_180_2b2577c79a.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:7f791adcca9e610a23815325595c11b598f1fbef9c6897af71431a72caaced21",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": null,
+        "warnings": [
+          "商品卡未提供可辨識的產品描述"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_7eleven:veg_181",
+      "source_product_id": "veg_181",
+      "product_name": "陽明春天古早味香菇竹筍粥",
+      "product_name_zh_tw": "陽明春天古早味香菇竹筍粥",
+      "description": "椒香雙菇、鮮脆筍絲、爽口木耳、盛宴鮮蔬，豐富滿足",
+      "description_zh_tw": "椒香雙菇、鮮脆筍絲、爽口木耳、盛宴鮮蔬，豐富滿足",
+      "category": {
+        "code": "fresh_food",
+        "name": "鮮食新品",
+        "name_zh_tw": "鮮食新品"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "鮮食新品頁",
+        "evidence_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": 150.0,
+        "calories_basis": null,
+        "raw_text": "熱量150kcal"
+      },
+      "media": {
+        "image_url": "https://www.7-11.com.tw/freshfoods/18_veg/images/veg_181.png",
+        "image_alt": "陽明春天古早味香菇竹筍粥",
+        "image_local_path": "images/taiwan_7eleven/veg_181_dd81f18eb0.png",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.7-11.com.tw/freshfoods/hot.aspx",
+        "canonical_url": "https://www.7-11.com.tw/freshfoods/hot.aspx"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T15:01:01+08:00",
+        "last_seen_at": "2026-11-04T15:01:01+08:00",
+        "scraped_at": "2026-11-04T15:01:01+08:00",
+        "content_hash": "sha256:0a2f1c686ca9859b334c6014c48c098ca809c977daeae528c6e273a04be73213",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "dom_text",
+        "release_date_method": null,
+        "warnings": [],
+        "error": null
+      }
+    }
+  ]
+}

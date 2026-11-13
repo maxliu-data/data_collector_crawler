@@ -1,0 +1,1892 @@
+{
+  "schema_version": "1.0",
+  "record_type": "convenience_store_product_collection",
+  "source": {
+    "source_id": "tw_hilife",
+    "retailer": "Hi-Life",
+    "country_code": "TW",
+    "language": "zh-TW",
+    "source_url": "https://www.hilife.com.tw/page/product/58"
+  },
+  "crawl_scope": {
+    "type": "current_page",
+    "category": "new_products",
+    "start_date": null,
+    "end_date": null,
+    "page_count": 1
+  },
+  "run": {
+    "run_id": "tw_hilife_20261029T175416+0800",
+    "started_at": "2026-10-29T17:54:16+08:00",
+    "completed_at": "2026-10-29T17:54:27+08:00",
+    "status": "success"
+  },
+  "count": 23,
+  "success_count": 23,
+  "failed_count": 0,
+  "products": [
+    {
+      "product_key": "tw_hilife:2fc7a2adafb70f7e571cdc7d",
+      "source_product_id": null,
+      "product_name": "黃金起司蛋糕磚",
+      "product_name_zh_tw": "黃金起司蛋糕磚",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 42.0,
+        "min_amount": 42.0,
+        "max_amount": 42.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：42元"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/be82f50c-a977-4250-aea5-f0d017e9534b",
+        "image_alt": "黃金起司蛋糕磚",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:2a56c8c42cd2653ffadcfe7be22597691e825e6a5a9dc05c7c4c62953afffb69",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:ce504742e6efbdc347939155",
+      "source_product_id": null,
+      "product_name": "肉鬆鹹蛋糕",
+      "product_name_zh_tw": "肉鬆鹹蛋糕",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：39元"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/fbf43f99-1e23-4b57-86f7-e97cb15e29c4",
+        "image_alt": "肉鬆鹹蛋糕",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:1a1a7261aabf2a68bd77249d5025f7af6a992baea6c79dc5da61b4689b97f807",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:fd5ce55195663bf26815476a",
+      "source_product_id": null,
+      "product_name": "辣醬雞肉麵包",
+      "product_name_zh_tw": "辣醬雞肉麵包",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：39元"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/422f2614-f765-4632-89a4-e4616abb9aff",
+        "image_alt": "辣醬雞肉麵包",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:3e6fef6569bc2bfdb021445ac566d4c84ee3b7e1a6d350fb52b17d8f9777a158",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:23b94f2d26d9190b81ea46e9",
+      "source_product_id": null,
+      "product_name": "韓式火烤雞腿",
+      "product_name_zh_tw": "韓式火烤雞腿",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：55"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/28542b67-448c-4286-99b1-3f1a8fbe01d2",
+        "image_alt": "韓式火烤雞腿",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:238be113b84cc4d96adc6547aa91a1b9e0c065cbc04e336b6d1e9024d1d37937",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:249a4ebb41406db0eb56a297",
+      "source_product_id": null,
+      "product_name": "茶香溏心蛋2入",
+      "product_name_zh_tw": "茶香溏心蛋2入",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 50.0,
+        "min_amount": 50.0,
+        "max_amount": 50.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：50"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/91aaeb18-f8c8-495f-84d8-fa5b02617c69",
+        "image_alt": "茶香溏心蛋2入",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:4da2aabca8a6e61b52e10291e31afdb2de71f59d15e100926c5575bd830c2f74",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:0066d8bd7656e4e6e36eadf3",
+      "source_product_id": null,
+      "product_name": "HI-L紐奧良雞翅",
+      "product_name_zh_tw": "HI-L紐奧良雞翅",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：55"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/f2cc7b0f-e7c8-4120-a6e9-832ef9bd9290",
+        "image_alt": "HI-L紐奧良雞翅",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:328b9983c7cb7e4e29105c0a6708fd8559dbf63045bbb717b256e12fa908d166",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:35d49d6e67985bf364fc79a1",
+      "source_product_id": null,
+      "product_name": "日式茶碗蒸",
+      "product_name_zh_tw": "日式茶碗蒸",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 45.0,
+        "min_amount": 45.0,
+        "max_amount": 45.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：45"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/a2350904-b344-4acc-8689-393cfa0f23ad",
+        "image_alt": "日式茶碗蒸",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:01069923034f8a431194387947fdc60912cc27888b66999d1c9546ad8ffcf238",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:67683666e8147a7de6da1340",
+      "source_product_id": null,
+      "product_name": "大蝦蝦茶碗蒸",
+      "product_name_zh_tw": "大蝦蝦茶碗蒸",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：49"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：2026/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/bb556f67-1a1c-4554-b583-1e6d009081c5",
+        "image_alt": "大蝦蝦茶碗蒸",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:dd4d715c1706161bff9eb5384345ce72ffb69b75a13be7fd9613d748bc4f01e2",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:8977db9f215af534a87ef9c9",
+      "source_product_id": null,
+      "product_name": "韓式燒肉飯捲",
+      "product_name_zh_tw": "韓式燒肉飯捲",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：69"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/74257ebb-5ea9-40a5-8ad5-b291085bc3d0",
+        "image_alt": "韓式燒肉飯捲",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:4487ef28048c58c5f98b6b673cde91d2e4d955e0c6f41fe4759519e2148f54b4",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:27e0cd6a9c0dfc4c24722c53",
+      "source_product_id": null,
+      "product_name": "韓式部隊鍋",
+      "product_name_zh_tw": "韓式部隊鍋",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：109"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/454e6763-a24c-4d10-8bf2-4f11f5b71a83",
+        "image_alt": "韓式部隊鍋",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:21ef5e013eef04df05ac7d42152ef013ecf4aa8802ca44d6c97161d159a7e105",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:df234b51774be7bfe6598f66",
+      "source_product_id": null,
+      "product_name": "義式肉醬雙腸飯捲",
+      "product_name_zh_tw": "義式肉醬雙腸飯捲",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：69"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/992f2455-61d0-4e31-9b32-e9a6cd2d1053",
+        "image_alt": "義式肉醬雙腸飯捲",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:c54d91bc80bfaa9653f7a90f0a222e91f7ae86ad476f16273233187d6baa4ecc",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:19200a5e4102bcb9a06bcac7",
+      "source_product_id": null,
+      "product_name": "起司熱狗堡",
+      "product_name_zh_tw": "起司熱狗堡",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：69"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/02783d89-5d36-4b7a-9d0b-3318081c5e7c",
+        "image_alt": "起司熱狗堡",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:4a821c474739f3b2596b305a307725e055279b85957e927a7c7bc0eaa835eeea",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:4181215616b696460d96a637",
+      "source_product_id": null,
+      "product_name": "三杯雞起司燉飯",
+      "product_name_zh_tw": "三杯雞起司燉飯",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：109"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/2ed64986-5356-43de-9703-c40d541a470e",
+        "image_alt": "三杯雞起司燉飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:65cf0b12027a8cb527e14b547f4e875f7d88d16254783c789c6f913898304e77",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:04b94e4ac169385c6739f8d2",
+      "source_product_id": null,
+      "product_name": "重乳酪炸雞排燉飯",
+      "product_name_zh_tw": "重乳酪炸雞排燉飯",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：109"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/a35954d9-6318-475d-bce1-288402dc1530",
+        "image_alt": "重乳酪炸雞排燉飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:5cf643213f54d961138cef678f107713ef2d88583242ea5c25ba49cc7e325f0b",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:ed7d185fce16ae65311bdb16",
+      "source_product_id": null,
+      "product_name": "夾心三角飯糰-鮭魚沙拉",
+      "product_name_zh_tw": "夾心三角飯糰-鮭魚沙拉",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：35"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/fb4c4709-402d-4a87-9e54-036bee99e859",
+        "image_alt": "夾心三角飯糰-鮭魚沙拉",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:517c06bab17b99d7d3c5d2f2ef26e6606fcf23c1a61ed66c65081d5fe6e52449",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:64e3dac618ea52faa330bd01",
+      "source_product_id": null,
+      "product_name": "海帶芽味噌湯",
+      "product_name_zh_tw": "海帶芽味噌湯",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：49"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/a658ea9e-8545-4293-84a3-4da34176bb4b",
+        "image_alt": "海帶芽味噌湯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:6f6a2deb939618c13188ecc79d1d6d3400e249ff4697ea03e5e38437595c26da",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:bc14eed7d487578f29cbd542",
+      "source_product_id": null,
+      "product_name": "奶油玉米濃湯",
+      "product_name_zh_tw": "奶油玉米濃湯",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：49"
+      },
+      "release": {
+        "release_date": "2026-10-14",
+        "release_date_text": "上市日期：115/10/14",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/7a1460f0-2485-48a6-ba4f-4928f479ec24",
+        "image_alt": "奶油玉米濃湯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:88dd7f58481076ab5b35848a6f7a3f77f2941ee7c8405c1b684a8c289831176f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:bce7b31fa218a82584645601",
+      "source_product_id": null,
+      "product_name": "蘆洲切仔麵",
+      "product_name_zh_tw": "蘆洲切仔麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：79"
+      },
+      "release": {
+        "release_date": "2026-10-28",
+        "release_date_text": "上市日期：115/10/28",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/040ce9c8-17ab-4a28-8a83-4d6b5dde985d",
+        "image_alt": "蘆洲切仔麵",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:93a13868f7fdb1e80b9cf396ed046574dae9b2d41b2b5820ea204eea4c538f31",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:a686815dc565008850c963ab",
+      "source_product_id": null,
+      "product_name": "麻油豬麵線",
+      "product_name_zh_tw": "麻油豬麵線",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 109.0,
+        "min_amount": 109.0,
+        "max_amount": 109.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：109"
+      },
+      "release": {
+        "release_date": "2026-10-28",
+        "release_date_text": "上市日期：115/10/28",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/b7d4f908-7f57-4e2d-b728-63099280c1e7",
+        "image_alt": "麻油豬麵線",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:002b35cdd973881952839f5948451ef5143faa30fcf9c9dbc1b077a6941c3474",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:a12934c14dffb4622baab66c",
+      "source_product_id": null,
+      "product_name": "紅燒牛肉麵",
+      "product_name_zh_tw": "紅燒牛肉麵",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 129.0,
+        "min_amount": 129.0,
+        "max_amount": 129.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：129"
+      },
+      "release": {
+        "release_date": "2026-10-28",
+        "release_date_text": "上市日期：115/10/28",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/3d2f7f57-2079-4ce1-90b7-1742ce77c061",
+        "image_alt": "紅燒牛肉麵",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:a16fd3598a0185772dcddabbd27914fc1b2948092d28bcd7162440e04127fdff",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:9082c2b1288ae210402dd5b5",
+      "source_product_id": null,
+      "product_name": "天使的禮讚三明治",
+      "product_name_zh_tw": "天使的禮讚三明治",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：55"
+      },
+      "release": {
+        "release_date": "2026-10-28",
+        "release_date_text": "上市日期：115/10/28",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/bfc377db-9dee-41ea-a838-6d4064fa2f3e",
+        "image_alt": "天使的禮讚三明治",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:3d5d34976d48bbdc574a0a8019b6759d0342aa7567f9a2b8d52ca9b183fd86ea",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:6d2b258b1cc2b322ccc55a01",
+      "source_product_id": null,
+      "product_name": "魔鬼的誘惑三明治",
+      "product_name_zh_tw": "魔鬼的誘惑三明治",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：55"
+      },
+      "release": {
+        "release_date": "2026-10-28",
+        "release_date_text": "上市日期：115/10/28",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/610f2af2-f258-443b-94d4-e41d4376d063",
+        "image_alt": "魔鬼的誘惑三明治",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:42d470d71c54c05503248a06abca952467a0eb940ab2d44197cb664cb9b5aedc",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_hilife:070c88d3623ab989efef2fc6",
+      "source_product_id": null,
+      "product_name": "蕈菇松露蛋堡",
+      "product_name_zh_tw": "蕈菇松露蛋堡",
+      "description": null,
+      "description_zh_tw": null,
+      "category": {
+        "code": null,
+        "name": null,
+        "name_zh_tw": null
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "售價：59"
+      },
+      "release": {
+        "release_date": "2026-10-28",
+        "release_date_text": "上市日期：115/10/28",
+        "release_date_precision": "day",
+        "release_date_status": "official"
+      },
+      "newness": {
+        "is_new": false,
+        "method": "unknown",
+        "evidence_text": null,
+        "evidence_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "confidence": 0.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.hilife.com.tw/webapi/b0c7edd3-965f-4caf-90af-b4558c91e085",
+        "image_alt": "蕈菇松露蛋堡",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": null,
+        "listing_url": "https://www.hilife.com.tw/page/detail-product/58/c000162",
+        "canonical_url": "https://www.hilife.com.tw/page/detail-product/58/c000162"
+      },
+      "observation": {
+        "first_seen_at": "2026-10-29T17:54:27+08:00",
+        "last_seen_at": "2026-10-29T17:54:27+08:00",
+        "scraped_at": "2026-10-29T17:54:27+08:00",
+        "content_hash": "sha256:ee2de00bf832add971b2218391746e12ad8009d1caeb6b0d137497b77a495f7d",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": null,
+        "release_date_method": "dom_text",
+        "warnings": [
+          "官網商品卡未提供可辨識的產品描述",
+          "商品沒有可辨識的獨立詳細頁連結",
+          "頁面未發現個別新品標誌；保留商品但 is_new=false"
+        ],
+        "error": null
+      }
+    }
+  ]
+}

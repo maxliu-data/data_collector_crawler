@@ -1,0 +1,25 @@
+
+==================================================
+START 2026/10/29 週四 17:49:52.76
+WORKDIR=D:\策略部爬蟲\HiLifeSpider_bundle\
+ERROR: Chrome CDP is not available at http://127.0.0.1:9222
+END 2026/10/29 週四 17:49:53.12 EXITCODE=10
+
+==================================================
+START 2026/10/29 週四 17:50:40.41
+WORKDIR=D:\策略部爬蟲\HiLifeSpider_bundle\
+ERROR: Chrome CDP is not available at http://127.0.0.1:9222
+END 2026/10/29 週四 17:50:40.71 EXITCODE=10
+
+==================================================
+START 2026/10/29 週四 17:53:30.24
+INFO: Starting Chrome CDP.
+2026-10-29 17:53:39,023 INFO 由鮮食商品情報頁進入期間新品: https://www.hilife.com.tw/page/detail-product/58/c000162
+2026-10-29 17:53:50,717 INFO 完成：23 筆，輸出 D:\策略部爬蟲\HiLifeSpider_bundle\output\hilife_new_products.json
+END 2026/10/29 週四 17:53:50.82 EXITCODE=0
+
+==================================================
+START 2026/10/29 週四 17:54:15.54
+2026-10-29 17:54:20,846 INFO 由鮮食商品情報頁進入期間新品: https://www.hilife.com.tw/page/detail-product/58/c000162
+2026-10-29 17:54:27,891 INFO 完成：23 筆，輸出 D:\策略部爬蟲\HiLifeSpider_bundle\output\hilife_new_products.json
+END 2026/10/29 週四 17:54:27.98 EXITCODE=0

@@ -1,0 +1,108 @@
+[
+  {
+    "reasons": [
+      "price_not_found_in_selected_card"
+    ],
+    "page_url": "https://www.lawson.co.jp/recommend/new/list/1533633_5162.html",
+    "page_label": "10/28発売",
+    "page_release_date_hint": "2026-10-28",
+    "href_raw": "/recommend/original/detail/1533621_1996.html",
+    "resolved_url": "https://www.lawson.co.jp/recommend/original/detail/1533621_1996.html",
+    "source_product_id": "1533621_1996",
+    "anchor": {
+      "tag": "a",
+      "text": "ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533621_1996.html\" href=\"/recommend/original/detail/1533621_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l638813.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ロールキャベツ</p>\n<p>100g当たり58kcal</p>\n<p class=\"price\"><span>150</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.28</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "selected_card": {
+      "tag": "a",
+      "same_as_anchor": true,
+      "text_length": 72,
+      "text_preview": "ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。",
+      "html_preview": "<a data-lawson-resolved-url=\"https://www.lawson.co.jp/recommend/original/detail/1533621_1996.html\" href=\"/recommend/original/detail/1533621_1996.html\">\n<p class=\"img\"><img alt=\"\" height=\"235\" src=\"/recommend/original/detail/img/l638813.jpg\" width=\"306\"/></p>\n<p class=\"ttl\">ロールキャベツ</p>\n<p>100g当たり58kcal</p>\n<p class=\"price\"><span>150</span><span>円(税込)</span></p>\n<p class=\"date\">発売日<span>2026.10.28</span></p>\n<div class=\"smalltxt\" style=\"padding-top:5px;\"><ul><li>※ナチュラルローソンではお取り扱いしておりません。</li></ul></div>\n</a>"
+    },
+    "price": {
+      "regex": "([0-9][0-9,]*(?:\\.[0-9]+)?)円\\s*[（(]税込[）)]",
+      "matched_text": null,
+      "captured_amount": null,
+      "parsed_amount": null
+    },
+    "name": {
+      "title_candidates": {
+        "h2": null,
+        "h3": null,
+        "h4": null,
+        ".ttl": "ロールキャベツ",
+        ".title": null,
+        ".name": null
+      },
+      "fallback_name": "ロールキャベツ"
+    },
+    "image": {
+      "src": "/recommend/original/detail/img/l638813.jpg",
+      "data_src": null,
+      "data_original": null,
+      "alt": ""
+    },
+    "parent_chain": [
+      {
+        "depth": 0,
+        "tag": "a",
+        "text_length": 72,
+        "text_preview": "ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 0
+      },
+      {
+        "depth": 1,
+        "tag": "li",
+        "text_length": 72,
+        "text_preview": "ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 2,
+        "tag": "ul.col-3.heightLineParent",
+        "text_length": 72,
+        "text_preview": "ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 3,
+        "tag": "div#sec-01.cf",
+        "text_length": 132,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 4,
+        "tag": "article#recommendNew.recommend.cf",
+        "text_length": 372,
+        "text_preview": "発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。 オリジナル商品 カテゴリ一覧 おにぎり お寿司 お弁当 チルド弁当 サンドイッチ・ロールパン ベーカリー パスタ そば・うどん・中華麺 アイス サラダ お惣菜 スープ グラタン・ドリア お好み焼・たこ焼き・他 揚げ物 中華まん おでん まちかど厨房 コーヒー・フラッペ デザート ローソンオリジナル チルド飲料 焼菓子 ナチュラルロー",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 5,
+        "tag": "main",
+        "text_length": 404,
+        "text_preview": "Home 商品・おトク情報 新商品 10月28日（水） 新商品 発売開始日 11/10発売 11/3発売 11/2発売 10/28発売 10/27発売 10/20発売 10/19発売 ロールキャベツ 100g当たり58kcal 150 円(税込) 発売日 2026.10.28 ※ナチュラルローソンではお取り扱いしておりません。 オリジナル商品 カテゴリ一覧 おにぎり お寿司 お弁当 チルド弁当 サンドイッチ・ロールパン ベーカリー パスタ そば・うどん・中華麺 アイス サラダ お惣菜 スープ グラタン・ドリア お好み焼・たこ焼き・他 揚げ物 中華まん おでん まちかど厨房 コーヒー・フラッペ ",
+        "price_match": null,
+        "product_link_count": 1
+      },
+      {
+        "depth": 6,
+        "tag": "body#update2015",
+        "text_length": 3564,
+        "text_preview": "アプリ メルマガ 店舗･ATM検索 IR サステナビリティ オーナー募集 物件募集 採用情報 お問い合わせ LANGUAGE ENGLISH Corporate ENGLISH Products & Services 简体中文 产品与服务 中文(繁體字) 產品與服務 한국어 제품 및 서비스 日本語 商品・サービス 商品･おトク情報 エンタメ･キャンペーン ポイントカード サービス 研究所 ご予約商品 会社情報 商品・おトク情報一覧 新商品 お得なセール情報 アレルギー情報について 催事・ご予約商品 クリスマス おせち ご予約弁当 食の安全・安心 オリジナル商品 おにぎり お寿司 お弁当 チル",
+        "price_match": null,
+        "product_link_count": 1
+      }
+    ],
+    "candidate_index": 1,
+    "candidate_count": 1
+  }
+]

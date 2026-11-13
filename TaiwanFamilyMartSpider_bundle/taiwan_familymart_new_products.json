@@ -1,0 +1,4544 @@
+{
+  "schema_version": "1.0",
+  "record_type": "convenience_store_product_collection",
+  "source": {
+    "source_id": "tw_familymart",
+    "retailer": "FamilyMart Taiwan",
+    "country_code": "TW",
+    "language": "zh-TW",
+    "source_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0"
+  },
+  "crawl_scope": {
+    "type": "new_product_tabs",
+    "category": "fresh_food_new_products",
+    "start_date": null,
+    "end_date": null,
+    "page_count": 1,
+    "category_count": 1,
+    "categories": [
+      {
+        "anchor": "classList0",
+        "name": "美味鮮食",
+        "code": "fresh_food"
+      }
+    ]
+  },
+  "run": {
+    "run_id": "tw_familymart_20261104T134555+0800",
+    "started_at": "2026-11-04T13:45:55+08:00",
+    "completed_at": "2026-11-04T13:47:01+08:00",
+    "status": "success"
+  },
+  "count": 57,
+  "success_count": 57,
+  "failed_count": 0,
+  "products": [
+    {
+      "product_key": "tw_familymart:food_1028_01",
+      "source_product_id": "food_1028_01",
+      "product_name": "蒲燒鰻魚飯糰",
+      "product_name_zh_tw": "蒲燒鰻魚飯糰",
+      "description": "× 價格49元 嚴選蒲燒鰻魚，以秘製蒲燒醬細火醞釀，搭配飽滿米飯製成三角飯糰。醬香濃郁、鰻香馥郁，層層堆疊日式匠心風味，盡享精緻美味。選用日本一見鍾情改良之台灣米種，米飯軟糯而不失彈性，黏性、光澤、甘味、香氣都恰到好處。",
+      "description_zh_tw": "× 價格49元 嚴選蒲燒鰻魚，以秘製蒲燒醬細火醞釀，搭配飽滿米飯製成三角飯糰。醬香濃郁、鰻香馥郁，層層堆疊日式匠心風味，盡享精緻美味。選用日本一見鍾情改良之台灣米種，米飯軟糯而不失彈性，黏性、光澤、甘味、香氣都恰到好處。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_01.jpg",
+        "image_alt": "蒲燒鰻魚飯糰",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:4e2a9881141131a954d6141f91e9b8a5e47fd64bb0045eb60bd8df1b4f81752f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_02",
+      "source_product_id": "food_1028_02",
+      "product_name": "宮崎柚子明太子干貝飯糰",
+      "product_name_zh_tw": "宮崎柚子明太子干貝飯糰",
+      "description": "× 價格52元 嚴選日本柚子明太子醬，融合濃郁海鮮鮮味與宮崎柚子皮的清新果香，搭配低溫熟成，保留Q彈口感的干貝，層層堆疊鮮美滋味，入口鹹香甘甜、餘韻清爽，每一口都令人回味。選用日本一見鍾情改良之台灣米種，米飯軟糯而不失彈性，黏性、光澤、甘味、香氣都恰到好處。",
+      "description_zh_tw": "× 價格52元 嚴選日本柚子明太子醬，融合濃郁海鮮鮮味與宮崎柚子皮的清新果香，搭配低溫熟成，保留Q彈口感的干貝，層層堆疊鮮美滋味，入口鹹香甘甜、餘韻清爽，每一口都令人回味。選用日本一見鍾情改良之台灣米種，米飯軟糯而不失彈性，黏性、光澤、甘味、香氣都恰到好處。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 52.0,
+        "min_amount": 52.0,
+        "max_amount": 52.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$52元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_02.jpg",
+        "image_alt": "宮崎柚子明太子干貝飯糰",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:fb720427c19dde53dd376f49ad93b55e4ecf07d6e433a48b1f8c4e50ffc338ae",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_03",
+      "source_product_id": "food_1028_03",
+      "product_name": "日本稻荷壽司",
+      "product_name_zh_tw": "日本稻荷壽司",
+      "description": "× 價格49元 選用日本全家同款豆皮，升級1.5倍大豆皮！選用昆布柴魚高湯、三溫糖浸漬入味，厚實多汁的豆皮包覆飽滿醋飯，呈現甜、鹹、鮮交織的經典日式關東風味。",
+      "description_zh_tw": "× 價格49元 選用日本全家同款豆皮，升級1.5倍大豆皮！選用昆布柴魚高湯、三溫糖浸漬入味，厚實多汁的豆皮包覆飽滿醋飯，呈現甜、鹹、鮮交織的經典日式關東風味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_03.jpg",
+        "image_alt": "日本稻荷壽司",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:c95bd063231cd45feb62d006f0444aef720e1a86c643a719cf3965e59bae3f0e",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_04",
+      "source_product_id": "food_1028_04",
+      "product_name": "蔬活雞胸補力餐盒",
+      "product_name_zh_tw": "蔬活雞胸補力餐盒",
+      "description": "× 價格119元 【健康志向-運動應援】嚴選雞肉界的LV-益活雞以塔香進行調味加上水煮蛋，提供31.5g的蛋白補給，多穀紫米飯及紅肉地瓜提供優質澱粉，大量川燙青花菜與蒜炒高麗菜，補足190g蔬菜量。",
+      "description_zh_tw": "× 價格119元 【健康志向-運動應援】嚴選雞肉界的LV-益活雞以塔香進行調味加上水煮蛋，提供31.5g的蛋白補給，多穀紫米飯及紅肉地瓜提供優質澱粉，大量川燙青花菜與蒜炒高麗菜，補足190g蔬菜量。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 119.0,
+        "min_amount": 119.0,
+        "max_amount": 119.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$119元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_04.jpg",
+        "image_alt": "蔬活雞胸補力餐盒",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:14b174d0c07c5d4d178d7c018165c4d81dd9852c6c4d6647cd5bfc1bc7f46062",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_05",
+      "source_product_id": "food_1028_05",
+      "product_name": "輕藜蔬活腿丁餐盒",
+      "product_name_zh_tw": "輕藜蔬活腿丁餐盒",
+      "description": "× 價格99元 【健康志向-纖食應援】以「35921 飲食法」的健康飲食概念開發，主食澱粉選用糙米紅藜飯搭配香甜綿密的烤栗子地瓜，蔬菜搭配香炒高麗菜、川燙青花菜，蛋白質以切滷豆干佐香氣十足的烤醬香腿丁，標榜多蔬菜，少精緻澱粉，且有動物&植物蛋白，營養均衡。(區域限定販售)",
+      "description_zh_tw": "× 價格99元 【健康志向-纖食應援】以「35921 飲食法」的健康飲食概念開發，主食澱粉選用糙米紅藜飯搭配香甜綿密的烤栗子地瓜，蔬菜搭配香炒高麗菜、川燙青花菜，蛋白質以切滷豆干佐香氣十足的烤醬香腿丁，標榜多蔬菜，少精緻澱粉，且有動物&植物蛋白，營養均衡。(區域限定販售)",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_05.jpg",
+        "image_alt": "輕藜蔬活腿丁餐盒",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:26471607b5953287b7e167b15b1b5bdd538a1e201007bede954da951d2ad4c03",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_06",
+      "source_product_id": "food_1028_06",
+      "product_name": "菠菜牛肉蛋拌飯",
+      "product_name_zh_tw": "菠菜牛肉蛋拌飯",
+      "description": "× 價格99元 【健康志向-輕享應援】花椰穀物飯搭配滑嫩炒蛋、清爽炒菠菜油菜，再佐以香嫩多汁的和尚頭牛肉，蔬菜、蛋白質與穀物一次滿足。拌入香氣十足的牛肉與蔬菜，口感豐富、清爽不膩，是日常輕主食的好選擇。",
+      "description_zh_tw": "× 價格99元 【健康志向-輕享應援】花椰穀物飯搭配滑嫩炒蛋、清爽炒菠菜油菜，再佐以香嫩多汁的和尚頭牛肉，蔬菜、蛋白質與穀物一次滿足。拌入香氣十足的牛肉與蔬菜，口感豐富、清爽不膩，是日常輕主食的好選擇。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_06.jpg",
+        "image_alt": "菠菜牛肉蛋拌飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:b5a9adddec117348b802cab548f881f056210a50bad36f2b5cee1d79b9c05a4a",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_07",
+      "source_product_id": "food_1028_07",
+      "product_name": "蔥鹽雞腿排飯",
+      "product_name_zh_tw": "蔥鹽雞腿排飯",
+      "description": "× 價格99元 【健康志向-輕享應援】以花椰穀物飯為基底，搭配清爽炒青江菜、川燙白花菜，主角是外香內嫩的烤蔥鹽雞腿排。搭配蔥鹽調味料與微辣辣椒圓片，蔥香、鹹香與微辣層層交織，讓每一口都更加開胃，是日常輕主食的好選擇。",
+      "description_zh_tw": "× 價格99元 【健康志向-輕享應援】以花椰穀物飯為基底，搭配清爽炒青江菜、川燙白花菜，主角是外香內嫩的烤蔥鹽雞腿排。搭配蔥鹽調味料與微辣辣椒圓片，蔥香、鹹香與微辣層層交織，讓每一口都更加開胃，是日常輕主食的好選擇。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_07.jpg",
+        "image_alt": "蔥鹽雞腿排飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:2a6cb43df152dc81882a56fda3da7cc4bae2c8ee2eb3da43ec99dfbfb14ee625",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_08",
+      "source_product_id": "food_1028_08",
+      "product_name": "青辣椒檸檬炭香漢堡排飯",
+      "product_name_zh_tw": "青辣椒檸檬炭香漢堡排飯",
+      "description": "× 價格99元 炭香漢堡排搭配上清爽的青辣椒檸檬醬和解膩的泡菜，口味完美結合，讓人一口接一口。",
+      "description_zh_tw": "× 價格99元 炭香漢堡排搭配上清爽的青辣椒檸檬醬和解膩的泡菜，口味完美結合，讓人一口接一口。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_08.jpg",
+        "image_alt": "青辣椒檸檬炭香漢堡排飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:88c067d5ac6f0a7b4e77231368ec99463f083294ef63a49a95a26815cc1207a5",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_09",
+      "source_product_id": "food_1028_09",
+      "product_name": "彩蔬纖麥麵沙拉",
+      "product_name_zh_tw": "彩蔬纖麥麵沙拉",
+      "description": "× 價格79元 【健康志向-纖食應援】由洪泰雄營養師聯名監修，完美結合「35921 飲食法」理念。以低GI 的蕎麥麵為基底，搭配高纖彩蔬與雞絲，精準滿足餐餐高纖與優質蛋白質的營養訴求。輕鬆擺脫熱量負擔、穩定代謝節奏，是體態管理與健康飲食族群不可錯過的無負擔療癒系輕食。(區域限定販售)",
+      "description_zh_tw": "× 價格79元 【健康志向-纖食應援】由洪泰雄營養師聯名監修，完美結合「35921 飲食法」理念。以低GI 的蕎麥麵為基底，搭配高纖彩蔬與雞絲，精準滿足餐餐高纖與優質蛋白質的營養訴求。輕鬆擺脫熱量負擔、穩定代謝節奏，是體態管理與健康飲食族群不可錯過的無負擔療癒系輕食。(區域限定販售)",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 79.0,
+        "min_amount": 79.0,
+        "max_amount": 79.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$79元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_09.jpg",
+        "image_alt": "彩蔬纖麥麵沙拉",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:608099091acc3fc33edeb3d8aeb6db9f07b8e7252d7160804f1a8bd97c41552c",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_10",
+      "source_product_id": "food_1028_10",
+      "product_name": "麻婆豆腐波浪麵",
+      "product_name_zh_tw": "麻婆豆腐波浪麵",
+      "description": "× 價格89元 【植覺生活】蔬食也能吃得過癮！使用富有咬勁的波浪麵，以濃郁香麻的醬汁為主軸，結合醇厚的自製麻醬綜合辣度，打造溫和順口與充滿花椒香氣的麻婆風味。滿滿的豆腐燴料與口感豐富的素肉燥，搭配點綴的辣椒圈與毛豆，更添整體層次感。",
+      "description_zh_tw": "× 價格89元 【植覺生活】蔬食也能吃得過癮！使用富有咬勁的波浪麵，以濃郁香麻的醬汁為主軸，結合醇厚的自製麻醬綜合辣度，打造溫和順口與充滿花椒香氣的麻婆風味。滿滿的豆腐燴料與口感豐富的素肉燥，搭配點綴的辣椒圈與毛豆，更添整體層次感。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 89.0,
+        "min_amount": 89.0,
+        "max_amount": 89.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$89元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_10.jpg",
+        "image_alt": "麻婆豆腐波浪麵",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:aaa2920c9952171abcffc1b246ae4ac1c4eae5a5181fc75e8f1996da4c38d21d",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_11",
+      "source_product_id": "food_1028_11",
+      "product_name": "海藻野菜沙拉",
+      "product_name_zh_tw": "海藻野菜沙拉",
+      "description": "× 價格65元 【植覺生活】以爽脆生菜為基底，搭配鮮嫩海帶芽、紫洋蔥、紅蘿蔔與紫高麗菜等多樣蔬菜，色彩繽紛、口感豐富。",
+      "description_zh_tw": "× 價格65元 【植覺生活】以爽脆生菜為基底，搭配鮮嫩海帶芽、紫洋蔥、紅蘿蔔與紫高麗菜等多樣蔬菜，色彩繽紛、口感豐富。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 65.0,
+        "min_amount": 65.0,
+        "max_amount": 65.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$65元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_11.jpg",
+        "image_alt": "海藻野菜沙拉",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:2477665e3cf66201d40e88bdc6d60bfeb82d1998e9e599da9bf9ab83bce0d38a",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_12",
+      "source_product_id": "food_1028_12",
+      "product_name": "雞肉波奇沙拉",
+      "product_name_zh_tw": "雞肉波奇沙拉",
+      "description": "× 價格99元 【健康志向-輕享應援】清爽補給剛剛好！ 鮮嫩雞絲搭配繽紛鮮蔬，多種食材一次滿足味蕾與營養需求，豐富層次讓輕食也能吃得有飽足感，兼顧美味與健康，無論是忙碌上班日的午餐、運動後補充，或是晚餐輕食首選都非常適合。",
+      "description_zh_tw": "× 價格99元 【健康志向-輕享應援】清爽補給剛剛好！ 鮮嫩雞絲搭配繽紛鮮蔬，多種食材一次滿足味蕾與營養需求，豐富層次讓輕食也能吃得有飽足感，兼顧美味與健康，無論是忙碌上班日的午餐、運動後補充，或是晚餐輕食首選都非常適合。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_12.jpg",
+        "image_alt": "雞肉波奇沙拉",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:14e8408986d6baea87d993ba26c54ec950801b818d1d8a612fdf2bfa431456fd",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_13",
+      "source_product_id": "food_1028_13",
+      "product_name": "排骨湯麵",
+      "product_name_zh_tw": "排骨湯麵",
+      "description": "× 價格99元 暖心上桌，一碗就滿足！嚴選厚實排骨，經醃製入味後酥炸鎖住肉香，搭配甘醇湯頭，Q彈麵條充分吸附湯汁，每一口都充滿濃厚風味。",
+      "description_zh_tw": "× 價格99元 暖心上桌，一碗就滿足！嚴選厚實排骨，經醃製入味後酥炸鎖住肉香，搭配甘醇湯頭，Q彈麵條充分吸附湯汁，每一口都充滿濃厚風味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_13.jpg",
+        "image_alt": "排骨湯麵",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:af039a7bc7017bfde41f84d333623deab69ef177035b9ae8cdfcb7315924e8bc",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_14",
+      "source_product_id": "food_1028_14",
+      "product_name": "韓式部隊鍋",
+      "product_name_zh_tw": "韓式部隊鍋",
+      "description": "× 價格99元 【即興開鍋】全家自有-韓式部隊鍋推出~特製經典韓式湯底，搭配火腿片、起司片、魚板、板豆腐 及 炒泡菜等多樣豐富配料，完美復刻正宗經典韓式風味，溫暖你的味蕾！",
+      "description_zh_tw": "× 價格99元 【即興開鍋】全家自有-韓式部隊鍋推出~特製經典韓式湯底，搭配火腿片、起司片、魚板、板豆腐 及 炒泡菜等多樣豐富配料，完美復刻正宗經典韓式風味，溫暖你的味蕾！",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_14.jpg",
+        "image_alt": "韓式部隊鍋",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:568e49ce6ae072ba1e1771ea79c4bd8ce500d4b2a18aa2284d67617d9e2fb2ff",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_15",
+      "source_product_id": "food_1028_15",
+      "product_name": "小米薏仁雞肉粥",
+      "product_name_zh_tw": "小米薏仁雞肉粥",
+      "description": "× 價格75元 【健康志向-纖食應援】以穀物含量豐富為主訴求，滿足重視健康的消費者的需求。粥底 : 甜、鹹、香層次分明，粥體帶有肉燥風味及蔬菜的鮮甜。加入雞絞肉及杏鮑菇等食材，在追求健康時兼顧美味。",
+      "description_zh_tw": "× 價格75元 【健康志向-纖食應援】以穀物含量豐富為主訴求，滿足重視健康的消費者的需求。粥底 : 甜、鹹、香層次分明，粥體帶有肉燥風味及蔬菜的鮮甜。加入雞絞肉及杏鮑菇等食材，在追求健康時兼顧美味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 75.0,
+        "min_amount": 75.0,
+        "max_amount": 75.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$75元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_15.jpg",
+        "image_alt": "小米薏仁雞肉粥",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:5154ce5becdc7a6da72092bc9a111dfc6f64f47404cf2fdf295497ebec39c2a5",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_16",
+      "source_product_id": "food_1028_16",
+      "product_name": "古早味香鬆起司三明治",
+      "product_name_zh_tw": "古早味香鬆起司三明治",
+      "description": "× 價格35元 選用柔軟細緻的白吐司，夾入香氣十足的素香鬆、清脆爽口的小黃瓜絲，以及濃郁滑順的起司片，每一口都能品嚐到鹹香、清爽與奶香的完美平衡。素香鬆帶來豐富的層次風味，小黃瓜絲增添清新脆感，搭配香濃起司與鬆軟白吐司，口感豐富卻不膩口，是早餐、下午茶或輕食的理想選擇。簡單的食材，呈現最純粹的美味，讓每一口都充滿幸福滋味。",
+      "description_zh_tw": "× 價格35元 選用柔軟細緻的白吐司，夾入香氣十足的素香鬆、清脆爽口的小黃瓜絲，以及濃郁滑順的起司片，每一口都能品嚐到鹹香、清爽與奶香的完美平衡。素香鬆帶來豐富的層次風味，小黃瓜絲增添清新脆感，搭配香濃起司與鬆軟白吐司，口感豐富卻不膩口，是早餐、下午茶或輕食的理想選擇。簡單的食材，呈現最純粹的美味，讓每一口都充滿幸福滋味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_16.jpg",
+        "image_alt": "古早味香鬆起司三明治",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:b75b9e60375d2a2b122379c7eab9f3c6c6ad686a05519e6567bf1b8505ba4377",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_17",
+      "source_product_id": "food_1028_17",
+      "product_name": "聖多諾黑塔",
+      "product_name_zh_tw": "聖多諾黑塔",
+      "description": "× 價格59元 【minimore】以香脆的手工塔殼為基底，填入質地輕盈、香氣高雅的香草慕斯鮮奶油；頂層座落著裹上晶瑩焦糖淋面的脆皮小泡芙，內餡充填焦糖卡士達鮮奶油。最後環繞擠上如絲緞般的焦糖卡士達鮮奶油。從酥脆到絲滑、從微苦到濃郁，交織出令人驚豔的味覺交響樂。",
+      "description_zh_tw": "× 價格59元 【minimore】以香脆的手工塔殼為基底，填入質地輕盈、香氣高雅的香草慕斯鮮奶油；頂層座落著裹上晶瑩焦糖淋面的脆皮小泡芙，內餡充填焦糖卡士達鮮奶油。最後環繞擠上如絲緞般的焦糖卡士達鮮奶油。從酥脆到絲滑、從微苦到濃郁，交織出令人驚豔的味覺交響樂。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$59元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_17.jpg",
+        "image_alt": "聖多諾黑塔",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:c41e26a9916830c2171ba1505e34b02fb323d282df3e162865e977ffe1ce5e0f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_18",
+      "source_product_id": "food_1028_18",
+      "product_name": "濃醇巧克力蛋糕",
+      "product_name_zh_tw": "濃醇巧克力蛋糕",
+      "description": "× 價格55元 【minimore】選用高可可風味配方，打造濕潤柔軟且細緻綿密的蛋糕體；表面覆蓋滑順巧克力甘納許，帶出濃厚巧克力香氣與醇厚回韻。三角切片造型搭配精緻巧克力淋面，呈現專門店級甜點質感，滿足巧克力愛好者對濃郁風味的期待！",
+      "description_zh_tw": "× 價格55元 【minimore】選用高可可風味配方，打造濕潤柔軟且細緻綿密的蛋糕體；表面覆蓋滑順巧克力甘納許，帶出濃厚巧克力香氣與醇厚回韻。三角切片造型搭配精緻巧克力淋面，呈現專門店級甜點質感，滿足巧克力愛好者對濃郁風味的期待！",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$55元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_18.jpg",
+        "image_alt": "濃醇巧克力蛋糕",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:b294f03d2e457d27b483d326c5554d86b7c03a3cf3c7c072a6a322976237a8aa",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_19",
+      "source_product_id": "food_1028_19",
+      "product_name": "巧克力QQ 蛋糕捲",
+      "product_name_zh_tw": "巧克力QQ 蛋糕捲",
+      "description": "× 價格55元 【minimore】Q彈外皮與蛋糕體完美交融，搭配生巧克力的絲滑濃郁，在口中撞擊出極致彈牙與入口即化的美味。",
+      "description_zh_tw": "× 價格55元 【minimore】Q彈外皮與蛋糕體完美交融，搭配生巧克力的絲滑濃郁，在口中撞擊出極致彈牙與入口即化的美味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$55元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_19.jpg",
+        "image_alt": "巧克力QQ 蛋糕捲",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:25327f97d375ab307d0984362c2d82bea5f466fc6a17c982746db600d7cbf88f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_20",
+      "source_product_id": "food_1028_20",
+      "product_name": "紅茶奶霜蜂蜜蛋糕",
+      "product_name_zh_tw": "紅茶奶霜蜂蜜蛋糕",
+      "description": "× 價格49元 【minimore】綿密濕潤的蜂蜜蛋糕，遇上絲滑濃郁的錫蘭紅茶奶油霜，茶香與蜜意在舌尖溫潤融化。",
+      "description_zh_tw": "× 價格49元 【minimore】綿密濕潤的蜂蜜蛋糕，遇上絲滑濃郁的錫蘭紅茶奶油霜，茶香與蜜意在舌尖溫潤融化。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_20.jpg",
+        "image_alt": "紅茶奶霜蜂蜜蛋糕",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:3f8ca0e95652c97aebbb0189f2ae31f14af86cd2cdeb8c7f7a417109a8f0643d",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_21",
+      "source_product_id": "food_1028_21",
+      "product_name": "巴斯克泡芙",
+      "product_name_zh_tw": "巴斯克泡芙",
+      "description": "× 價格45元 【minimore】選用口感酥脆的泡芙殼作為容器，當您咬下的瞬間，先是感受外層的輕盈酥脆，緊接著迎來內部巴斯克起司的絲滑濃醇，乳酪濃厚的奶香與輕盈的質地，豐富的口感變化讓每一口都是新驚喜。",
+      "description_zh_tw": "× 價格45元 【minimore】選用口感酥脆的泡芙殼作為容器，當您咬下的瞬間，先是感受外層的輕盈酥脆，緊接著迎來內部巴斯克起司的絲滑濃醇，乳酪濃厚的奶香與輕盈的質地，豐富的口感變化讓每一口都是新驚喜。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 45.0,
+        "min_amount": 45.0,
+        "max_amount": 45.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$45元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_21.jpg",
+        "image_alt": "巴斯克泡芙",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:6b80f0042869970e3ff5599fe86f969aff11596329883b793826c71d8bd1eaf8",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_22",
+      "source_product_id": "food_1028_22",
+      "product_name": "檸檬雙餡生甜甜圈",
+      "product_name_zh_tw": "檸檬雙餡生甜甜圈",
+      "description": "× 價格52元 【minimore】採用柔軟濕潤生甜甜圈，結合清新檸檬餡與酸甜檸檬鮮奶油雙重內餡，口感滑順綿密，融合檸檬酸甜果香與奶香濃郁風味，外層輕灑糖粉點綴，呈現日系療癒甜點的清新層次與幸福感。",
+      "description_zh_tw": "× 價格52元 【minimore】採用柔軟濕潤生甜甜圈，結合清新檸檬餡與酸甜檸檬鮮奶油雙重內餡，口感滑順綿密，融合檸檬酸甜果香與奶香濃郁風味，外層輕灑糖粉點綴，呈現日系療癒甜點的清新層次與幸福感。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 52.0,
+        "min_amount": 52.0,
+        "max_amount": 52.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$52元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_22.jpg",
+        "image_alt": "檸檬雙餡生甜甜圈",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:026f110e60b9d9fecb4b3fb35461b4c7a5420f48a98ede20a996ab5ae01044a7",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_23",
+      "source_product_id": "food_1028_23",
+      "product_name": "海鹽奶油羅宋",
+      "product_name_zh_tw": "海鹽奶油羅宋",
+      "description": "× 價格35元 經典羅宋表面擠上海鹽奶油餡，烘烤後奶油香氣充分融入麵體，底部帶有微酥口感，搭配綿密柔軟的麵包組織，呈現鹹香濃郁、層次豐富且耐吃的經典風味。",
+      "description_zh_tw": "× 價格35元 經典羅宋表面擠上海鹽奶油餡，烘烤後奶油香氣充分融入麵體，底部帶有微酥口感，搭配綿密柔軟的麵包組織，呈現鹹香濃郁、層次豐富且耐吃的經典風味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_23.jpg",
+        "image_alt": "海鹽奶油羅宋",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:8076496ec0cf9c83df39b69a904f2b06930514d1349642a399b3805e6eadf415",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_24",
+      "source_product_id": "food_1028_24",
+      "product_name": "焙煎核桃乳酪貝果",
+      "product_name_zh_tw": "焙煎核桃乳酪貝果",
+      "description": "× 價格39元 【減糖麵包】※與藍莓乳酪貝果相比糖含量減少45%※Q彈貝果麵糰加入焙煎粉散發穀物香氣，內餡核桃乳酪層次分明，口感紮實有嚼勁，甜度降低卻不犧牲風味，滿足日常輕食享受。",
+      "description_zh_tw": "× 價格39元 【減糖麵包】※與藍莓乳酪貝果相比糖含量減少45%※Q彈貝果麵糰加入焙煎粉散發穀物香氣，內餡核桃乳酪層次分明，口感紮實有嚼勁，甜度降低卻不犧牲風味，滿足日常輕食享受。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$39元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_24.jpg",
+        "image_alt": "焙煎核桃乳酪貝果",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:b4855fc3d00d1f46d1207826d761f9acf5f79f19766177cbb19d80fb31f66fce",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_25",
+      "source_product_id": "food_1028_25",
+      "product_name": "黑芝麻紅豆麵包",
+      "product_name_zh_tw": "黑芝麻紅豆麵包",
+      "description": "× 價格39元 【減糖麵包】※與紅豆麵包相比糖含量減少35%※採用減糖芝麻麵糰，搭配紅豆芝麻餡，並於表面裹附芝麻粒，透過多層次的芝麻香氣，提升整體風味滿足感~",
+      "description_zh_tw": "× 價格39元 【減糖麵包】※與紅豆麵包相比糖含量減少35%※採用減糖芝麻麵糰，搭配紅豆芝麻餡，並於表面裹附芝麻粒，透過多層次的芝麻香氣，提升整體風味滿足感~",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$39元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_25.jpg",
+        "image_alt": "黑芝麻紅豆麵包",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:a35a34097030c55d683d6baa939ff4de04d51509b6454e47b95d2c4b6c11bb1b",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_26",
+      "source_product_id": "food_1028_26",
+      "product_name": "莓果穀物燕麥餐包",
+      "product_name_zh_tw": "莓果穀物燕麥餐包",
+      "description": "× 價格39元 【減糖麵包】麵團融合黑麥芽粉、金黃軟穀物、燕麥片及燕麥粒，搭配黑糖與蔓越莓乾，呈現濃郁穀香、溫潤甜味與莓果酸甜。多種穀物增添Q彈嚼感，表面撒上葵瓜子增加香氣與口感，打造酸甜不膩、穀香豐富且具咀嚼層次的多穀物餐包。",
+      "description_zh_tw": "× 價格39元 【減糖麵包】麵團融合黑麥芽粉、金黃軟穀物、燕麥片及燕麥粒，搭配黑糖與蔓越莓乾，呈現濃郁穀香、溫潤甜味與莓果酸甜。多種穀物增添Q彈嚼感，表面撒上葵瓜子增加香氣與口感，打造酸甜不膩、穀香豐富且具咀嚼層次的多穀物餐包。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 39.0,
+        "min_amount": 39.0,
+        "max_amount": 39.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$39元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_26.jpg",
+        "image_alt": "莓果穀物燕麥餐包",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:5f8c0ce332536c0b402a45a413eff15feb1a9258b01cdb5d766c41eece493f51",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_27",
+      "source_product_id": "food_1028_27",
+      "product_name": "和栗起司",
+      "product_name_zh_tw": "和栗起司",
+      "description": "× 價格139元 嚴選熊本縣產和栗，使用栗泥與栗丁，增添豐富栗香與口感。原料所使用的栗子中，70%以上為熊本縣產栗子。結合栗子的自然甘甜與起司濃郁風味，呈現優雅、具有底蘊的起司甜點。",
+      "description_zh_tw": "× 價格139元 嚴選熊本縣產和栗，使用栗泥與栗丁，增添豐富栗香與口感。原料所使用的栗子中，70%以上為熊本縣產栗子。結合栗子的自然甘甜與起司濃郁風味，呈現優雅、具有底蘊的起司甜點。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 139.0,
+        "min_amount": 139.0,
+        "max_amount": 139.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$139元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_27.jpg",
+        "image_alt": "和栗起司",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:d94c1e1defb623f130ba1285e97c612127486315b82bc0631b4482d7d46b8e78",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_28",
+      "source_product_id": "food_1028_28",
+      "product_name": "辛柚子胡椒熱狗",
+      "product_name_zh_tw": "辛柚子胡椒熱狗",
+      "description": "× 價格38元 日本原裝進口辛柚子胡椒，精心調製，熱狗爆汁且特殊柚子香氣十足。",
+      "description_zh_tw": "× 價格38元 日本原裝進口辛柚子胡椒，精心調製，熱狗爆汁且特殊柚子香氣十足。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 38.0,
+        "min_amount": 38.0,
+        "max_amount": 38.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$38元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_28.jpg",
+        "image_alt": "辛柚子胡椒熱狗",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:211be8ca7275ad72b709c294e4ec097b6c2b2406e1165358064c257c8291809e",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_29",
+      "source_product_id": "food_1028_29",
+      "product_name": "琥珀黑糖肉桂捲",
+      "product_name_zh_tw": "琥珀黑糖肉桂捲",
+      "description": "× 價格45元 【SOHOT炎選，限店販售】琥珀色澤的黑糖卡士達抹醬，搭配溫潤肉桂與濃郁奶香，層層捲製、香甜柔和，每一口都能感受豐富口感，早餐下午茶都適合。",
+      "description_zh_tw": "× 價格45元 【SOHOT炎選，限店販售】琥珀色澤的黑糖卡士達抹醬，搭配溫潤肉桂與濃郁奶香，層層捲製、香甜柔和，每一口都能感受豐富口感，早餐下午茶都適合。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 45.0,
+        "min_amount": 45.0,
+        "max_amount": 45.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$45元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [
+          "【SOHOT炎選，限店販售】琥珀色澤的黑糖卡士達抹醬，搭配溫潤肉桂與..."
+        ],
+        "availability_text": "【SOHOT炎選，限店販售】琥珀色澤的黑糖卡士達抹醬，搭配溫潤肉桂與..."
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_29.jpg",
+        "image_alt": "琥珀黑糖肉桂捲",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:4f52862666cd44167ff2255aef057d39d121954491769531d82cd2967165e9ec",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_30",
+      "source_product_id": "food_1028_30",
+      "product_name": "起司翅包飯",
+      "product_name_zh_tw": "起司翅包飯",
+      "description": "× 價格55元 【蒸烤爐，限店販售】香嫩雞翅包裏濃郁起司內餡外皮金黃酥香，內餡起司流心視覺與味覺的雙重享受。一口咬下爆漿牽絲超滿足。",
+      "description_zh_tw": "× 價格55元 【蒸烤爐，限店販售】香嫩雞翅包裏濃郁起司內餡外皮金黃酥香，內餡起司流心視覺與味覺的雙重享受。一口咬下爆漿牽絲超滿足。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 55.0,
+        "min_amount": 55.0,
+        "max_amount": 55.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$55元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [
+          "【蒸烤爐，限店販售】香嫩雞翅包裏濃郁起司內餡外皮金黃酥香，內餡起司流..."
+        ],
+        "availability_text": "【蒸烤爐，限店販售】香嫩雞翅包裏濃郁起司內餡外皮金黃酥香，內餡起司流..."
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_30.jpg",
+        "image_alt": "起司翅包飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:14a4ca65f892440fe9efa4cb0a6dd4b09647028e219566d7b5b98ca847a65fb3",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_31",
+      "source_product_id": "food_1028_31",
+      "product_name": "青森土岐蘋果（截切）",
+      "product_name_zh_tw": "青森土岐蘋果（截切）",
+      "description": "× 價格69元 金黃色的果皮，在陽光下會呈現黃中透出淡粉紅色有來自「王林」的美好香氣及甜度，以及和「富士」相同的脆硬度，因此廣受喜愛。口感鬆脆多汁、味道酸甜適中。",
+      "description_zh_tw": "× 價格69元 金黃色的果皮，在陽光下會呈現黃中透出淡粉紅色有來自「王林」的美好香氣及甜度，以及和「富士」相同的脆硬度，因此廣受喜愛。口感鬆脆多汁、味道酸甜適中。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_31.jpg",
+        "image_alt": "青森土岐蘋果（截切）",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:90db0d6d8d926ad095a940ba41cdfc39ef1c572c8b105ad0835592b264471bac",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_32",
+      "source_product_id": "food_1028_32",
+      "product_name": "青森土岐蘋果單入袋( 冷藏原果)",
+      "product_name_zh_tw": "青森土岐蘋果單入袋( 冷藏原果)",
+      "description": "× 價格69元 金黃色的果皮，在陽光下會呈現黃中透出淡粉紅色有來自「王林」的美好香氣及甜度，以及和「富士」相同的脆硬度，因此廣受喜愛。口感鬆脆多汁、味道酸甜適中。",
+      "description_zh_tw": "× 價格69元 金黃色的果皮，在陽光下會呈現黃中透出淡粉紅色有來自「王林」的美好香氣及甜度，以及和「富士」相同的脆硬度，因此廣受喜愛。口感鬆脆多汁、味道酸甜適中。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_32.jpg",
+        "image_alt": "青森土岐蘋果單入袋( 冷藏原果)",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:61a766f8ee456efdcb4a3d7c9ccb6b8b88e3aff0044159a90dd7540b3582a0ca",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1028_33",
+      "source_product_id": "food_1028_33",
+      "product_name": "履歷木瓜（截切—盒）",
+      "product_name_zh_tw": "履歷木瓜（截切—盒）",
+      "description": "× 價格59元 木瓜果肉橙紅厚實、口感細緻、香氣濃郁，甜度高，深受眾人喜愛。品種:紅妃、台農2號、日陞等產季:幾乎四季都有，盛產期約4月~11月。產地:台灣。",
+      "description_zh_tw": "× 價格59元 木瓜果肉橙紅厚實、口感細緻、香氣濃郁，甜度高，深受眾人喜愛。品種:紅妃、台農2號、日陞等產季:幾乎四季都有，盛產期約4月~11月。產地:台灣。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$59元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1028_33.jpg",
+        "image_alt": "履歷木瓜（截切—盒）",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:8f2d4362e409ef744d3600ae49886ed71969e6477f5dabfbe28e2e72b6329792",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_01",
+      "source_product_id": "food_1014_01",
+      "product_name": "辣炒梅干肉燥飯糰",
+      "product_name_zh_tw": "辣炒梅干肉燥飯糰",
+      "description": "× 價格35元 【金飯糰】香辣開胃的台式風味飯糰，將鹹香肉燥與梅干菜拌炒，加入適量朝天椒提香，鹹香中帶點微辣與梅干菜獨特的甘醇滋味。搭配Q彈米飯，每一口都充滿濃郁肉香與古早味。",
+      "description_zh_tw": "× 價格35元 【金飯糰】香辣開胃的台式風味飯糰，將鹹香肉燥與梅干菜拌炒，加入適量朝天椒提香，鹹香中帶點微辣與梅干菜獨特的甘醇滋味。搭配Q彈米飯，每一口都充滿濃郁肉香與古早味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_01.jpg",
+        "image_alt": "辣炒梅干肉燥飯糰",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:da774f3e1467bf2c122ac14c424c6c5a9e4158336ec7be0b810ee8becac99775",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_02",
+      "source_product_id": "food_1014_02",
+      "product_name": "淡麗清酒蒸蛤蜊烤飯糰",
+      "product_name_zh_tw": "淡麗清酒蒸蛤蜊烤飯糰",
+      "description": "× 價格49元 【金飯糰】將日本居酒屋經典菜色入料，嚴選日本知名白鹿清酒，添加奶油及蒜製成清酒醬，搭配鮮甜花蛤及七味唐辛子，酒氣馥郁迷人，入口清爽，層次豐富。飯糰表面特別刷上海苔清酒醬一起烘烤，使整體風味更加鮮明。",
+      "description_zh_tw": "× 價格49元 【金飯糰】將日本居酒屋經典菜色入料，嚴選日本知名白鹿清酒，添加奶油及蒜製成清酒醬，搭配鮮甜花蛤及七味唐辛子，酒氣馥郁迷人，入口清爽，層次豐富。飯糰表面特別刷上海苔清酒醬一起烘烤，使整體風味更加鮮明。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_02.jpg",
+        "image_alt": "淡麗清酒蒸蛤蜊烤飯糰",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:ce654399b9260abba71853e566ca51f6b6e4305cd2caefb96d5b8770ef5e3ffd",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_03",
+      "source_product_id": "food_1014_03",
+      "product_name": "糖燻野郎起司炙燒牛烤飯糰",
+      "product_name_zh_tw": "糖燻野郎起司炙燒牛烤飯糰",
+      "description": "× 價格49元 【金飯糰】嚴選牛五花切片，飯糰表層使用雙色起司絲，鹹香濃郁，層次豐富，野郎醬添加洋蔥丁，整體增加自然甜味，完美融合醬香與起司的濃厚感。",
+      "description_zh_tw": "× 價格49元 【金飯糰】嚴選牛五花切片，飯糰表層使用雙色起司絲，鹹香濃郁，層次豐富，野郎醬添加洋蔥丁，整體增加自然甜味，完美融合醬香與起司的濃厚感。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_03.jpg",
+        "image_alt": "糖燻野郎起司炙燒牛烤飯糰",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:69df60779ff6852da188178f99f50a06d8c0bc0a77eb1f5bb588266b8ab13076",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_04",
+      "source_product_id": "food_1014_04",
+      "product_name": "燒肉烤米堡",
+      "product_name_zh_tw": "燒肉烤米堡",
+      "description": "× 價格59元 【金飯糰】推出獨有特色的燒肉烤米堡，將職人燒肉風味融入經典米漢堡之中，以香Q米飯取代傳統麵包，呈現日式與台式飲食文化結合的創新美味。烤米堡以米飯壓製成飯片，夾入燒肉內餡，兼具飽足感與豐富層次。",
+      "description_zh_tw": "× 價格59元 【金飯糰】推出獨有特色的燒肉烤米堡，將職人燒肉風味融入經典米漢堡之中，以香Q米飯取代傳統麵包，呈現日式與台式飲食文化結合的創新美味。烤米堡以米飯壓製成飯片，夾入燒肉內餡，兼具飽足感與豐富層次。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 59.0,
+        "min_amount": 59.0,
+        "max_amount": 59.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$59元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_04.jpg",
+        "image_alt": "燒肉烤米堡",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:debd0cfee0e46cfed2106e97f60bbe7bc26adb77ee1b68bf595123b32ed72727",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_05",
+      "source_product_id": "food_1014_05",
+      "product_name": "大口日式塔塔醬蝦排飯糰",
+      "product_name_zh_tw": "大口日式塔塔醬蝦排飯糰",
+      "description": "× 價格65元 【金飯糰】精選金黃酥香蝦排，搭配濃郁滑順的日式塔塔醬，酸甜爽口的醬香中帶著淡淡洋蔥風味，完美襯托蝦排的鮮甜與Q彈口感。再包入粒粒分明的米飯，加上特製蛋皮滑嫩蛋香，層層堆疊出豐富口感。",
+      "description_zh_tw": "× 價格65元 【金飯糰】精選金黃酥香蝦排，搭配濃郁滑順的日式塔塔醬，酸甜爽口的醬香中帶著淡淡洋蔥風味，完美襯托蝦排的鮮甜與Q彈口感。再包入粒粒分明的米飯，加上特製蛋皮滑嫩蛋香，層層堆疊出豐富口感。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 65.0,
+        "min_amount": 65.0,
+        "max_amount": 65.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$65元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_05.jpg",
+        "image_alt": "大口日式塔塔醬蝦排飯糰",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:80a62be351bd988e6f0f6cd1a4e6b38afae457e9a3d1c66f8df835a69f0fe9b1",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_06",
+      "source_product_id": "food_1014_06",
+      "product_name": "海陸雙拼肉肉餐盒",
+      "product_name_zh_tw": "海陸雙拼肉肉餐盒",
+      "description": "× 價格99元 【健康志向】改版升級整份商品蛋白質提升:30g→31.1g，主菜嚴選雞肉界的LV益活雞胸排，使用醬燒口味調味，搭配香烤軟嫩的烤魚片，撒上炒豆酥香酥可口，雙拼主菜口感層次豐富誘人。",
+      "description_zh_tw": "× 價格99元 【健康志向】改版升級整份商品蛋白質提升:30g→31.1g，主菜嚴選雞肉界的LV益活雞胸排，使用醬燒口味調味，搭配香烤軟嫩的烤魚片，撒上炒豆酥香酥可口，雙拼主菜口感層次豐富誘人。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_06.jpg",
+        "image_alt": "海陸雙拼肉肉餐盒",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:f3557441922f773516cf1c9d5ba4a508ddfa5d766a70339242c7ca2d72802d33",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_07",
+      "source_product_id": "food_1014_07",
+      "product_name": "黑胡椒鐵板雞腿排飯",
+      "product_name_zh_tw": "黑胡椒鐵板雞腿排飯",
+      "description": "× 價格99元 【狠飽】以夜市鐵板麵的概念，以整塊腿排作為主菜，飄香黑胡椒風味搭配米飯為狠飽的主題商品。",
+      "description_zh_tw": "× 價格99元 【狠飽】以夜市鐵板麵的概念，以整塊腿排作為主菜，飄香黑胡椒風味搭配米飯為狠飽的主題商品。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_07.jpg",
+        "image_alt": "黑胡椒鐵板雞腿排飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:2e8241fd19b432e8b4dcc8fe1959be00370d2190e0b4045b094003511a1c3405",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_08",
+      "source_product_id": "food_1014_08",
+      "product_name": "香料烤魚青醬燉飯",
+      "product_name_zh_tw": "香料烤魚青醬燉飯",
+      "description": "× 價格99元 青醬的滑順濃郁搭配整塊香烤魚排，不管是視覺還是味覺都能感受到十足的滿足感。",
+      "description_zh_tw": "× 價格99元 青醬的滑順濃郁搭配整塊香烤魚排，不管是視覺還是味覺都能感受到十足的滿足感。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_08.jpg",
+        "image_alt": "香料烤魚青醬燉飯",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:83d0484aab43a2ecbfa8dec0b499435493f56edff75cbdf5a7e1b70b246c2c1f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_09",
+      "source_product_id": "food_1014_09",
+      "product_name": "藍莓優格三明治",
+      "product_name_zh_tw": "藍莓優格三明治",
+      "description": "× 價格35元 酸甜濃郁的藍莓果醬，搭配清爽滑順的藍莓優格奶油霜，再以柔軟吐司作為基底，三種風味交織出剛剛好的甜蜜滋味。入口先是藍莓果醬自然的果香與酸甜，接著是優格奶油霜細緻柔滑的口感，最後由鬆軟吐司溫柔收尾。酸甜、奶香與麵包香氣層層堆疊，每一口都清爽卻不失濃郁。無論是早餐、下午茶，或是想來點療癒的小點心，都很適合來上一片。一口藍莓、一抹優格奶香，簡單卻讓人忍不住一口接一口。",
+      "description_zh_tw": "× 價格35元 酸甜濃郁的藍莓果醬，搭配清爽滑順的藍莓優格奶油霜，再以柔軟吐司作為基底，三種風味交織出剛剛好的甜蜜滋味。入口先是藍莓果醬自然的果香與酸甜，接著是優格奶油霜細緻柔滑的口感，最後由鬆軟吐司溫柔收尾。酸甜、奶香與麵包香氣層層堆疊，每一口都清爽卻不失濃郁。無論是早餐、下午茶，或是想來點療癒的小點心，都很適合來上一片。一口藍莓、一抹優格奶香，簡單卻讓人忍不住一口接一口。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_09.jpg",
+        "image_alt": "藍莓優格三明治",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:622e2345c155c290c0ee484d7cc7cac19da8c5b24eecdade7aa8d9e9025c39d3",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_10",
+      "source_product_id": "food_1014_10",
+      "product_name": "煙燻風味捲捲腸堡",
+      "product_name_zh_tw": "煙燻風味捲捲腸堡",
+      "description": "× 價格89元 夾在漢堡裡的捲捲腸，新奇有趣，入口後的捲捲腸，多汁、脆口、彈牙、煙燻香，及搭配德國酸菜及特調煙燻風味醬。",
+      "description_zh_tw": "× 價格89元 夾在漢堡裡的捲捲腸，新奇有趣，入口後的捲捲腸，多汁、脆口、彈牙、煙燻香，及搭配德國酸菜及特調煙燻風味醬。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 89.0,
+        "min_amount": 89.0,
+        "max_amount": 89.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$89元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_10.jpg",
+        "image_alt": "煙燻風味捲捲腸堡",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:51cf7e75a63b5ee5d18ad7d4e011efff84926cde1d27d621a20bb648f56f1a24",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_11",
+      "source_product_id": "food_1014_11",
+      "product_name": "義式蒜香鮮蝦義大利麵",
+      "product_name_zh_tw": "義式蒜香鮮蝦義大利麵",
+      "description": "× 價格99元 【uno pasta】嚴選大隻開背鮮蝦，佐以蒜油煸炒入味，搭配融入洋蔥甜韻的醇濃乳化醬汁拌炒義大利麵，撒上香氣十足蒜酥，完美呈現香氣馥郁、口感滑順的經典蒜香風味。",
+      "description_zh_tw": "× 價格99元 【uno pasta】嚴選大隻開背鮮蝦，佐以蒜油煸炒入味，搭配融入洋蔥甜韻的醇濃乳化醬汁拌炒義大利麵，撒上香氣十足蒜酥，完美呈現香氣馥郁、口感滑順的經典蒜香風味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_11.jpg",
+        "image_alt": "義式蒜香鮮蝦義大利麵",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:5cc463d48dbb916b5b2d69b1585c5a07a7180c3e3fd8bacdaad4b84389ac5d1a",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_12",
+      "source_product_id": "food_1014_12",
+      "product_name": "卡波納拉義大利麵",
+      "product_name_zh_tw": "卡波納拉義大利麵",
+      "description": "× 價格99元 【uno pasta】經典蛋黃醬拌炒義大利麵，融合濃郁乳酪，搭配黑胡椒與煙燻培根絲，口感及風味層次豐富。半熟蛋黃粒做為視覺亮點，增添濕潤與風味，打造高質感的義式饗宴！",
+      "description_zh_tw": "× 價格99元 【uno pasta】經典蛋黃醬拌炒義大利麵，融合濃郁乳酪，搭配黑胡椒與煙燻培根絲，口感及風味層次豐富。半熟蛋黃粒做為視覺亮點，增添濕潤與風味，打造高質感的義式饗宴！",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_12.jpg",
+        "image_alt": "卡波納拉義大利麵",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:e3d3c595dd7c711753ed2a521a535435b6bbd9ddfd5f0d375c5056c8f3d5f91f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_13",
+      "source_product_id": "food_1014_13",
+      "product_name": "千島醬",
+      "product_name_zh_tw": "千島醬",
+      "description": "× 價格10元 酸甜濃郁的千島醬，融合番茄與酸黃瓜經典風味，口感滑順層次豐富。無論搭配生菜沙拉、蔬果或輕食餐點，都能輕鬆提升美味，開啟清爽享受。",
+      "description_zh_tw": "× 價格10元 酸甜濃郁的千島醬，融合番茄與酸黃瓜經典風味，口感滑順層次豐富。無論搭配生菜沙拉、蔬果或輕食餐點，都能輕鬆提升美味，開啟清爽享受。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 10.0,
+        "min_amount": 10.0,
+        "max_amount": 10.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$10元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_13.jpg",
+        "image_alt": "千島醬",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:46f26fbab73df6c3aad6870365538d522f19db8bcdfe5d95d9fa2e6859168991",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_14",
+      "source_product_id": "food_1014_14",
+      "product_name": "和風海陸豆乳鍋",
+      "product_name_zh_tw": "和風海陸豆乳鍋",
+      "description": "× 價格99元 全家自有-豆乳鍋推出~選用日本老牌豆乳與味噌調製濃郁溫潤的和風湯頭，柔和豆香融合味噌的鹹香，搭配豬肉、豆腐、蛤蜊 等 多款蔬菜及原型食物，讓享受暖心鍋物之餘也能兼顧美味與飲食管理，是為秋冬的好選擇！",
+      "description_zh_tw": "× 價格99元 全家自有-豆乳鍋推出~選用日本老牌豆乳與味噌調製濃郁溫潤的和風湯頭，柔和豆香融合味噌的鹹香，搭配豬肉、豆腐、蛤蜊 等 多款蔬菜及原型食物，讓享受暖心鍋物之餘也能兼顧美味與飲食管理，是為秋冬的好選擇！",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_14.jpg",
+        "image_alt": "和風海陸豆乳鍋",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:7770fae1857c1c447c2f4b791d4ecacd1f708d7c177a5b18b091ecf06d8b0d9f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_15",
+      "source_product_id": "food_1014_15",
+      "product_name": "芋泥生甜甜圈",
+      "product_name_zh_tw": "芋泥生甜甜圈",
+      "description": "× 價格49元 結合傳統芋頭與日系生甜甜圈概念，口感鬆軟Q彈，一口咬下滿滿芋泥。",
+      "description_zh_tw": "× 價格49元 結合傳統芋頭與日系生甜甜圈概念，口感鬆軟Q彈，一口咬下滿滿芋泥。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_15.jpg",
+        "image_alt": "芋泥生甜甜圈",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:d08b27b513e753424a31f27951a9bc7b8f3b539ce2bbf1c998007ca1fef22629",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_16",
+      "source_product_id": "food_1014_16",
+      "product_name": "芋頭水晶蛋糕",
+      "product_name_zh_tw": "芋頭水晶蛋糕",
+      "description": "× 價格49元 芋頭搭布丁是台灣人都熟悉的天作之合嚴選台灣在地檳榔心芋頭，香甜純淨，質地細緻綿密，口感Q彈，拌入鮮奶油，絲滑香濃，入口即化。雙層戚風蛋糕，夾上厚厚一層的顆粒芋頭餡，搭配Q彈滑嫩的牛奶布丁，亮晶晶的水晶咖啡凍，多重口感及風味在口中彼此互補加分，怎麼吃都吃不膩的台灣經典古早味！",
+      "description_zh_tw": "× 價格49元 芋頭搭布丁是台灣人都熟悉的天作之合嚴選台灣在地檳榔心芋頭，香甜純淨，質地細緻綿密，口感Q彈，拌入鮮奶油，絲滑香濃，入口即化。雙層戚風蛋糕，夾上厚厚一層的顆粒芋頭餡，搭配Q彈滑嫩的牛奶布丁，亮晶晶的水晶咖啡凍，多重口感及風味在口中彼此互補加分，怎麼吃都吃不膩的台灣經典古早味！",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_16.jpg",
+        "image_alt": "芋頭水晶蛋糕",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:866eb16bac6f2f3839041f9b791cc497c4c75a0e4a26e02c9cec0fdda4c5a56e",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_17",
+      "source_product_id": "food_1014_17",
+      "product_name": "巧克力派司",
+      "product_name_zh_tw": "巧克力派司",
+      "description": "× 價格35元 酥香層層的丹麥派司批覆濃郁巧克力風味，外酥內軟、香甜不膩，呈現豐富可可層次與精緻外觀，打造專門店等級的經典巧克力烘焙商品。",
+      "description_zh_tw": "× 價格35元 酥香層層的丹麥派司批覆濃郁巧克力風味，外酥內軟、香甜不膩，呈現豐富可可層次與精緻外觀，打造專門店等級的經典巧克力烘焙商品。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_17.jpg",
+        "image_alt": "巧克力派司",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:83593afdf480fff866072db57c381e895c8397a822cff02b34cdf7e79ddd4dad",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_18",
+      "source_product_id": "food_1014_18",
+      "product_name": "滿滿奶霜紅豆麵包",
+      "product_name_zh_tw": "滿滿奶霜紅豆麵包",
+      "description": "× 價格35元 【滿餡】層次豐富口感-大納言紅豆顆粒餡搭配輕盈奶霜，創造紅豆香、奶香及雙餡層次。視覺與美味的雙重享受-奶霜嚴選植物性鮮奶油化口性佳，拌入鹽之花降低甜膩感，飽滿雙餡剖面，滿滿療癒滿滿享受!",
+      "description_zh_tw": "× 價格35元 【滿餡】層次豐富口感-大納言紅豆顆粒餡搭配輕盈奶霜，創造紅豆香、奶香及雙餡層次。視覺與美味的雙重享受-奶霜嚴選植物性鮮奶油化口性佳，拌入鹽之花降低甜膩感，飽滿雙餡剖面，滿滿療癒滿滿享受!",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_18.jpg",
+        "image_alt": "滿滿奶霜紅豆麵包",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:66445665171858d2f60a8bdefecf9b71649e3f8f446950a86ade51b92ab9df29",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_19",
+      "source_product_id": "food_1014_19",
+      "product_name": "滿滿奶霜芋頭麵包",
+      "product_name_zh_tw": "滿滿奶霜芋頭麵包",
+      "description": "× 價格35元 【滿餡】層次豐富口感-芋香與奶香相互襯托綿密芋頭餡搭配輕盈奶霜，芋香與奶香雙層次~視覺與美味的雙重享受-奶霜嚴選植物性鮮奶油化口性佳，並拌入鹽之花降低甜膩感，飽滿雙餡剖面，滿滿療癒、滿滿享受!",
+      "description_zh_tw": "× 價格35元 【滿餡】層次豐富口感-芋香與奶香相互襯托綿密芋頭餡搭配輕盈奶霜，芋香與奶香雙層次~視覺與美味的雙重享受-奶霜嚴選植物性鮮奶油化口性佳，並拌入鹽之花降低甜膩感，飽滿雙餡剖面，滿滿療癒、滿滿享受!",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 35.0,
+        "min_amount": 35.0,
+        "max_amount": 35.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$35元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_19.jpg",
+        "image_alt": "滿滿奶霜芋頭麵包",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:5eb694cd9531572515afbba85e8aae96ff8f57729c9392e4b1ba3dbcd5e0401f",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_20",
+      "source_product_id": "food_1014_20",
+      "product_name": "CONFEX 蛋糕- 咖啡牛奶口味",
+      "product_name_zh_tw": "CONFEX 蛋糕- 咖啡牛奶口味",
+      "description": "× 價格89元 日本原裝進口。濃郁咖啡與香醇牛奶完美融合，打造經典日式咖啡牛奶風味的長崎蛋糕。口感細緻綿密、濕潤柔軟，每一口都能感受到咖啡香與奶香交織的幸福滋味。",
+      "description_zh_tw": "× 價格89元 日本原裝進口。濃郁咖啡與香醇牛奶完美融合，打造經典日式咖啡牛奶風味的長崎蛋糕。口感細緻綿密、濕潤柔軟，每一口都能感受到咖啡香與奶香交織的幸福滋味。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 89.0,
+        "min_amount": 89.0,
+        "max_amount": 89.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$89元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_20.jpg",
+        "image_alt": "CONFEX 蛋糕- 咖啡牛奶口味",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:5c7f84fdf0d494005a430b064c609a614de5392cc8da5fe449854ba0461010f1",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_21",
+      "source_product_id": "food_1014_21",
+      "product_name": "韓式甘醬烤雞腿",
+      "product_name_zh_tw": "韓式甘醬烤雞腿",
+      "description": "× 價格69元 韓國獨特醬汁，拌炒包裏，外皮酥軟，口感香辣帶甜的甘醬烤雞腿。",
+      "description_zh_tw": "× 價格69元 韓國獨特醬汁，拌炒包裏，外皮酥軟，口感香辣帶甜的甘醬烤雞腿。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_21.jpg",
+        "image_alt": "韓式甘醬烤雞腿",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:022d42d592b743c76ad2b6b917a3481bc80b923d6c29880f0e7fe01bb3466dbd",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_22",
+      "source_product_id": "food_1014_22",
+      "product_name": "泰式珍珠小香腸",
+      "product_name_zh_tw": "泰式珍珠小香腸",
+      "description": "× 價格49元 黑橋牌ｘ「這味泰泰」共同開發聯名推出！嚴選優質豬腿肉，以黃金肥瘦比例充填，完美融合經典泰式香料，將檸檬葉與香茅的獨特清香，優雅揉合紅辣椒的溫潤微辣，交織出最契合台灣人口味的酸辣開胃層次，不摻粉、不加色素與防腐劑，獨家熟化技術再直火燒烤，圓潤珍珠造型，肉質飽滿Ｑ彈多汁。",
+      "description_zh_tw": "× 價格49元 黑橋牌ｘ「這味泰泰」共同開發聯名推出！嚴選優質豬腿肉，以黃金肥瘦比例充填，完美融合經典泰式香料，將檸檬葉與香茅的獨特清香，優雅揉合紅辣椒的溫潤微辣，交織出最契合台灣人口味的酸辣開胃層次，不摻粉、不加色素與防腐劑，獨家熟化技術再直火燒烤，圓潤珍珠造型，肉質飽滿Ｑ彈多汁。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 49.0,
+        "min_amount": 49.0,
+        "max_amount": 49.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$49元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_22.jpg",
+        "image_alt": "泰式珍珠小香腸",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:a9abe70c46b7899e26cdcf463822808036684ab8b0e263d6425e2ba6801a4930",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_23",
+      "source_product_id": "food_1014_23",
+      "product_name": "富有甜柿（超值盒）",
+      "product_name_zh_tw": "富有甜柿（超值盒）",
+      "description": "× 價格99元 甜柿色澤橘亮、甜度佳不苦澀、口感細緻脆嫩，清甜中帶蜜香。品種的甜度、口感和採收時間略有不同，但都屬於「完全甜柿」。無澀味、適合直接鮮食。產季:10-12月品種:富有、次郎、產地:台灣。",
+      "description_zh_tw": "× 價格99元 甜柿色澤橘亮、甜度佳不苦澀、口感細緻脆嫩，清甜中帶蜜香。品種的甜度、口感和採收時間略有不同，但都屬於「完全甜柿」。無澀味、適合直接鮮食。產季:10-12月品種:富有、次郎、產地:台灣。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 99.0,
+        "min_amount": 99.0,
+        "max_amount": 99.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$99元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_23.jpg",
+        "image_alt": "富有甜柿（超值盒）",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:72d39f35bc26b2bc79156ecb18c1147827a20fb5ba7b5ee17b0fae83a29c8dbc",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    },
+    {
+      "product_key": "tw_familymart:food_1014_24",
+      "source_product_id": "food_1014_24",
+      "product_name": "富有甜柿（截切—盒）",
+      "product_name_zh_tw": "富有甜柿（截切—盒）",
+      "description": "× 價格69元 甜柿色澤橘亮、甜度佳不苦澀、口感細緻脆嫩，清甜中帶蜜香。品種的甜度、口感和採收時間略有不同，但都屬於「完全甜柿」。無澀味、適合直接鮮食。產季:10-12月品種:富有、次郎、產地:台灣。",
+      "description_zh_tw": "× 價格69元 甜柿色澤橘亮、甜度佳不苦澀、口感細緻脆嫩，清甜中帶蜜香。品種的甜度、口感和採收時間略有不同，但都屬於「完全甜柿」。無澀味、適合直接鮮食。產季:10-12月品種:富有、次郎、產地:台灣。",
+      "category": {
+        "code": "fresh_food",
+        "name": "美味鮮食",
+        "name_zh_tw": "美味鮮食"
+      },
+      "price": {
+        "amount": 69.0,
+        "min_amount": 69.0,
+        "max_amount": 69.0,
+        "currency": "TWD",
+        "tax_included": null,
+        "tax_excluded_amount": null,
+        "tax_included_amount": null,
+        "unit_text": null,
+        "raw_text": "原價$69元"
+      },
+      "release": {
+        "release_date": null,
+        "release_date_text": null,
+        "release_date_precision": null,
+        "release_date_status": "unknown"
+      },
+      "newness": {
+        "is_new": true,
+        "method": "new_product_page",
+        "evidence_text": "最夯新品頁",
+        "evidence_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "confidence": 1.0
+      },
+      "availability": {
+        "sale_regions": [],
+        "excluded_regions": [],
+        "store_limitations": [],
+        "availability_text": null
+      },
+      "nutrition": {
+        "calories_kcal": null,
+        "calories_basis": null,
+        "raw_text": null
+      },
+      "media": {
+        "image_url": "https://www.family.com.tw/Manager/MarketingBS/Content/Pic/food_1014_24.jpg",
+        "image_alt": "富有甜柿（截切—盒）",
+        "new_badge_image_url": null
+      },
+      "links": {
+        "product_url": "https://www.family.com.tw",
+        "listing_url": "https://www.family.com.tw/Marketing/zh/FreshFood/Product#classList0",
+        "canonical_url": "https://www.family.com.tw"
+      },
+      "observation": {
+        "first_seen_at": "2026-11-04T13:47:01+08:00",
+        "last_seen_at": "2026-11-04T13:47:01+08:00",
+        "scraped_at": "2026-11-04T13:47:01+08:00",
+        "content_hash": "sha256:dc92571e5da38d22d549b0baf53a7c2a79fff15ce7014346be24633f3227def9",
+        "source_type": "live",
+        "archive_capture_at": null,
+        "archive_url": null
+      },
+      "extraction": {
+        "status": "success",
+        "method": "playwright",
+        "name_method": "dom_text_or_image_alt",
+        "price_method": "dom_text",
+        "description_method": "clicked_more_modal",
+        "release_date_method": null,
+        "warnings": [
+          "官網未提供可辨識的正式上市日期"
+        ],
+        "error": null
+      }
+    }
+  ]
+}
