@@ -249,6 +249,13 @@ class JapanFamilyMartSpider:
                 parent = card.parent
                 if not isinstance(parent, Tag):
                     break
+                # 不跨入多商品的共同容器，避免套用其他商品的價格。
+                product_urls = {
+                    url for link in parent.select("a[href]")
+                    if PRODUCT_URL_RE.match(url := canonicalize(link.get("href", "")))
+                }
+                if product_urls != {product_url}:
+                    break
                 parent_text = clean(parent.get_text(" ", strip=True)) or ""
                 if PRICE_RE.search(parent_text) and "発売地域" in parent_text:
                     card = parent
@@ -257,6 +264,7 @@ class JapanFamilyMartSpider:
             text = clean(card.get_text(" ", strip=True)) or ""
             price_match = PRICE_RE.search(text)
             if not price_match:
+                logging.warning("商品卡未解析到價格，略過商品: %s", product_url)
                 continue
             net_price = decimal_value(price_match.group("net"))
             tax_price = decimal_value(price_match.group("tax"))
