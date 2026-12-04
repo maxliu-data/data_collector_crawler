@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Japan7ElevenProductNews",
+  "type": "object",
+  "required": [
+    "source",
+    "year",
+    "month",
+    "scraped_at",
+    "release_count",
+    "releases"
+  ],
+  "properties": {
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "scraped_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "release_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "releases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "published_date",
+          "url",
+          "products"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "published_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "price",
+                "sale_date",
+                "region",
+                "description",
+                "image_files",
+                "image_url"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "string"
+                },
+                "sale_date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "region": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "description": {
+                  "type": "string"
+                },
+                "image_files": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "image_url": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

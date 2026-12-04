@@ -1,0 +1,533 @@
+{
+  "source": "https://www.family.co.jp/company/news_releases/2026.html",
+  "year": 2026,
+  "month": 7,
+  "scraped_at": "2026-11-26T17:08:38+09:00",
+  "release_count": 8,
+  "releases": [
+    {
+      "title": "ファミリーマート限定※クラフトビール「フルーツデタジャン」 7月28日（火）より数量限定販売 2種のフルーツ果汁を使用した暑い時期にぴったりの白ビール 普段ビールを飲まない方にも！",
+      "published_date": "2026-07-27",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260727_01.html",
+      "products": [
+        {
+          "name": "フルーツデタジャン",
+          "price": "307円（税込337円）",
+          "sale_date": "2026年7月28日（火）",
+          "region": "全国",
+          "description": "オレンジ、ピンクグレープフルーツの2種のフルーツ果汁を使用した暑い時期にぴったりのフルーティーな味わいの白ビールです。さっぱりとしたサラダや白身魚、ドライフルーツなどとのペアリングがおすすめです。",
+          "image_files": [
+            "images/01_01_フルーツデタジャン_1_80cb1a45.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/Fruit_Detajan.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "暑い季節にぴったり！牛乳のおいしさを存分に楽しめる 「ほっぺたとろける！ミルクスイーツ」7種類を発売 ファミマのアプリ「ファミペイ」で 期間中何度でも利用可能な50円引きクーポンを配布！",
+      "published_date": "2026-07-17",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260717_02.html",
+      "products": [
+        {
+          "name": "北海道産牛乳のメロンパン",
+          "price": "158円（税込170円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国　※沖縄県では仕様と価格が異なります。",
+          "description": "北海道産牛乳仕込みのメロンパンに、北海道産牛乳を使用したミルククリームとミルクホイップをサンドしました。",
+          "image_files": [
+            "images/02_01_北海道産牛乳のメロンパン_1_f0b61c07.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_meronpan.jpg"
+          ]
+        },
+        {
+          "name": "ザクほろシュー（ミルククリーム）",
+          "price": "236円（税込254円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "ザクほろ食感生地の中にミルクカスタードクリームとホイップクリームのダブルクリームを入れたシュークリームです。",
+          "image_files": [
+            "images/02_02_ザクほろシュー（ミルククリーム）_1_fe0ad36d.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_zakuhorosyu-.jpg"
+          ]
+        },
+        {
+          "name": "もちっと食感　ミルクのクレープ",
+          "price": "276円（税込298円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "ふわふわのミルクムースと苺ソースを包んだもちっと食感のクレープです。",
+          "image_files": [
+            "images/02_03_もちっと食感　ミルクのクレープ_1_db4e435c.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_kure-pu.jpg"
+          ]
+        },
+        {
+          "name": "ミルクとホワイトチョコのクイニーアマン",
+          "price": "230円（税込248円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "カリっと食感の飴部分にホワイトチョコをコーティングしたクイニーアマンです。パイ生地の中に、ホワイトチョコガナッシュとなめらかなミルクホイップをつめました。",
+          "image_files": [
+            "images/02_04_ミルクとホワイトチョコのクイニーアマン_1_a75030cf.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_kuini-aman.jpg"
+          ]
+        },
+        {
+          "name": "ミルクサンド（キャラメルソース入り）",
+          "price": "276円（税込298円）",
+          "sale_date": "2026年7月28日（火）",
+          "region": "全国",
+          "description": "北海道牛乳を使用したくちどけのよいミルククリームの中にほろ苦キャラメルソースを入れサンドしました。",
+          "image_files": [
+            "images/02_05_ミルクサンド（キャラメルソース入り）_1_cb496cf6.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_milksand.jpg"
+          ]
+        },
+        {
+          "name": "ミルクのトリコ",
+          "price": "139円（税込150円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "国産牛乳を50％使用した、ミルクの味わいを存分に楽しめるバーアイスです。北海道産生クリームを配合することで、すっきりとした味わいの中にも、ミルクのコクと濃厚さを感じられます。",
+          "image_files": [
+            "images/02_06_ミルクのトリコ_1_6618a2ec.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_milknotoriko.jpg"
+          ]
+        },
+        {
+          "name": "たべる牧場ミルク",
+          "price": "230円（税込248円）",
+          "sale_date": null,
+          "region": "全国",
+          "description": "北海道産牛乳56％と北海道産生クリームを使用した、コクがありながらもすっきりとした味わいのミルクアイスです。",
+          "image_files": [
+            "images/02_07_たべる牧場ミルク_1_aa89b585.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/milk2026_taberubokujyoumilk.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ライフスタイルブランド「HUMAN MADE」コラボ第2弾 新「コカ･コーラ」「コカ・コーラゼロ」限定デザイン缶と アワード選出の名店「CURRY UP」監修カレーが同時発売",
+      "published_date": "2026-07-16",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260716_02.html",
+      "products": [
+        {
+          "name": "「コカ･コーラ」「コカ･コーラ ゼロ」 HUMAN MADE限定デザイン缶（500ml）",
+          "price": "136円（税込146円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "HUMAN MADEとコラボした「コカ･コーラ」「コカ･コーラ ゼロ」500ml缶。世代やシーンを超えて愛される定番の一本に、HUMAN MADEの世界観をまとわせた限定デザイン仕様です。\n※数量限定",
+          "image_files": [
+            "images/03_01_「コカ･コーラ」「コカ･コーラ ゼロ」 HUMAN MADE限定デザイン缶（500ml）_1_451ce5e3.png"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260716_02_cocacola.png"
+          ]
+        },
+        {
+          "name": "CURRY UP監修 バターチキンカレー​",
+          "price": "369円（税込398円）​",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "クリームやバターのコクにカシューナッツの甘みが特長のバターチキンカレー。トマトの酸味とコリアンダー・クミン等の香辛料で風味良く仕上げています。\n※数量限定",
+          "image_files": [
+            "images/03_02_CURRY UP監修 バターチキンカレー​_1_02e3db2c.png"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260716_02_CURRY UP_1.png"
+          ]
+        },
+        {
+          "name": "CURRY UP監修 チキンキーマカレー​",
+          "price": "369円（税込398円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "トマトとヨーグルトの酸味に鶏肉のさっぱりとした旨みが特長のチキンキーマカレー。クミン・クローブ等の香辛料とマスタードのバランスが良いスパイシーな味わいです。\n※数量限定",
+          "image_files": [
+            "images/03_03_CURRY UP監修 チキンキーマカレー​_1_b8275d7e.png"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260716_02_CURRY UP_2.png"
+          ]
+        },
+        {
+          "name": "CURRY UP監修 牛すじカレー　​​",
+          "price": "369円（税込398円）",
+          "sale_date": "2026年7月21日（火）",
+          "region": "全国",
+          "description": "牛すじの旨みとソテーオニオンの甘みが溶け込んだ濃厚な味わいの牛すじカレー。ワインやりんご、はちみつで甘みとコクが引き立ちます。\n※数量限定",
+          "image_files": [
+            "images/03_04_CURRY UP監修 牛すじカレー　​​_1_9778e917.png"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260716_02_CURRY UP_3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "これって何味！？ファミリーマート史上初の“秘密のフレーバー” 「ファミマ味」がファミチキ・スナック菓子で7月14日（火）から登場！ 謎解きクリアで総額100万円相当の「えらべるPay®」山分け企画もスタート ！",
+      "published_date": "2026-07-14",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260714_02.html",
+      "products": [
+        {
+          "name": "ファミチキ （ファミマ味）",
+          "price": "239円（税込258円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "全国",
+          "description": "衣とお肉それぞれに異なる味付けを施すことで、食べ進めるごとに味わいが変化する“秘密のフレーバー”を実現。ファミチキらしいジューシーなおいしさはそのままに、ひと口ごとに異なる風味を楽しめます。\n※数量限定",
+          "image_files": [
+            "images/04_01_ファミチキ （ファミマ味）_1_edd1bbf3.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260714_famima_famichiki.jpg"
+          ]
+        },
+        {
+          "name": "ファミマ味ポテトチップス",
+          "price": "167円（税込180円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "全国",
+          "description": "ポテトチップスのパリッとした食感と、３つの味わいが重なり合うクセになる美味しさです。\n※数量限定",
+          "image_files": [
+            "images/04_02_ファミマ味ポテトチップス_1_69209a13.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260714_famima_crisp.jpg"
+          ]
+        },
+        {
+          "name": "ファミマ味お米スナック",
+          "price": "160円（税込172円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "全国",
+          "description": "サクふわっとした軽い食感のお米スナックにフレーバーを合わせ、お米の甘みと3つの味わいが絶妙に重なり合う、クセになる美味しさです。\n※数量限定",
+          "image_files": [
+            "images/04_03_ファミマ味お米スナック_1_3ad54f9a.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260714_famima_rice.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "高知県産ゆずの“もったいない”が極上アイスに！ 土佐山での取り組みを通じ、皮まで丸ごと活かした 「とろける食感　ぎゅっとゆず」発売！ ～農家・行政・子どもたちと挑む、次世代へ繋ぐサステナブルな地域応援～",
+      "published_date": "2026-07-10",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260710_03.html",
+      "products": [
+        {
+          "name": "とろける食感　ぎゅっとゆず",
+          "price": "212円（税込228円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "高知県産のゆず果汁とピールに加え、はちみつを使用することで爽やかな酸味に優しい甘みをプラスしました。濃厚なゆず果汁層とピール入りのとろけるジェラート層の２層仕立てのバーアイスです。",
+          "image_files": [
+            "images/05_01_とろける食感　ぎゅっとゆず_1_074cb769.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260710_yuzu_ice.jpg"
+          ]
+        },
+        {
+          "name": "高知県産ゆず ゆず香るいなり＆冷しぶっかけうどん",
+          "price": "554円（税込598円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "中国・四国地方のファミリーマート約1,200店舗※山口県の一部店舗での取り扱いはございません。",
+          "description": "高知県産ゆず果汁入りのジュレとゆず皮をつゆに合わせて召し上がりいただくぶっかけうどんです。ゆず果汁で風味をつけたご飯を甘めのお揚げで包んだいなり寿司に鶏天を添えた満足感のある商品です。",
+          "image_files": [
+            "images/05_02_高知県産ゆず ゆず香るいなり＆冷しぶっかけうどん_1_c968b129.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260710_yuzu_udon.jpg"
+          ]
+        },
+        {
+          "name": "高知県産ゆず ゆず香るとろ～り豆腐",
+          "price": "323円（税込348円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "中国・四国地方のファミリーマート約1,200店舗\n※山口県の一部店舗での取り扱いはございません。",
+          "description": "なめらか食感のお豆腐に、高知県産ゆず果汁入りのジュレとゆず皮を合わせました。かつお節と昆布のだしがきいたタレをかけてお召し上がりいただけるさっぱりとした商品です。",
+          "image_files": [
+            "images/05_03_高知県産ゆず ゆず香るとろ～り豆腐_1_8851be13.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260710_yuzu_tofu.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "累計販売数2,000万食を突破！ファミマの『超も～っちりパン』シリーズに “サクサク”の常識を覆すクロワッサンなど、いつものパンとひと味違う 驚きの“超も～っちり”食感の2商品が7月14日から発売！",
+      "published_date": "2026-07-10",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260710_02.html",
+      "products": [
+        {
+          "name": "も～っちり食感クロワッサンロール（ダブルカスタード）",
+          "price": "156円（税込168円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "も～っちり食感の生地に、くちどけのよいカスタードクリームとなめらかなカスタードホイップの2種類をあわせたクロワッサンです。",
+          "image_files": [
+            "images/06_01_も～っちり食感クロワッサンロール（ダブルカスタード）_1_10380620.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260710_02_kuro.jpg"
+          ]
+        },
+        {
+          "name": "も～っちり食感きなこドーナツ",
+          "price": "167円（税込180円）",
+          "sale_date": "2026年7月14日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "も～っちりとした食べ応えのあるドーナツ生地に、きなこクリームを絞ったドーナツです。表面にきなこチョココーティングとホワイトクランチをトッピングしました。",
+          "image_files": [
+            "images/06_02_も～っちり食感きなこドーナツ_1_34fb109c.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260710_02_kinako.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ひとくちでハワイ気分！ ハワイの定番土産、マカダミアナッツチョコレートをイメージした エクレアやアイスなど全9種類のハワイグルメが大集合！ ファミマのハワイフェアは7月7日（火）から開催！",
+      "published_date": "2026-07-06",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260706_03.html",
+      "products": [
+        {
+          "name": "SPAM®むすび　ツナマヨネーズ",
+          "price": "276円（税込298円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "アメリカのホーメルフーズ社が販売する「SPAM®」を主役に、おむすびの人気具材ツナマヨネーズを組み合わせた商品。ハワイで売られている「SPAM®むすび」のような、甘辛い味わいでリニューアルします。甘くてコク深い味わいのタレをSPAM®に塗って焼き上げ、ツナとマヨネーズと合わせたクセになるおいしさです。",
+          "image_files": [
+            "images/07_01_SPAM®むすび　ツナマヨネーズ_1_24a26a3e.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_spammusubi.jpg"
+          ]
+        },
+        {
+          "name": "SPAM®むすび　ダブル玉子（玉子焼き・たまごタルタル）",
+          "price": "369円（税込398円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "アメリカのホーメルフーズ社が販売する「SPAM®」を主役に、SPAM®と具材をごはんでサンドしたおむすびです。ミルクでふわっと仕上げた玉子焼きと、クラッシュした玉子入りタルタルソースが、SPAM®の塩味とピッタリな味わいのおむすびです。",
+          "image_files": [
+            "images/07_02_SPAM®むすび　ダブル玉子（玉子焼き・たまごタルタル）_1_e9059ede.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_spamtamago.jpg"
+          ]
+        },
+        {
+          "name": "ハンバーグロコモコ（グレイビーソース仕立て）",
+          "price": "647円（税込698円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国",
+          "description": "ハワイの人気ローカルフード「ロコモコ」をワンプレートのお弁当に仕立てました。ジューシーなハンバーグと目玉焼きに、肉の旨味が詰まったソースを合わせました。",
+          "image_files": [
+            "images/07_03_ハンバーグロコモコ（グレイビーソース仕立て）_1_31e8638c.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_rokomoko.jpg"
+          ]
+        },
+        {
+          "name": "サーモンポキ　彩り野菜＆パスタ",
+          "price": "304円（税込328円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国",
+          "description": "ハワイのローカルフード「ポキ」をサラダ仕立てにアレンジしました。サーモンと具材によく絡む、ごま油が香るやみつきだれで味付けしました。彩りよい野菜とショートパスタを合わせることで、さまざまな食感が楽しめます。",
+          "image_files": [
+            "images/07_04_サーモンポキ　彩り野菜＆パスタ_1_8686a1cf.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_poki.jpg"
+          ]
+        },
+        {
+          "name": "殻までおいしいガーリックシュリンプ",
+          "price": "406円（税込438円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国",
+          "description": "エビにガーリックを効かせた、オアフ島生まれのハワイの代表的な料理です。特製ガーリックソースでやみつきになる味わいの、殻まで美味しく食べられるガーリックシュリンプです。",
+          "image_files": [
+            "images/07_05_殻までおいしいガーリックシュリンプ_1_8eeb9148.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_ga-rikkusyurinp.jpg"
+          ]
+        },
+        {
+          "name": "ハワイアンホースト　マカダミアナッツチョコエクレア",
+          "price": "237円（税込255円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国",
+          "description": "ミルクチョココーティングがかかったパフの中にローストした香ばしさのあるマカダミアナッツが入ったチョコクリームを詰めました。",
+          "image_files": [
+            "images/07_06_ハワイアンホースト　マカダミアナッツチョコエクレア_1_80b68314.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_ekurea.jpg"
+          ]
+        },
+        {
+          "name": "ハワイアンホースト　マカダミアナッツチョコレートアイス",
+          "price": "267円（税込288円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国",
+          "description": "濃厚なチョコアイスをマカダミアナッツ入りチョコでコーティングした、チョコとナッツを存分に楽しめるアイスバーです。",
+          "image_files": [
+            "images/07_07_ハワイアンホースト　マカダミアナッツチョコレートアイス_1_5356d269.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_cyokoaisu.jpg"
+          ]
+        },
+        {
+          "name": "LION COFFEE バニラキャラメルカフェオレ",
+          "price": "208円（税込224円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国",
+          "description": "ハワイの定番コーヒーブランド「LION COFFEE」監修。あま～いキャラメルと華やかに香るバニラのフレーバーコーヒーです。",
+          "image_files": [
+            "images/07_08_LION COFFEE バニラキャラメルカフェオレ_1_1f8a18a5.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_kahuleore.jpg"
+          ]
+        },
+        {
+          "name": "チョコマラサダ（マカダミアホイップ）",
+          "price": "147円（税込158円）",
+          "sale_date": "2026年7月7日（火）",
+          "region": "全国（沖縄県を除く）",
+          "description": "ふんわりとした食感の生地に、マカダミアホイップを入れ、チョコをコーティングしたドーナツです。",
+          "image_files": [
+            "images/07_09_チョコマラサダ（マカダミアホイップ）_1_2b15ad9b.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_marasada.jpg"
+          ]
+        },
+        {
+          "name": "はぴだんぶい  クリアタンブラー",
+          "price": "2,000円（税込2,200円）",
+          "sale_date": null,
+          "region": null,
+          "description": "はぴだんぶいのファミリーマート限定イラストを使用したファミマオンライン限定のストロー付きクリアタンブラーです。",
+          "image_files": [
+            "images/07_10_はぴだんぶい  クリアタンブラー_1_0af16e99.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_tanbura-.jpg"
+          ]
+        },
+        {
+          "name": "フラ印オリジナルTシャツ",
+          "price": "2,546円（税込2,800円）",
+          "sale_date": null,
+          "region": null,
+          "description": "フラ印ポテトチップスとコラボした、前面にフラガールがプリントされたデザイン。\n販売サイズ：S・M・L・XL\n購入はこちら：\nhttps://famima-online.family.co.jp/search?contentsCode=260707hura&utm_source=newsrelease&utm_medium=referral&utm_campaign=260707hura\n※2026年7月7日（火）10時よりご購入いただけます。",
+          "image_files": [
+            "images/07_11_フラ印オリジナルTシャツ_1_d7200363.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_furatsyatu.jpg"
+          ]
+        },
+        {
+          "name": "ライオンコーヒーオリジナルギフトセット",
+          "price": "3,455円（税込3,800円）＋送料",
+          "sale_date": null,
+          "region": null,
+          "description": "「ライオンコーヒー」とコラボしたファミマオンライン　オリジナルのギフトセット。\nセット内容：ライオンコーヒーバニラマカダミア豆（粉）140g・\nオリジナルステンレスマグ・オリジナルニットバッグ\n購入はこちら：\nhttps://famima-online.family.co.jp/item?itemCode=900000942092026506&utm_source=newsrelease&utm_medium=referral&utm_campaign=260707lion\n※2026年7月7日（火）10時よりご購入いただけます。",
+          "image_files": [
+            "images/07_12_ライオンコーヒーオリジナルギフトセット_1_4e5c2554.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/2026fm_hawai_raion.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "コンビニエンスウェア×「FUJI ROCK FESTIVAL'26」 毎年恒例、コラボアイテムは7月7日（火）から発売！ フェスコーデには欠かせないサコッシュもラインアップ ～会場ポップアップストア限定でこどもくつした、手ぬぐいも展開～",
+      "published_date": "2026-07-02",
+      "url": "https://www.family.co.jp/company/news_releases/2026/20260702_01.html",
+      "products": [
+        {
+          "name": "ラインソックス",
+          "price": "546円（税込600円）",
+          "sale_date": "2026年7月7日（火）より順次",
+          "region": "全国",
+          "description": "フジロック'26のポスターと連動した限定デザインです。足底パイル仕様でクッション性に優れています。抗菌防臭加工により、ニオイにくい仕様です。",
+          "image_files": [
+            "images/08_01_ラインソックス_1_cac21378.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260702_CWfujirock③.jpg"
+          ]
+        },
+        {
+          "name": "今治タオルハンカチ",
+          "price": "728円（税込800円）",
+          "sale_date": "2026年7月7日（火）より順次",
+          "region": "全国",
+          "description": "フジロック'26のポスターと連動した限定デザインで、今治独自の高吸水仕様です。",
+          "image_files": [
+            "images/08_02_今治タオルハンカチ_1_64bc9162.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260702_CWfujirock④.jpg"
+          ]
+        },
+        {
+          "name": "今治タオル　マフラータオル",
+          "price": "1,364円（税込1,500円）",
+          "sale_date": "2026年7月7日（火）より順次",
+          "region": "全国",
+          "description": "フジロック'26のポスターと連動した限定デザインで、フェスにも役立つ首から掛けられるマフラーサイズです。",
+          "image_files": [
+            "images/08_03_今治タオル　マフラータオル_1_6913b8ff.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260702_CWfujirock⑤.jpg"
+          ]
+        },
+        {
+          "name": "サコッシュ",
+          "price": "1,355円（税込1,490円）",
+          "sale_date": "2026年7月7日（火）より順次",
+          "region": "全国",
+          "description": "軽量で耐久性に優れたリップストップ生地を採用したサコッシュです。底マチ仕様と内側・外側のポケットにより、見た目以上の収納力と整理のしやすさを実現しました。容量は約1.5Lあり、600mlのペットボトルも収納いただけます。リフレクター付きコードで夜間の使用にも配慮しており、取り外せばポーチとしても使える2WAY仕様です。フジロック'26のポスターと連動した限定デザインです。",
+          "image_files": [
+            "images/08_04_サコッシュ_1_197c9b43.jpg"
+          ],
+          "image_url": [
+            "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260702_CWfujirock⑥.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

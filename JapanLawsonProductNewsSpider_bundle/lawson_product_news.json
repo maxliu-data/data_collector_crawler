@@ -1,0 +1,56 @@
+{
+  "source": "https://www.lawson.co.jp/company/news/index.html",
+  "year": 2026,
+  "month": 12,
+  "scraped_at": "2026-12-03T10:10:33+08:00",
+  "release_count": 1,
+  "releases": [
+    {
+      "title": "熟練職人の技術で様々なメニューを提供する<br> 「鍋さばきロボ」を使用した新商品<br> 一杯399円からのラーメン5品を順次発売",
+      "published_date": "2026-12-02",
+      "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+      "products": [
+        {
+          "name": "鍋さばき！醤油ラーメン",
+          "price": "税込399円",
+          "sale_date": null,
+          "description": "本醸造醤油をブレンドしたスープ、麺、ネギのみで仕上げたシンプルなラーメンです。スープ本来の味わいを楽しみたい方におすすめの一品です。",
+          "image_url": "https://www.lawson.co.jp/company/news/detail/__icsFiles/artimage/2026/12/01/cj310701/nabe11.jpg",
+          "image_path": "images/001_001_鍋さばき_醤油ラーメン_35535e3725.jpg"
+        },
+        {
+          "name": "鍋さばき！チャーシュー醤油ラーメン",
+          "price": "税込599円",
+          "sale_date": null,
+          "description": "「鍋さばき！醤油ラーメン」にチャーシューをトッピングした、チャーシューも一緒に楽しみたい方におすすめの一品です。",
+          "image_url": "https://www.lawson.co.jp/company/news/detail/__icsFiles/artimage/2026/12/01/cj310701/nabe12.png",
+          "image_path": "images/001_002_鍋さばき_チャーシュー醤油ラーメン_4dff929ffa.png"
+        },
+        {
+          "name": "鍋さばき！味噌野菜ラーメン",
+          "price": "税込499円",
+          "sale_date": null,
+          "description": "厳選した味噌を使用した、味噌ラーメンです。キャベツ・玉ねぎ・人参がおよそ230ｇ （※） 入っており、炒めた野菜と味噌スープの味わいが合う一品です。 ※炒める前の重量",
+          "image_url": "https://www.lawson.co.jp/company/news/detail/__icsFiles/artimage/2026/12/01/cj310701/nabe13.png",
+          "image_path": "images/001_003_鍋さばき_味噌野菜ラーメン_7290eda967.png"
+        },
+        {
+          "name": "鍋さばき！チャーシュー味噌野菜ラーメン",
+          "price": "税込699円",
+          "sale_date": null,
+          "description": "「鍋さばき！味噌野菜ラーメン」にチャーシューをトッピングした、総重量およそ850ｇのボリューム満点の一品です。",
+          "image_url": "https://www.lawson.co.jp/company/news/detail/__icsFiles/artimage/2026/12/01/cj310701/nabe14.png",
+          "image_path": "images/001_004_鍋さばき_チャーシュー味噌野菜ラーメン_ea753263c7.png"
+        },
+        {
+          "name": "鍋さばき！ちゃんぽん風白湯野菜ラーメン",
+          "price": "税込499円",
+          "sale_date": null,
+          "description": "豚とチキンのエキスをベースにしたスープのちゃんぽん風ラーメンです。キャベツ・玉ねぎ・人参がおよそ230ｇ （※） 入っており、炒めた野菜と白湯風スープの味わいが合う一品です。 ※炒める前の重量",
+          "image_url": "https://www.lawson.co.jp/company/news/detail/__icsFiles/artimage/2026/12/01/cj310701/nabe15.png",
+          "image_path": "images/001_005_鍋さばき_ちゃんぽん風白湯野菜ラーメン_e1e6ea89b2.png"
+        }
+      ]
+    }
+  ]
+}
