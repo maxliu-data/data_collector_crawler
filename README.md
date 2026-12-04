@@ -1,6 +1,6 @@
 # Data Collector Crawler 資料蒐集爬蟲集
 
-便利商店與食品媒體網站的新商品爬蟲合集，統一輸出為 `convenience_store_product_collection` JSON Schema。
+便利商店與食品媒體網站的新商品、商品新聞稿與文章爬蟲合集。商品列表爬蟲採用 `convenience_store_product_collection` JSON Schema；商品新聞稿套件則依新聞稿分組輸出 JSON。
 
 ## 🌐 爬蟲列表
 
@@ -83,6 +83,42 @@
   - 完整模式：`python LawsonSpider.py --output ./lawson_new_products.json --image-dir ./images --raw-dir ./raw_html --verbose`
   - 列表模式：`python LawsonSpider.py --list-only --output lawson_new_products.json --verbose`
 
+### 日本商品新聞稿
+
+以下三個 `ProductNewsSpider` 套件依**新聞稿發布年月**篩選「商品」新聞，再解析內文中的商品，與上述每週新品列表爬蟲用途不同。執行指令請在各套件目錄內使用；三者均需安裝 Playwright 與 Chromium。
+
+#### [Japan7ElevenProductNewsSpider_bundle](Japan7ElevenProductNewsSpider_bundle)
+擷取日本 7-ELEVEN 商品新聞稿，解析具有價格的商品並下載圖片。
+
+- **來源**：7-ELEVEN 官網 2026 年新聞稿列表中的「商品」分類
+- **主要欄位**：新聞標題、發布日期、原文網址，以及商品名、價格文字、發售日、販售地域、描述與圖片
+- **執行**：`python Japan7ElevenProductNewsSpider.py --year 2026 --month 12 --output-dir ./output`
+- **預設輸出**：`output/japan_7eleven_products.json`、`output/japan_7eleven_products.schema.json` 與 `output/images/`
+- **診斷選項**：`--debug` 顯示詳細日誌、`--headed` 顯示瀏覽器；可重複使用 `--url <新聞網址>` 直接指定新聞稿，略過列表篩選
+- **年份限制**：目前列表網址固定為 2026 年；`--year` 只調整日期篩選，不會切換年度列表。未指定月份時使用執行環境當月
+
+#### [JapanFamilyMartProductNewsSpider_bundle](JapanFamilyMartProductNewsSpider_bundle)
+擷取日本 FamilyMart 指定年月的「商品」新聞稿，解析各「【商品詳細】」區段並下載商品圖片。
+
+- **來源**：FamilyMart 官網對應年度新聞稿列表
+- **主要欄位**：新聞標題、發布日期、原文網址，以及商品名、價格文字、發售日、販售地域、描述與圖片
+- **執行**：`python JapanFamilyMartProductNewsSpider.py --year 2026 --month 12`
+- **預設年月**：日本時間當月
+- **預設輸出**：`familymart_product_news.json` 與 `images/`；可用 `--output`、`--images-dir` 更改路徑
+- **診斷選項**：`--headed --log-level DEBUG`
+- **套件說明**：[README_JapanFamilyMartProductNewsSpider.md](JapanFamilyMartProductNewsSpider_bundle/README_JapanFamilyMartProductNewsSpider.md)
+
+#### [JapanLawsonProductNewsSpider_bundle](JapanLawsonProductNewsSpider_bundle)
+擷取日本 Lawson 指定年月、標示為「商品」的新聞稿，僅保留商品相關區段中具有價格的商品，並下載圖片。
+
+- **來源**：Lawson 官網對應年度新聞稿列表；當年度列表無符合項目時，再查詢目前新聞首頁
+- **主要欄位**：新聞標題、發布日期、原文網址，以及商品名、價格文字、發售日、描述與圖片
+- **執行**：`python JapanLawsonProductNewsSpider.py --year 2026 --month 12`
+- **預設年月**：台北時間當月
+- **預設輸出**：`lawson_product_news.json` 與 `images/`；可用 `--output`、`--images-dir` 更改路徑
+- **診斷選項**：`--limit 2 --headed --log-level DEBUG` 僅處理前兩篇；`--limit 0` 為全部
+- **套件說明**：[README_JapanLawsonProductNewsSpider.md](JapanLawsonProductNewsSpider_bundle/README_JapanLawsonProductNewsSpider.md)
+
 ### 韓國
 
 #### [KoreaCUSpider_bundle](KoreaCUSpider_bundle)
@@ -116,7 +152,7 @@
 
 ### 共同輸出格式
 
-所有便利商店爬蟲統一輸出 `convenience_store_product_collection` JSON Schema 1.0，包含：
+便利商店商品列表爬蟲輸出 `convenience_store_product_collection` JSON Schema 1.0，包含：
 
 - `product_name`：商品名
 - `price.amount`、`price.currency`、`price.raw_text`：價格
@@ -129,7 +165,21 @@
 - `content_hash`：內容雜湊
 - 其他欄位：`status`、`error`、`extraction`、`newness` 等
 
+### 商品新聞稿輸出格式
+
+三個 `ProductNewsSpider` 套件使用新聞稿分組格式，**不是** `convenience_store_product_collection`，匯入下游系統時需分別處理：
+
+- 頂層：`source`、`year`、`month`、`scraped_at`、`release_count`、`releases`
+- 每篇新聞：`title`、`published_date`、`url`、`products`
+- 每項商品：`name`、`price`、`sale_date`、`description`；`price` 為文字，不是 `price.amount` 物件
+- 7-ELEVEN 與 FamilyMart 另有 `region`，圖片欄位為陣列 `image_url`、`image_files`
+- Lawson 的圖片欄位為字串 `image_url`、`image_path`，沒有 `region` 欄位
+
+`release_count` 是新聞稿篇數，不是商品數；新聞發布日期與商品發售日期分別保存。
+
 ### 共同特性
+
+以下為既有商品列表與食品媒體爬蟲的常見功能；新增商品新聞稿套件的參數與錯誤處理依各自實作，不應直接套用。
 
 - **防控重試**：針對 HTTP 429、5xx 提供受控重試
 - **單筆失敗不中斷**：一筆商品失敗不會停止整批爬蟲，錯誤會寫入輸出
@@ -143,7 +193,7 @@
 
 ### 基礎環境
 
-所有爬蟲均需 Python 3.8+。建議使用虛擬環境：
+既有爬蟲的基礎環境為 Python 3.8+；新增商品新聞稿套件建議使用 Python 3.10+，並依所安裝依賴的版本要求選擇 Python。建議使用虛擬環境：
 
 ```bash
 python -m venv .venv
@@ -175,12 +225,21 @@ playwright install chromium
 
 ### Playwright 瀏覽器
 
-需要動態渲染的爬蟲（HiLife、Korea CU、Taiwan FamilyMart）需安裝 Playwright 瀏覽器：
+需要瀏覽器的爬蟲（HiLife、Korea CU、Taiwan FamilyMart，以及三個日本商品新聞稿套件）需安裝 Playwright 瀏覽器：
 
 ```bash
 pip install playwright
 playwright install chromium
 ```
+
+### 日本商品新聞稿套件安裝
+
+可在儲存庫根目錄依上述方式安裝統一的 `requirements.txt` 與 Chromium。若只安裝單一套件，請先進入對應目錄：
+
+- **7-ELEVEN**：未附獨立依賴檔，執行 `python -m pip install -r ../requirements.txt`
+- **FamilyMart、Lawson**：各自附有依賴檔，執行 `python -m pip install -r requirements.txt`
+
+接著執行 `python -m playwright install chromium`。可用各程式的 `--help` 查看完整參數；這三個套件不使用通用的 `--verbose`、`--raw-dir` 或 `--list-only`。
 
 ### 詳細安裝指南
 
@@ -294,6 +353,20 @@ data_collector_crawler/
 │   ├── LawsonSpider.py
 │   ├── requirements_lawson.txt
 │   └── README_LawsonSpider.md
+├── Japan7ElevenProductNewsSpider_bundle/
+│   ├── Japan7ElevenProductNewsSpider.py
+│   ├── japan_7eleven_products.json
+│   └── japan_7eleven_products.schema.json
+├── JapanFamilyMartProductNewsSpider_bundle/
+│   ├── JapanFamilyMartProductNewsSpider.py
+│   ├── familymart_product_news.json
+│   ├── requirements.txt
+│   └── README_JapanFamilyMartProductNewsSpider.md
+├── JapanLawsonProductNewsSpider_bundle/
+│   ├── JapanLawsonProductNewsSpider.py
+│   ├── lawson_product_news.json
+│   ├── requirements.txt
+│   └── README_JapanLawsonProductNewsSpider.md
 ├── KoreaCUSpider_bundle/
 │   ├── KoreaCUSpider.py
 │   ├── KoreaCUSpider_v1.py
