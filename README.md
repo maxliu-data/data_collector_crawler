@@ -2,6 +2,27 @@
 
 便利商店與食品媒體網站的新商品、商品新聞稿與文章爬蟲合集。商品列表爬蟲採用 `convenience_store_product_collection` JSON Schema；商品新聞稿套件則依新聞稿分組輸出 JSON。
 
+## 規格驅動開發文件（SDD）
+
+以下 12 份文件以各套件目前的主版程式為基準，描述可據以重建相同功能的執行介面、來源探索、解析與去重規則、圖片處理、完整輸出欄位、錯誤邊界及驗收案例。範圍不包含同目錄替代版本、`backup/` 歷史版本、升級工具或測試程式。
+
+| 主版爬蟲 | 規格文件 |
+|---|---|
+| DailyViewSpider | [SDD](DailyViewSpider_bundle/SDD.md) |
+| FoodNextSpider | [SDD](FoodNextSpider_bundle/SDD.md) |
+| Taiwan7ElevenSpider | [SDD](Taiwan7ElevenSpider_bundle/SDD.md) |
+| TaiwanFamilyMartSpider | [SDD](TaiwanFamilyMartSpider_bundle/SDD.md) |
+| HiLifeSpider | [SDD](HiLifeSpider_bundle/SDD.md) |
+| Japan7ElevenSpider | [SDD](Japan7ElevenSpider_bundle/SDD.md) |
+| JapanFamilyMartSpider | [SDD](JapanFamilyMartSpider_bundle/SDD.md) |
+| LawsonSpider | [SDD](LawsonSpider_bundle/SDD.md) |
+| KoreaCUSpider | [SDD](KoreaCUSpider_bundle/SDD.md) |
+| Japan7ElevenProductNewsSpider | [SDD](Japan7ElevenProductNewsSpider_bundle/SDD.md) |
+| JapanFamilyMartProductNewsSpider | [SDD](JapanFamilyMartProductNewsSpider_bundle/SDD.md) |
+| JapanLawsonProductNewsSpider | [SDD](JapanLawsonProductNewsSpider_bundle/SDD.md) |
+
+SDD 明列現行實作與舊說明不同之處及已知限制；重建時不得直接假設所有套件共用參數、圖片欄位或錯誤策略。驗收案例為重建時應落實的測試規劃，不代表已有對應自動測試。後續調整主版行為時，應同步更新其規格文件。
+
 ## 🌐 爬蟲列表
 
 ### 台灣
